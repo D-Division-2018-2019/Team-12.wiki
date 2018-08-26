@@ -12,8 +12,25 @@
 
 5.To use pen for drawing 
 
-**VERSION 1.1 PROBLEM DEFINITION**(based on objectives)
-styles and patterns are to be created on cylindrical objects like flower vase,bottle glass,etc.There is need for which automates the pattern.It must draw desired pattern covering full extent of the cylinder using a pen.Complete drawing within 20 mins
+
+|Objectives|Desired pattern|To cover full extent |Speed(cyl/20 min)|Usage of pen|Total|
+|----------|---------------|---------------------|-----------------|------------|-----| 
+|Desired   |               |                     |                 |            |     |
+|pattern   |***            |       1             |       1         |    1       | 3   |
+|----------|---------------|---------------------|-----------------|------------|-----|
+|To cover  |               |                     |                 |            |     |
+|fullextent|  0            |        ***          |        1        |     1      | 2   |
+|----------|---------------|---------------------|-----------------|------------|-----|
+|Speed     |               |                     |                 |            |     |
+|(cyl/20min|    0          |         0           |     ****        |     1      | 1   |
+|----------|---------------|---------------------|-----------------|------------|-----|
+|Usage of  |               |                     |                 |            |     |
+|pen       |    0          |        0            |        0        |   ***      |  0  |
+|----------|---------------|---------------------|-----------------|------------|-----|   
+
+
+  
+**VERSION 1.1 PROBLEM DEFINITION**(based on objective)style and patterns are to be created on cylindrical objects like flower vase,bottle glass,etc.There is need for which automates the pattern.It must draw desired pattern covering full extent of the cylinder using a pen.Complete drawing within 20 mins
 
 
 ## CONSTRAINTS
@@ -52,7 +69,6 @@ Styles and patterns are to be created on cylindrical objects like flower vase , 
 The dimensions of the machine should be 30 cms in length , 20cms in breadth and 30 cms in height. Cost of the machine should not exceed Rs.4000/-. Diameter of cylinder being 7cm and height 25cm. It should be able to write on paper surface.
 
 Machine must be able to draw computerised patterns, it should interact with the computer, it should hold and rotate the cylinder and move the pen as required.
-
 
 
 
