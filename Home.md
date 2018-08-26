@@ -11,7 +11,7 @@ cylindrical drawing robot
 
 5.To use pen for drawing 
 
-version 1.1 Problem defination(based on objectives)
+**Version 1.1 Problem defination**(based on objectives)
 styles and patterns are to be created on cylindrical objects like flower vase,bottle glass,etc.There is need for which automates the pattern.It must draw desired pattern covering full extent of the cylinder using a pen.Complete drawing within 20 mins.
 
 
