@@ -2,9 +2,13 @@
 cylindrical drawing robot
 ##  objectives
 1.Draw the desired pattern
+
 2.AC source driven
+
 3.To cover full extent of the cylinder
+
 4.Complete the drawing within 20 minutes
+
 5.To use pen for drawing 
 
 version 1.1 Problem defination(based on objectives)
