@@ -1,6 +1,7 @@
 # Gathering pertinent information
-cylindrical drawing robot
-##  objectives
+# CYLINDRICAL DRAWING ROBOT
+##  OBJECTIVES
+
 1.Draw the desired pattern
 
 2.AC source driven
@@ -11,7 +12,25 @@ cylindrical drawing robot
 
 5.To use pen for drawing 
 
-**Version 1.1 Problem defination**(based on objectives)
-styles and patterns are to be created on cylindrical objects like flower vase,bottle glass,etc.There is need for which automates the pattern.It must draw desired pattern covering full extent of the cylinder using a pen.Complete drawing within 20 mins.
+**VERSION 1.1 PROBLEM DEFINITION**(based on objectives)
+styles and patterns are to be created on cylindrical objects like flower vase,bottle glass,etc.There is need for which automates the pattern.It must draw desired pattern covering full extent of the cylinder using a pen.Complete drawing within 20 mins
+
+
+## CONSTRAINTS
+
+ 1. DimeDimensions of the cylinder must be 
+   l- 30cm , b- 20cm, h- 30cm
+
+2. Dimensions of cylinder would be h-25cm,  d- 7cm
+
+3. Cost within Rs.4000
+
+4. Work on cylinder with paper surface
+ 
+**VERSION 1.2 PROBLEM DEFINITION**(Based on constraints)
+
+The dimensions of the machine should be 30 cms in length , 20cms in breadth and 30 cms in height. Cost of the machine should not exceed Rs.4000/-. Diameter of cylinder being 7cm and height 25cm. It should be able to write on paper surface.
+
+
 
 
