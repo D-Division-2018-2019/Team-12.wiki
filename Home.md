@@ -73,32 +73,32 @@ Machine must be able to draw computerised patterns, it should interact with the 
 
 ## List of components Required
 
- 1.   Mechanical
-    Mechanix kit
-    Nuts and bolts
-    Pen holder
-    2x caster wheels
+ ###     Mechanical
+   1.  Mechanix kit
+   1.  Nuts and bolts
+   1.  Pen holder
+   1.  2x caster wheels
 
- 1.  Electronics
-    Arduino uno
-    PCB or Bread board
-    Power supply
-    USB cable
-    X axis slider
-    4 stepper motor (17)
+ ###   Electronics
+   1.  Arduino uno
+   1.  PCB or Bread board
+   1.  Power supply
+   1.  USB cable
+   1.  X axis slider
+   1.  4 stepper motor (17)
 
- *  Servo motors
-    servos
+ ###   Servo motors
+   1.   servos
 
- *  Tools
-    Soldering iron
-    Soldering wire
-    Screw driver
-    Drilling machine
+ ###   Tools
+   1.  Soldering iron
+   1.  Soldering wire
+   1.  Screw driver
+   1.  Drilling machine
 
- *  Software
-    Arduino IDE
-    Matlab (with Arduino IO)
+ ###    Software
+   1.  Arduino IDE
+   1.  Matlab (with Arduino IO)
 
     
 
