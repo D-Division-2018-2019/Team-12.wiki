@@ -73,13 +73,13 @@ Machine must be able to draw computerised patterns, it should interact with the 
 
 ## List of components Required
 
- *  Mechanical
+ 1.   Mechanical
     Mechanix kit
     Nuts and bolts
     Pen holder
     2x caster wheels
 
- *  Electronics
+ 1.  Electronics
     Arduino uno
     PCB or Bread board
     Power supply
