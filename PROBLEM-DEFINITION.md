@@ -1,5 +1,8 @@
-
 # CYLINDRICAL DRAWING ROBOT
+## PREFACE
+* Ensemble:Suraj Revankar(425);Shravana kumar ();Ritika ();Shrikant Roogi().
+* client: 
+
 ##  OBJECTIVES
 
 1.Draw the desired pattern
