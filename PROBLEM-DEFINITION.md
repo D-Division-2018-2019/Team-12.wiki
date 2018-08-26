@@ -1,4 +1,4 @@
-# Gathering pertinent information
+
 # CYLINDRICAL DRAWING ROBOT
 ##  OBJECTIVES
 
@@ -30,7 +30,8 @@
 
 
   
-**VERSION 1.1 PROBLEM DEFINITION**(based on objective)style and patterns are to be created on cylindrical objects like flower vase,bottle glass,etc.There is need for which automates the pattern.It must draw desired pattern covering full extent of the cylinder using a pen.Complete drawing within 20 mins
+__**VERSION 1.1 PROBLEM DEFINITION**(based on objective)__
+Style and patterns are to be created on cylindrical objects like flower vase,bottle glass,etc.There is need for which automates the pattern.It must draw desired pattern covering full extent of the cylinder using a pen.Complete drawing within 20 mins
 
 
 ## CONSTRAINTS
