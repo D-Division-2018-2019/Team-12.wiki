@@ -5,31 +5,50 @@
      Basically our project, cylindrical drawing robot- Here the robot arm is used and the pen attached with it is used to  move across xy plane. The control system may be embedded within or users upload themselves. It can be autonomous or semi- 
 autonomous.
 
-* COMPONENTS USED
+* EXISTING SOLUTIONS
 
-| Si no  |    Components required    |      Working principle           |                        Links                   |
+An injet printer could be a great example for us to look into and there are many more other gadgets having same function
+but the surface could be different.Robots drawing on cylindrical objects are rarely seen and used.We easily get machines
+and robots drawing on plane surface .There are some models done by enthusiasts wherein computer operated arduino 
+microcontroller do desired design and pattern on plane surfaces .Studying these machines a robot can be made with 
+simultaneously moving pen and cylinder using a arduino microcontroller as per needed pattern
+
+
+** DIY projects on cylindrical drawing robot
+
+drawing robot from www.instructables.com
+-https://youtu.be/4-5kw9dnq-o
+
+drawing robot from creative buzz.org
+https://www.youtube.com/watch?v=atkGcfnsK3A
+
+
+
+* COMPONENTS AND SUBCOMPONENTS USED
+
+| SL no  |    Components required    |      Working principle           |                        Links                   |
 |--------|---------------------------|----------------------------------|------------------------------------------------|
 |   1    |     Arduino UNO           |                                  |                                                |
 |--------|---------------------------|----------------------------------|------------------------------------------------|
 |   2    |     Pen holder            |                                  |                                                |
 |--------|---------------------------|----------------------------------|------------------------------------------------|
-|   3    |  PSB Cable or Bread board |                                  |                                                |
+|   3    |  PCB or Bread board |                                  |                                                |
 |--------|---------------------------|----------------------------------|------------------------------------------------|
 |   4    |     USB Cable             |                                  |                                                |
 |--------|---------------------------|----------------------------------|------------------------------------------------|
 |   5    |    X & Y Axis slider      |                                  |                                                |
 |--------|---------------------------|----------------------------------|------------------------------------------------|
-|   6    |   4 stepper motor (17)    |                                  |                                                |
+|   6    |    2 Axis Stepper motor Driver |                                  |                                                |
 |--------|---------------------------|----------------------------------|------------------------------------------------|
-|   7    |      Servo motor          |                                  |                                                |
+|   7    |  Mg90S Metal Gear Servo     |                                  |                                                |
 |--------|---------------------------|----------------------------------|------------------------------------------------|
 |   8    |     Power supply          |                                  |                                                |
 |--------|---------------------------|----------------------------------|------------------------------------------------|
 |   9    |     2M Belt set           |                                  |                                                |
 |--------|---------------------------|----------------------------------|------------------------------------------------|
-|   10   |     Soldering iron        |                                  |                                                |
+|   10   |     Soldering kit     |                                  |                                                |
 |--------|---------------------------|----------------------------------|------------------------------------------------|
-|   11   |     soldering wire        |                                  |                                                |
+|   11   |   2 Pcs Nema 17 Stepper motor     |                                  |                                                |
 |--------|---------------------------|----------------------------------|------------------------------------------------|
 |   12   |      Mechanics kit        |                                  |                                                |
 |--------|---------------------------|----------------------------------|------------------------------------------------|
