@@ -31,6 +31,28 @@ styles and patterns are to be created on cylindrical objects like flower vase,bo
 
 The dimensions of the machine should be 30 cms in length , 20cms in breadth and 30 cms in height. Cost of the machine should not exceed Rs.4000/-. Diameter of cylinder being 7cm and height 25cm. It should be able to write on paper surface.
 
+## FUNCTIONS
+
+
+
+1.Hold and rotate the cylinder
+
+2.Ability to do computerised design
+
+3.Robot should interact with the computer
+
+4.Move the pen as required
+
+**VERSION 1.3 PROBLEM DEFINITION** (based on all objective, constraint and functions)
+
+
+
+Styles and patterns are to be created on cylindrical objects like flower vase , bottle glass,etc.There is a need for machine which automates the pattern.It must draw desired pattern covering full extent of the cylinder using a pen.Complete drawing within 20 mins.
+
+The dimensions of the machine should be 30 cms in length , 20cms in breadth and 30 cms in height. Cost of the machine should not exceed Rs.4000/-. Diameter of cylinder being 7cm and height 25cm. It should be able to write on paper surface.
+
+Machine must be able to draw computerised patterns, it should interact with the computer, it should hold and rotate the cylinder and move the pen as required.
+
 
 
 
