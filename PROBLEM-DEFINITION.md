@@ -22,7 +22,7 @@
 |fullextent|  0            |        ***          |        1        |     1      | 2   |
 |----------|---------------|---------------------|-----------------|------------|-----|
 |Speed     |               |                     |                 |            |     |
-|(cyl/20min|    0          |         0           |     ****        |     1      | 1   |
+|(cyl/20min|    0          |         0           |     ***         |     1      | 1   |
 |----------|---------------|---------------------|-----------------|------------|-----|
 |Usage of  |               |                     |                 |            |     |
 |pen       |    0          |        0            |        0        |   ***      |  0  |
@@ -48,7 +48,7 @@ Style and patterns are to be created on cylindrical objects like flower vase,bot
  
 ### **VERSION 1.2 PROBLEM DEFINITION**(Based on constraints)
 
-The dimensions of the machine should be 30 cms in length , 20cms in breadth and 30 cms in height. Cost of the machine should not exceed Rs.4000/-. Diameter of cylinder being 7cm and height 25cm. It should be able to write on paper surface.
+Design a machine whose dimensions should be 30 cms in length , 20cms in breadth and 30 cms in height. Cost of the machine should not exceed Rs.4000/-. Diameter of cylinder being 7cm and height 25cm. It should be able to write on paper surface.
 
 ## FUNCTIONS
 
