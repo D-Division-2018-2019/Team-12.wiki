@@ -18,7 +18,7 @@ styles and patterns are to be created on cylindrical objects like flower vase,bo
 
 ## CONSTRAINTS
 
- 1. DimeDimensions of the cylinder must be 
+ 1. Dimensions of the cylinder must be 
    l- 30cm , b- 20cm, h- 30cm
 
 2. Dimensions of cylinder would be h-25cm,  d- 7cm
