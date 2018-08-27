@@ -42,9 +42,23 @@ https://www.youtube.com/watch?v=0votjYVGK3o
 |   10   |     Soldering kit         |                                  |                                                |
 |   11   |   2 Pcs Nema 17 Stepper motor |                                  |                                            |
 |   12   |      Mechanics kit        |                                  |                                                
-|   13   |      Nuts and Bolds       |                                  |                                                |
+
 
 
 ##  Software used : 
  1. Arduino IDE
  1. Matlab(with arduino IO)
+
+
+Cost estimation:
+
+| Si no  |    Components reqired      |          Cost               |
+|--------|----------------------------|-----------------------------|
+|   1    |       Arduino Kit          |                             |
+|   2    |      Mechanical kit        |                             |
+|   3    |      Soldering kit         |                             |                
+|   4    |      Stepper motor         |                             |
+|   5    |(Mg 90s) Metal gear servo   |                             |                             
+|   6    |     2M belt set            |                             |                             
+|   7    |     X-Y Axis sladder       |                             |                             
+|   8    |         TOTAL              |                             |
