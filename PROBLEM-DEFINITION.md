@@ -21,10 +21,8 @@ Prof.Raghu
 
 |Objectives|Desired pattern|To cover full extent |Speed(cyl/20 min)|Usage of pen|Total|
 |---------------------|---------------|---------------------|-----------------|------------|-----| 
-|Desired              |               |                     |                 |            |     |
-|pattern              |***            |       1             |       1         |     1      | 3   |
-|To cover             |               |                     |                 |            |     |
-|fullextent           |  0            |        ***          |        1        |     1      | 2   |
+|Desired  patern      | ***           |       1             |       1         |     1      | 3   | 
+|To cover  fullexte   |      0        |           ***       |     1           |     1      | 2   |
 |Speed(cyl/20min)     | 0             |        0            |   ***           |     1      | 1   |
 |Usage of pen         |    0          |      0              |     0           |  ***       | 0   |
   
