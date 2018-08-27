@@ -1,9 +1,9 @@
-##  INTRODUCTION
+##  INTRODUCTION:
 
  The robot is a  drawing machine that creates a text and images using pens, markers. The creators build it as a useful tool in industries as well as an easy and interchangeable way to decorate the vessels, glass, etc., The robot draws its image either from an app or from files that usersupload themselves. And the machine should reach its goal within desired time.Basically our project, cylindrical drawing robot- Here the robot arm is used and the pen attached with it is used to  move across xy plane. The control system may be embedded within or users upload themselves. It can be autonomous or semi- 
 autonomous.
 
-##  EXISTING SOLUTIONS
+##  EXISTING SOLUTIONS:
 
    An injet printer could be a great example for us to look into and there are many more other gadgets having same 
    function but the surface could be different.Robots drawing on cylindrical objects are rarely seen and used.We easily 
@@ -12,7 +12,7 @@ autonomous.
    with simultaneously moving pen and cylinder using a arduino microcontroller as per needed pattern
 
 
-##  DIY projects on cylindrical drawing robot
+##  DIY projects on cylindrical drawing robot:
 
 drawing robot from www.instructables.com
 -https://youtu.be/4-5kw9dnq-o
@@ -26,7 +26,7 @@ https://www.instructables.com/id/DIY-Arduino-Drawing-Machine/
 Egg drawing robot (youtube)
 https://www.youtube.com/watch?v=0votjYVGK3o
 
-##  COMPONENTS AND SUBCOMPONENTS USED
+##  COMPONENTS AND SUBCOMPONENTS USED:
 
 | SL no  |    Components required  |      Working principle      |                        Links                          |
 |--------|-------------------------|-----------------------------|-------------------------------------------------------|
