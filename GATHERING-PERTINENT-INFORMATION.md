@@ -100,13 +100,15 @@ Following steps given in www.instructables.com under DIY arduino controlled bot.
 * Code for arduino
 
 ## RELATED IMAGES:
-* Fig 1.Drawing robot from instructables.com
+* Fig 1.Cylindrical Drawing robot from instructables.com
 ![Figure 1.cylindrical drawing robot](https://cdn.instructables.com/F8D/TRF0/I85QOYNN/F8DTRF0I85QOYNN.LARGE.jpg)
 
+* Fig 2.Drawing robot from CNC
 Mini CNC Machine Arduino Based & Adafruit Driver Motor L293D V1 & 2*Mini Stepper CD/DVD Player
 
 ![Figure 2. Drawing robot](https://cdn.instructables.com/FIZ/EIWS/IN4TTEHR/FIZEIWSIN4TTEHR.LARGE.jpg?auto=webp&crop=3:2)
 
+* Fig 3.Example for Cylindrical drawing machine 
 ![Figure 3. Pattern designing on egg](https://i.ytimg.com/vi/0votjYVGK3o/hqdefault.jpg)
 
 ## REFERENCES:
