@@ -5,6 +5,15 @@ Suraj Revankar(425);Shravana kumar (410);Ritika Javalagi(468);Shrikant Roogi(414
 ### Client:
 Prof.Raghu 
 
+
+|           QUESTIONS SUCH AS                     | THIS QUESTION HELPS THE DESIGNER TO|
+|-------------------------------------------------|------------------------------------|
+|1.What kind of designs you prefer?               |                                    |
+|2.How the machine must be driven?                |       Identify clients             |
+|3.What extent of the cylinder shoould be covered?|       objective                    |
+|4.What must the speed of the machine?            |                                    |
+|5.What is used to draw on the cylinder?          |                                    |
+
 ##  OBJECTIVES
 
 1.Draw the desired pattern
