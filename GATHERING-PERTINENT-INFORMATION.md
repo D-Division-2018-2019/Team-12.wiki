@@ -12,15 +12,15 @@ autonomous.
    with simultaneously moving pen and cylinder using a arduino microcontroller as per needed pattern.  
 
 ## DRAWBACKS OF EXISTING MODELS:
-   1. High budget.
-   1. Use of four stepper motor.
-   1. There are very less cylindrical drawing robot existing.
+* High budget.
+* Use of four stepper motor.
+* There are very less cylindrical drawing robot existing.
 
 ## ADVANTAGES OF OUR MODEL:
-   1. Low budget.
-   1. Use of two stepper motor.
-   1. Use of only one X-axis slide along with simultaneous rotation of cylinder.
-   1. Desired design can be drawn.
+   *  Low budget.
+   *  Use of two stepper motor.
+   *  Use of only one X-axis slide along with simultaneous rotation of cylinder.
+   *  Desired design can be drawn.
 
 ##  DIY PROJECTS ON CYLINDRICAL DRAWING ROBOT:
 
