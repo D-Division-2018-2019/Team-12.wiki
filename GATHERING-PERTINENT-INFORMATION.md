@@ -53,7 +53,8 @@ https://www.youtube.com/watch?v=0votjYVGK3o
 |   11   |   2 Pcs Nema 17 Stepper motor |    Accurate positioning    |(https://reprap.org/wiki/NEMA_17_Stepper_motor)|
 |   12   |      Mechanics kit        |                                  |                                                
 
-
+## DETAILS OF COMPONENTS AND SUBCOMPONENTS
+Arduino UNO - Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs.
 
 ##  SOFTWARE USED : 
  1. Arduino IDE
