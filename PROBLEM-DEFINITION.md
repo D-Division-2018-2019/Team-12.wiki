@@ -6,18 +6,19 @@ Suraj Revankar(425);Shravana kumar (410);Ritika Javalagi(468);Shrikant Roogi(414
 Prof.Raghu 
 
 
+
 |           QUESTIONS SUCH AS                     | THIS QUESTION HELPS THE DESIGNER TO|
 |-------------------------------------------------|------------------------------------|
-|1.What kind of patterns you prefer?              |  Establish clients objectives      | 
-|2.What extent of the cylinder shoould be covered?|  Establish clients objectives      |
-|3.What must the speed of the machine?            |  Establish clients objectives      |
-|4.What is used to draw on the cylinder?          |  Establish clients objectives      |
+|1.What kind of patterns you prefer?              |  Establish  objectives      | 
+|2.What extent of the cylinder shoould be covered?|  Establish  objectives      |
+|3.What must the speed of the machine?            |  Establish  objectives      |
+|4.What is used to draw on the cylinder?          |  Establish  objectives      |
 |5.What are the dimensions of the cylinder?       |    Identify constraints            |
 |6.what are the specifications about dimensions of the machine?| Identify constraints          |
-|7.What is the investment of machine preparation? |   Identify constraints             |
+|7.What is the budget of machine preparation? |   Identify constraints             |
 |8.What kind of surface is prefered?              |   Identify constraints             |
 |9.How are the patterns instructed?               |  Establish function                |
-|10.How is machine commandedd and interacted?      |  Establish function                |
+|10.How is machine commanded and interacted?      |  Establish function                |
 |11.In what all axes you want pen to move?        |   Establish function               |
 
 
@@ -28,7 +29,7 @@ Prof.Raghu
 |--------------------------|--------------|
 |1.Source of power supply| Ac source driven|
 |2.Type of object| Hard material|
-|3.Portability of machine| Not necessary|
+|3.Compatability of cylinder used| flexible holder|
 
 ##  OBJECTIVES
 
@@ -42,7 +43,7 @@ Prof.Raghu
 
 5.To use pen for drawing 
 
-###  PAIR WISE COMPARISON CHART
+###  PAIR WISE COMPARISON CHART(PCC)
 
 |Objectives|Desired pattern|To cover full extent |Speed(cyl/20 min)|Usage of pen|Total|
 |---------------------|---------------|---------------------|-----------------|------------|-----| 
