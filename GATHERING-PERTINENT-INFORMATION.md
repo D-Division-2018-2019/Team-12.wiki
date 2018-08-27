@@ -24,10 +24,10 @@ autonomous.
 
 ##  DIY PROJECTS ON CYLINDRICAL DRAWING ROBOT:
 
-drawing robot from www.instructables.com
+Drawing robot from www.instructables.com
 -https://youtu.be/4-5kw9dnq-o
 
-drawing robot from creative buzz.org
+Drawing robot from creative buzz.org
 https://www.youtube.com/watch?v=atkGcfnsK3A
 
 DIY Arduino CNC machine4
