@@ -40,7 +40,7 @@ https://www.youtube.com/watch?v=0votjYVGK3o
 |   8    |     Power supply          |                                  |                                                |
 |   9    |     2M Belt set           |                                  |                                                |
 |   10   |     Soldering kit         |                                  |                                                |
-|   11   |   2 Pcs Nema 17 Stepper motor |    Accurate positioning    |                                            |
+|   11   |   2 Pcs Nema 17 Stepper motor |    Accurate positioning    |(https://reprap.org/wiki/NEMA_17_Stepper_motor)|
 |   12   |      Mechanics kit        |                                  |                                                
 
 
