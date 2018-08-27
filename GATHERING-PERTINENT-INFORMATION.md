@@ -67,7 +67,7 @@ https://www.youtube.com/watch?v=xnZI0ovzb4c
 for creating temporary prototypes and experimenting with circuit design.
 * **Stepper motor driver**-A stepper motor drive is a circuit which is used to drive or run a stepper motor. It is often called a stepper motor driver. A stepper motor drive usually consists of a controller, a driver and the connections to the motor.
 * **Servo motor-** A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors.
-* **Jumper wires**-A jump wire is an electrical wire, or group of them in a cable, with a connector or pin at each end (or sometimes without them – simply "tinned"), which is normally used to interconnect the components of a breadboard or 
+* **Jumper wires**-A jump wire is an electrical wire, or group of them in a cable, with a connector or pin at each ends,which is normally used to interconnect the components of a breadboard or 
 other prototype or test circuit, internally or with other equipment or components, without soldering.
 
 
@@ -91,8 +91,8 @@ other prototype or test circuit, internally or with other equipment or component
 
 ## DIRECT SOLUTION  AVAILABLE:
  
-**SOLUTION 1 **: 
-following steps given in www.instructables.com under DIY arduino controlled bot.
+**SOLUTION 1**: 
+Following steps given in www.instructables.com under DIY arduino controlled bot.
 * Assembling parts according to plan
 * Connections as required
 * Prepare frame for the machine
@@ -100,6 +100,7 @@ following steps given in www.instructables.com under DIY arduino controlled bot.
 * Code for arduino
 
 ## RELATED IMAGES:
+* Fig 1.Drawing robot from instructables.com
 ![Figure 1.cylindrical drawing robot](https://cdn.instructables.com/F8D/TRF0/I85QOYNN/F8DTRF0I85QOYNN.LARGE.jpg)
 
 Mini CNC Machine Arduino Based & Adafruit Driver Motor L293D V1 & 2*Mini Stepper CD/DVD Player
