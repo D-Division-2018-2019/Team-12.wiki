@@ -22,6 +22,9 @@ drawing robot from www.instructables.com
 drawing robot from creative buzz.org
 https://www.youtube.com/watch?v=atkGcfnsK3A
 
+DIY Arduino CNC machine4
+https://www.instructables.com/id/DIY-Arduino-Drawing-Machine/
+
 
 
 * COMPONENTS AND SUBCOMPONENTS USED
