@@ -56,7 +56,7 @@ https://www.youtube.com/watch?v=u6XwKxZuxqk
 |   10   |     Soldering kit         |Heat is generated when current is passsed through high resistant|       |                                             
 |   11   |   2 Pcs Nema 17 Stepper motor |    Accurate positioning    |(https://reprap.org/wiki/NEMA_17_Stepper_motor)|
 |   12   |      Mechanics kit        |                                  |                                                
-|   13   |   Jumper wires            |     Conductivity                |                                            |
+|   13   |   Jumper wires            |     Conductivity                |    https://en.wikipedia.org/wiki/Jump_wire                                     |
 
 ## DETAILS OF COMPONENTS AND SUBCOMPONENTS
 * **Arduino UNO** - Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs.
