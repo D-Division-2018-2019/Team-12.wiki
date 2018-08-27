@@ -45,7 +45,7 @@ https://www.youtube.com/watch?v=0votjYVGK3o
 |   3    |   Bread board       |      For connections|           (https://en.wikipedia.org/wiki/Breadboard) |
 |   4    |     USB Cable             |    Interactor |                                                       |
 |   5    |    X Axis slider      |                           |                                                       
-|   6    | 2 Axis Stepper motor Driver |      |                         (https://www.youtube.com/watch?v=l7u7Vda_uyI) |
+|   6    | 2 Axis Stepper motor Driver |Theory of operation for magnets|   (https://www.youtube.com/watch?v=l7u7Vda_uyI) |
 |   7    |  Mg90S Metal Gear Servo   |  Positioning using feedback  |                                                
 |   8    |     Power supply          |                                  |                                                |
 |   9    |     2M Belt set           |                                  |                                                |
