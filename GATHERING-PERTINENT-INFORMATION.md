@@ -32,7 +32,7 @@ https://www.youtube.com/watch?v=0votjYVGK3o
 |--------|-------------------------|-----------------------------|-------------------------------------------------------|
 |   1    |     Arduino UNO         |    Microcontroller                       |(https://store.arduino.cc/arduino-uno-rev3  )          |
 |   2    |     Pen holder            |                           |                                                       |
-|   3    |   Bread board       |      For connections|                                                       |
+|   3    |   Bread board       |      For connections|           (https://en.wikipedia.org/wiki/Breadboard) |
 |   4    |     USB Cable             |    Interactor |                                                       |
 |   5    |    X Axis slider      |                           |                                                       
 |   6    | 2 Axis Stepper motor Driver |      |                                                |
