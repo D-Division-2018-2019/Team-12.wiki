@@ -64,7 +64,9 @@ https://www.youtube.com/watch?v=u6XwKxZuxqk
 * **Bread board**- It is a construction base for prototyping of electronics. This makes it easy to use 
 for creating temporary prototypes and experimenting with circuit design.
 * **Stepper motor driver**-A stepper motor drive is a circuit which is used to drive or run a stepper motor. It is often called a stepper motor driver. A stepper motor drive usually consists of a controller, a driver and the connections to the motor.
-* **Servo motor-** A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.[1] It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors.
+* **Servo motor-** A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors.
+* **Jumper wires**-A jump wire is an electrical wire, or group of them in a cable, with a connector or pin at each end (or sometimes without them – simply "tinned"), which is normally used to interconnect the components of a breadboard or 
+other prototype or test circuit, internally or with other equipment or components, without soldering.
 
 
 ##  SOFTWARE USED : 
