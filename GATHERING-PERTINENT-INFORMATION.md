@@ -32,15 +32,15 @@ https://www.youtube.com/watch?v=0votjYVGK3o
 |--------|-------------------------|-----------------------------|-------------------------------------------------------|
 |   1    |     Arduino UNO         |    Microcontroller                       |(https://store.arduino.cc/arduino-uno-rev3  )          |
 |   2    |     Pen holder            |                           |                                                       |
-|   3    |   Bread board       |                           |                                                       |
-|   4    |     USB Cable             |                           |                                                       |
+|   3    |   Bread board       |      For connections|                                                       |
+|   4    |     USB Cable             |    Interactor |                                                       |
 |   5    |    X Axis slider      |                           |                                                       
-|   6    | 2 Axis Stepper motor Driver |                                |                                                |
-|   7    |  Mg90S Metal Gear Servo   |                                  |                                                
+|   6    | 2 Axis Stepper motor Driver |      |                                                |
+|   7    |  Mg90S Metal Gear Servo   |  Positioning using feedback  |                                                
 |   8    |     Power supply          |                                  |                                                |
 |   9    |     2M Belt set           |                                  |                                                |
 |   10   |     Soldering kit         |                                  |                                                |
-|   11   |   2 Pcs Nema 17 Stepper motor |                                  |                                            |
+|   11   |   2 Pcs Nema 17 Stepper motor |    Accurate positioning    |                                            |
 |   12   |      Mechanics kit        |                                  |                                                
 
 
