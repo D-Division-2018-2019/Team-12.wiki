@@ -73,6 +73,9 @@ following steps given in www.instructables.com under DIY arduino controlled bot.
 * Connecting pen arm 
 * Code for arduino
 ![Figure 1.cylindrical drawing robot](https://cdn.instructables.com/F8D/TRF0/I85QOYNN/F8DTRF0I85QOYNN.LARGE.jpg)
+
+
+
 **REFERENCES**
 BOOK:
  [1]Brock craft ,Arduino projects for dummies,John Wiley & sons,ltd. Choosing your Arduino or Arduino kit Working of breadboards
