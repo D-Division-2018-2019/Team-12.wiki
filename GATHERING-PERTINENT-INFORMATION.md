@@ -29,7 +29,7 @@ https://www.instructables.com/id/DIY-Arduino-Drawing-Machine/
 
 | SL no  |    Components required  |      Working principle      |                        Links                          |
 |--------|-------------------------|-----------------------------|-------------------------------------------------------|
-|   1    |     Arduino UNO         |                             |[arduino](https://store.arduino.cc/arduino-uno-rev3)   |
+|   1    |     Arduino UNO         |                             |(https://store.arduino.cc/arduino-uno-rev3  )          |
 ---------|---------------------------|---------------------------|-------------------------------------------------------|
 |   2    |     Pen holder            |                           |                                                       |
 --------|---------------------------|---------------------------|-------------------------------------------------------|
