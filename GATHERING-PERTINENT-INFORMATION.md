@@ -26,8 +26,6 @@ https://www.instructables.com/id/DIY-Arduino-Drawing-Machine/
 Egg drawing robot (youtube)
 https://www.youtube.com/watch?v=0votjYVGK3o
 
-https://www.flickr.com/photos/euphy/13742557255/in/photostream/
-
 ##  COMPONENTS AND SUBCOMPONENTS USED:
 
 | SL no  |    Components required  |      Working principle      |                        Links                          |
