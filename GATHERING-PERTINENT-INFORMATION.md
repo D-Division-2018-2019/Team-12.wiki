@@ -41,7 +41,7 @@ https://www.youtube.com/watch?v=0votjYVGK3o
 | SL no  |    Components required  |      Working principle      |                        Links                          |
 |--------|-------------------------|-----------------------------|-------------------------------------------------------|
 |   1    |     Arduino UNO         |    Microcontroller          |(https://store.arduino.cc/arduino-uno-rev3  )          |
-|   2    |     Pen holder            |                           |                                                       |
+|   2    |     Pen holder            | For proper design making|                                                       |
 |   3    |   Bread board       |      For connections|           (https://en.wikipedia.org/wiki/Breadboard) |
 |   4    |     USB Cable             |    Interactor |                                                       |
 |   5    |    X Axis slider      |                           |                                                       
