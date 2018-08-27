@@ -26,9 +26,9 @@ https://www.youtube.com/watch?v=atkGcfnsK3A
 
 * COMPONENTS AND SUBCOMPONENTS USED
 
-| SL no  |    Components required    |      Working principle    |                        Links                          |
-|--------|---------------------------|---------------------------|-------------------------------------------------------|
-|   1    |     Arduino UNO                                       |[arduino](https://store.arduino.cc/arduino-uno-rev3 0  |                                 |        |                           |                           |                                                       |
+| SL no  |    Components required  |      Working principle      |                        Links                          |
+|--------|-------------------------|-----------------------------|-------------------------------------------------------|
+|   1    |     Arduino UNO         |                             |[arduino](https://store.arduino.cc/arduino-uno-rev3 0  |
 |--------|---------------------------|---------------------------|-------------------------------------------------------|
 |   2    |     Pen holder            |                           |                                                       |
 |--------|---------------------------|---------------------------|-------------------------------------------------------|
