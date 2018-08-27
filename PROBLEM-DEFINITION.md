@@ -17,6 +17,7 @@ Prof.Raghu
 
 5.To use pen for drawing 
 
+# PAIR WISE COMPARISON CHART
 
 |Objectives|Desired pattern|To cover full extent |Speed(cyl/20 min)|Usage of pen|Total|
 |----------|---------------|---------------------|-----------------|------------|-----| 
