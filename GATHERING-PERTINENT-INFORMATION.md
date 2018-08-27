@@ -1,4 +1,4 @@
-## INTRODUCTION
+## INTRODUCTION:
 
  The robot is a  drawing machine that creates a text and images using pens, markers. The creators build it as a useful tool in industries as well as an easy and interchangeable way to decorate the vessels, glass, etc., The robot draws its image either from an app or from files that usersupload themselves. And the machine should reach its goal within desired time.Basically our project, cylindrical drawing robot- Here the robot arm is used and the pen attached with it is used to  move across xy plane. The control system may be embedded within or users upload themselves. It can be autonomous or semi- 
 autonomous.
@@ -58,7 +58,7 @@ https://www.youtube.com/watch?v=u6XwKxZuxqk
 |   12   |      Mechanics kit        |                                  |                                                
 |   13   |   Jumper wires            |     Conductivity                |                                            |
 
-## DETAILS OF COMPONENTS AND SUBCOMPONENTS
+## DETAILS OF COMPONENTS AND SUBCOMPONENTS:
 * **Arduino UNO** - Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs.
 * **Stepper motor**-A stepper motor is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.
 * **Bread board**- It is a construction base for prototyping of electronics. This makes it easy to use 
@@ -85,7 +85,7 @@ for creating temporary prototypes and experimenting with circuit design.
 |   -    |         TOTAL              |        3744                 |
 
 
-## DIRECT SOLUTION  AVAILABLE
+## DIRECT SOLUTION  AVAILABLE:
  
 SOLUTION 1 : 
 following steps given in www.instructables.com under DIY arduino controlled bot.
@@ -104,7 +104,7 @@ Mini CNC Machine Arduino Based & Adafruit Driver Motor L293D V1 & 2*Mini Stepper
 
 ![Figure 3. Pattern designing on egg](https://i.ytimg.com/vi/0votjYVGK3o/hqdefault.jpg)
 
-## REFERENCES
+## REFERENCES:
 BOOK:
  [1]Brock craft ,Arduino projects for dummies,John Wiley & sons,ltd. Choosing your Arduino or Arduino kit Working of breadboards
 link for the book refered
