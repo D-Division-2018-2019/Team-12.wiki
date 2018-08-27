@@ -30,11 +30,11 @@ https://www.youtube.com/watch?v=0votjYVGK3o
 
 | SL no  |    Components required  |      Working principle      |                        Links                          |
 |--------|-------------------------|-----------------------------|-------------------------------------------------------|
-|   1    |     Arduino UNO         |                             |(https://store.arduino.cc/arduino-uno-rev3  )          |
+|   1    |     Arduino UNO         |    Microcontroller                       |(https://store.arduino.cc/arduino-uno-rev3  )          |
 |   2    |     Pen holder            |                           |                                                       |
-|   3    |  PCB or Bread board       |                           |                                                       |
+|   3    |   Bread board       |                           |                                                       |
 |   4    |     USB Cable             |                           |                                                       |
-|   5    |    X & Y Axis slider      |                           |                                                       
+|   5    |    X Axis slider      |                           |                                                       
 |   6    | 2 Axis Stepper motor Driver |                                |                                                |
 |   7    |  Mg90S Metal Gear Servo   |                                  |                                                
 |   8    |     Power supply          |                                  |                                                |
