@@ -54,11 +54,11 @@ Cost estimation:
 
 | Si no  |    Components reqired      |          Cost               |
 |--------|----------------------------|-----------------------------|
-|   1    |       Arduino Kit          |                             |
-|   2    |      Mechanical kit        |                             |
-|   3    |      Soldering kit         |                             |                
-|   4    |      Stepper motor         |                             |
-|   5    |(Mg 90s) Metal gear servo   |                             |                             
-|   6    |     2M belt set            |                             |                             
-|   7    |     X-Y Axis sladder       |                             |                             
-|   8    |         TOTAL              |                             |
+|   1    |       Arduino Kit          |        1499                 |
+|   2    |      Mechanical kit        |         749                 |
+|   3    |      Soldering kit         |         249                 |                
+|   4    |      Stepper motor         |        1850                 |
+|   5    |(Mg 90s) Metal gear servo   |         370                 |                             
+|   6    |     2M belt set            |         325                 |                             
+|   7    |     X-Y Axis sladder       |         899                 |                             
+|   8    |         TOTAL              |        5941                 |
