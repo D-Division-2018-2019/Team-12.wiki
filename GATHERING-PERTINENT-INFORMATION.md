@@ -52,7 +52,7 @@ https://www.youtube.com/watch?v=0votjYVGK3o
 
 ## Cost estimation:
 
-| Si no  |    Components reqired      |      Cost(in Rs)            |
+| SI no  |    Components required     |      Cost(in Rs)            |
 |--------|----------------------------|-----------------------------|
 |   1    |       Arduino Kit          |         700                |
 |   2    |      Mechanical kit        |         399                 |                
