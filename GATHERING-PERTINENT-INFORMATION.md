@@ -56,6 +56,6 @@ https://www.instructables.com/id/DIY-Arduino-Drawing-Machine/
 |   13   |      Nuts and Bolds       |                                  |                                                |
 |--------|---------------------------|----------------------------------|------------------------------------------------|
 
-** Software used : 
+* Software used : 
  1. Arduino IDE
  1. Matlab(with arduino IO)
