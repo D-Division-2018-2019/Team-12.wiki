@@ -36,9 +36,11 @@ https://www.instructables.com/id/DIY-Arduino-Drawing-Machine/
 Egg drawing robot (youtube)
 https://www.youtube.com/watch?v=0votjYVGK3o
 
-Polar drawing machine (youtube)
+Polar drawing machine (engineersgarage.com)
 https://www.youtube.com/watch?v=u6XwKxZuxqk
 
+CNC drawing machine(forum.arduino.cc)
+https://www.youtube.com/watch?v=xnZI0ovzb4c
 
 ##  COMPONENTS AND SUBCOMPONENTS USED:
 
