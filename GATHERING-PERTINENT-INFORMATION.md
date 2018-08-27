@@ -9,8 +9,18 @@ autonomous.
    function but the surface could be different.Robots drawing on cylindrical objects are rarely seen and used.We easily 
    get machines and robots drawing on plane surface .There are some models done by enthusiasts wherein computer operated 
    arduino microcontroller do desired design and pattern on plane surfaces .Studying these machines a robot can be made 
-   with simultaneously moving pen and cylinder using a arduino microcontroller as per needed pattern
+   with simultaneously moving pen and cylinder using a arduino microcontroller as per needed pattern.  
 
+## DRAWBACKS OF EXISTING MODELS:
+   1. High budget.
+   1. Use of four stepper motor.
+   1. There are very less cylindrical drawing robot existing.
+
+## ADVANTAGES OF OUR MODEL:
+   1. Low budget.
+   1. Use of two stepper motor.
+   1. Use of only one X-axis slide along with simultaneous rotation of cylinder.
+   1. Desired design can be drawn.
 
 ##  DIY PROJECTS ON CYLINDRICAL DRAWING ROBOT:
 
