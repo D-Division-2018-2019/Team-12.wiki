@@ -8,13 +8,27 @@ Prof.Raghu
 
 |           QUESTIONS SUCH AS                     | THIS QUESTION HELPS THE DESIGNER TO|
 |-------------------------------------------------|------------------------------------|
-|1.What kind of designs you prefer?               |  Establish clients objectives      | 
+|1.What kind of patterns you prefer?              |  Establish clients objectives      | 
 |2.What extent of the cylinder shoould be covered?|  Establish clients objectives      |
 |3.What must the speed of the machine?            |  Establish clients objectives      |
 |4.What is used to draw on the cylinder?          |  Establish clients objectives      |
 |5.What are the dimensions of the cylinder?       |    Identify constraints            |
+|6.what are the specifications about dimensions of the machine?| Identify constraints          |
 |6.What is the investment of machine preparation? |   Identify constraints             |
 |7.What kind of surface is prefered?              |   Identify constraints             |
+|8.How are the patterns instructed?               |  Establish function                |
+|9.How is machine commandedd and interacted?      |  Establish function                |
+|10.In what all axes you want pen to move?        |   Establish function               |
+
+
+
+
+
+|OBSERVATION FROM SURVEY   |  REQUIREMENTS|
+|--------------------------|--------------|
+|1.Source of power supply| Ac source driven|
+|2.Type of object| Hard material|
+|3.Portability of machine| Not necessary|
 
 ##  OBJECTIVES
 
@@ -47,7 +61,7 @@ Style and patterns are to be created on cylindrical objects like flower vase,bot
 
 ## CONSTRAINTS
 
- 1. Dimensions of the cylinder must be 
+ 1. Dimensions of the machine must be 
    l- 30cm , b- 20cm, h- 30cm
 
 2. Dimensions of cylinder would be h-25cm,  d- 7cm
