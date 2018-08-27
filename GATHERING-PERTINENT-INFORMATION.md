@@ -50,7 +50,7 @@ https://www.youtube.com/watch?v=0votjYVGK3o
  1. Matlab(with arduino IO)
 
 
-Cost estimation:
+## Cost estimation:
 
 | Si no  |    Components reqired      |      Cost(in Rs)            |
 |--------|----------------------------|-----------------------------|
