@@ -56,14 +56,15 @@ https://www.youtube.com/watch?v=u6XwKxZuxqk
 |   10   |     Soldering kit         |Heat is generated when current is passsed through high resistant|       |                                             
 |   11   |   2 Pcs Nema 17 Stepper motor |    Accurate positioning    |(https://reprap.org/wiki/NEMA_17_Stepper_motor)|
 |   12   |      Mechanics kit        |                                  |                                                
+|   13   |   Jumper wires            |     Conductivity                |                                            |
 
 ## DETAILS OF COMPONENTS AND SUBCOMPONENTS
-* Arduino UNO - Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs.
-* Stepper motor-A stepper motor is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.
-* Bread board- It is a construction base for prototyping of electronics. This makes it easy to use 
+* **Arduino UNO** - Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs.
+* **Stepper motor**-A stepper motor is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.
+* **Bread board**- It is a construction base for prototyping of electronics. This makes it easy to use 
 for creating temporary prototypes and experimenting with circuit design.
-* Stepper motor driver-A stepper motor drive is a circuit which is used to drive or run a stepper motor. It is often called a stepper motor driver. A stepper motor drive usually consists of a controller, a driver and the connections to the motor.
-* Servo motor- A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.[1] It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors.
+* **Stepper motor driver**-A stepper motor drive is a circuit which is used to drive or run a stepper motor. It is often called a stepper motor driver. A stepper motor drive usually consists of a controller, a driver and the connections to the motor.
+* **Servo motor-** A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.[1] It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors.
 
 
 ##  SOFTWARE USED : 
