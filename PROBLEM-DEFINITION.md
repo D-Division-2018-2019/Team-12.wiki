@@ -51,6 +51,15 @@ Prof.Raghu
 |Speed(cyl/20min)     | 0             |        0            |   ***           |     1      | 1   |
 |Usage of pen         |    0          |      0              |     0           |  ***       | 0   |
   
+* Rank of objectives in decreasing order:-
+
+1.Desired pattern
+
+2.To cover full extent of the object
+
+3.Speed (cyl/20min)
+
+4.Usage of pen
 
 
   
