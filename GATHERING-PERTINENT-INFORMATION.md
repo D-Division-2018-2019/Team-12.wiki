@@ -12,7 +12,7 @@ autonomous.
    with simultaneously moving pen and cylinder using a arduino microcontroller as per needed pattern
 
 
-##  DIY projects on cylindrical drawing robot:
+##  DIY PROJECTS ON CYLINDRICAL DRAWING ROBOT:
 
 drawing robot from www.instructables.com
 -https://youtu.be/4-5kw9dnq-o
@@ -45,12 +45,12 @@ https://www.youtube.com/watch?v=0votjYVGK3o
 
 
 
-##  Software used : 
+##  SOFTWARE USED : 
  1. Arduino IDE
  1. Matlab(with arduino IO)
 
 
-## Cost estimation:
+## COST ESTIMATION:
 
 | SI no  |    Components required     |      Cost(in Rs)            |
 |--------|----------------------------|-----------------------------|
