@@ -111,6 +111,9 @@ Mini CNC Machine Arduino Based & Adafruit Driver Motor L293D V1 & 2*Mini Stepper
 * Fig 3.Example for Cylindrical drawing machine 
 ![Figure 3. Pattern designing on egg](https://i.ytimg.com/vi/0votjYVGK3o/hqdefault.jpg)
 
+* Fig 4.Basic diagram of connections
+![fig 4](http://www.projehocam.com/wp-content/uploads/minicncdevre.jpg)
+
 ## REFERENCES:
 ### BOOK:
  [1]Brock craft ,Arduino projects for dummies,John Wiley & sons,ltd. Choosing your Arduino or Arduino kit Working of breadboards
