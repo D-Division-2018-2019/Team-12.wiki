@@ -23,9 +23,8 @@ https://www.youtube.com/watch?v=atkGcfnsK3A
 DIY Arduino CNC machine4
 https://www.instructables.com/id/DIY-Arduino-Drawing-Machine/
 
+Egg drawing robot (youtube)
 https://www.youtube.com/watch?v=0votjYVGK3o
-
-
 
 * COMPONENTS AND SUBCOMPONENTS USED
 
