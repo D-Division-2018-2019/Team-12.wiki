@@ -12,7 +12,7 @@ autonomous.
    with simultaneously moving pen and cylinder using a arduino microcontroller as per needed pattern
 
 
-* DIY projects on cylindrical drawing robot
+##  DIY projects on cylindrical drawing robot
 
 drawing robot from www.instructables.com
 -https://youtu.be/4-5kw9dnq-o
@@ -26,7 +26,7 @@ https://www.instructables.com/id/DIY-Arduino-Drawing-Machine/
 Egg drawing robot (youtube)
 https://www.youtube.com/watch?v=0votjYVGK3o
 
-* COMPONENTS AND SUBCOMPONENTS USED
+##  COMPONENTS AND SUBCOMPONENTS USED
 
 | SL no  |    Components required  |      Working principle      |                        Links                          |
 |--------|-------------------------|-----------------------------|-------------------------------------------------------|
@@ -45,6 +45,6 @@ https://www.youtube.com/watch?v=0votjYVGK3o
 |   13   |      Nuts and Bolds       |                                  |                                                |
 
 
-* Software used : 
+##  Software used : 
  1. Arduino IDE
  1. Matlab(with arduino IO)
