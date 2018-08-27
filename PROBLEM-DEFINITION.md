@@ -8,11 +8,13 @@ Prof.Raghu
 
 |           QUESTIONS SUCH AS                     | THIS QUESTION HELPS THE DESIGNER TO|
 |-------------------------------------------------|------------------------------------|
-|1.What kind of designs you prefer?               |                                    |
-|2.How the machine must be driven?                |       Identify clients             |
-|3.What extent of the cylinder shoould be covered?|       objective                    |
-|4.What must the speed of the machine?            |                                    |
-|5.What is used to draw on the cylinder?          |                                    |
+|1.What kind of designs you prefer?               |  Establish clients objectives      | 
+|2.What extent of the cylinder shoould be covered?|  Establish clients objectives      |
+|3.What must the speed of the machine?            |  Establish clients objectives      |
+|4.What is used to draw on the cylinder?          |  Establish clients objectives      |
+|5.What are the dimensions of the cylinder?       |    Identify constraints            |
+|6.What is the investment of machine preparation? |   Identify constraints             |
+|7.What kind of surface is prefered?              |   Identify constraints             |
 
 ##  OBJECTIVES
 
