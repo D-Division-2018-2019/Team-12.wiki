@@ -58,7 +58,7 @@ https://www.youtube.com/watch?v=xnZI0ovzb4c
 |   10   |     Soldering kit         |Heat is generated when current is passsed through high resistant|       |                                             
 |   11   |   2 Pcs Nema 17 Stepper motor |    Accurate positioning    |(https://reprap.org/wiki/NEMA_17_Stepper_motor)|
 |   12   |      Mechanics kit        |                                  |                                                
-|   13   |   Jumper wires            |     Conductivity                |                                            |
+|   13   |   Jumper wires            |     Conductivity                |         https://en.wikipedia.org/wiki/Jump_wire                                   |
 
 ## DETAILS OF COMPONENTS AND SUBCOMPONENTS:
 * **Arduino UNO** - Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs.
@@ -91,7 +91,7 @@ other prototype or test circuit, internally or with other equipment or component
 
 ## DIRECT SOLUTION  AVAILABLE:
  
-SOLUTION 1 : 
+**SOLUTION 1 **: 
 following steps given in www.instructables.com under DIY arduino controlled bot.
 * Assembling parts according to plan
 * Connections as required
@@ -109,7 +109,7 @@ Mini CNC Machine Arduino Based & Adafruit Driver Motor L293D V1 & 2*Mini Stepper
 ![Figure 3. Pattern designing on egg](https://i.ytimg.com/vi/0votjYVGK3o/hqdefault.jpg)
 
 ## REFERENCES:
-BOOK:
+### BOOK:
  [1]Brock craft ,Arduino projects for dummies,John Wiley & sons,ltd. Choosing your Arduino or Arduino kit Working of breadboards
 link for the book refered
  https://books.google.co.in/books?id=YM8AQKa9nHIC&printsec=frontcover&dq=arduino+projects&hl=en&sa=X&ved=0ahUKEwi3uqr0yo3dAhUDSY8KHeTcBlAQ6AEIKTAA#v=onepage&q=arduino%20projects&f=false
@@ -119,7 +119,7 @@ link for the book refered
 link of the book refered
 https://books.google.co.in/books?id=FkvCeLBgFA0C&printsec=frontcover&dq=arduino+drawing+robot&hl=en&sa=X&ved=0ahUKEwiD3pzIzo3dAhUiSo8KHdVtDgMQ6AEIKDAA#v=onepage&q=arduino%20drawing%20robot&f=false
 
-webpages:
+### Webpages:
 https://www.youtube.com/watch?v=2VFOU-WUQIY&t=67s
 https://www.youtube.com/watch?v=E9p_zA0w-XM
 
