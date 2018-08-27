@@ -56,7 +56,7 @@ https://www.youtube.com/watch?v=u6XwKxZuxqk
 |   10   |     Soldering kit         |Heat is generated when current is passsed through high resistant|       |                                             
 |   11   |   2 Pcs Nema 17 Stepper motor |    Accurate positioning    |(https://reprap.org/wiki/NEMA_17_Stepper_motor)|
 |   12   |      Mechanics kit        |                                  |                                                
-|   13   |   Jumper wires            |     Conductivity                |    https://en.wikipedia.org/wiki/Jump_wire                                     |
+|   13   |   Jumper wires            |     Conductivity                |                                            |
 
 ## DETAILS OF COMPONENTS AND SUBCOMPONENTS
 * **Arduino UNO** - Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs.
@@ -102,7 +102,7 @@ Mini CNC Machine Arduino Based & Adafruit Driver Motor L293D V1 & 2*Mini Stepper
 
 ![Figure 2. Drawing robot](https://cdn.instructables.com/FIZ/EIWS/IN4TTEHR/FIZEIWSIN4TTEHR.LARGE.jpg?auto=webp&crop=3:2)
 
-![Figure 3. ](https://i.ytimg.com/vi/0votjYVGK3o/hqdefault.jpg)
+![Figure 3. Pattern designing on egg](https://i.ytimg.com/vi/0votjYVGK3o/hqdefault.jpg)
 
 ## REFERENCES
 BOOK:
