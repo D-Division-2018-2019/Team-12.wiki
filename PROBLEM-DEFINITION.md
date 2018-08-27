@@ -77,35 +77,4 @@ The dimensions of the machine should be 30 cms in length , 20cms in breadth and 
 Machine must be able to draw computerised patterns, it should interact with the computer, it should hold and rotate the cylinder and move the pen as required.
 
 
-## List of components Required
-
- ###     Mechanical
-   1.  Mechanix kit
-   1.  Nuts and bolts
-   1.  Pen holder
-   1.  2x caster wheels
-
- ###   Electronics
-   1.  Arduino uno
-   1.  PCB or Bread board
-   1.  Power supply
-   1.  USB cable
-   1.  X axis slider
-   1.  4 stepper motor (17)
-
- ###   Servo motors
-   1.   servos
-
- ###   Tools
-   1.  Soldering iron
-   1.  Soldering wire
-   1.  Screw driver
-   1.  Drilling machine
-
- ###    Software
-   1.  Arduino IDE
-   1.  Matlab (with Arduino IO)
-
-    
-
 
