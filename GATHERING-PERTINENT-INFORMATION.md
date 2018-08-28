@@ -2,6 +2,8 @@
 
  Robotics is an exceptional engineering science that deals with the design,modelling,control and use of robots.Today robots helps people in many aspects in daily life and these are used in wide range that is from small toys to industrial robots. Robots are particularly programmed by computers that are capable of doing series of action automatically.
 
+As the technology increases, robots not only become self-sufficient through autonomous behaviour but actually manipulate the world around them. Robots are capable of amazing feats of strength, speed, and seemingly intelligent decisions; however this last ability is entirely dependent upon the continuing development of machine intelligence and logical routines .
+
 
 The robot is a  drawing machine that creates a text and images using pens, markers. The creators build it as a useful tool in industries as well as an easy and interchangeable way to decorate the vessels, glass, etc., The robot draws its image either from an app or from files that users upload themselves. And the machine should reach its goal within desired time.Basically our project, cylindrical drawing robot- Here the robot arm is used and the pen attached with it is used to  move across xy plane. The control system may be embedded within or users upload themselves. 
 
