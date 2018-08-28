@@ -145,7 +145,7 @@ Following steps given in www.instructables.com under DIY arduino controlled bot.
 * Connections as required
 * Prepare frame for the machine
 * Connecting pen arm 
-* Code for arduino
+* Code for arduino [10]
 
 **SOLUTION 2**
 CNC plotter using CD Driver -Arduino based taken from www.istructables.com as shown in fig 2.1
@@ -160,7 +160,7 @@ Parts list
 
 * Testing the components 
 
-* Uploading the CNC code
+* Uploading the CNC code [9]
 
                                                           
 ![fig 2.1](https://cdn.instructables.com/F0P/ZJ2X/IDZSI2P0/F0PZJ2XIDZSI2P0.LARGE.jpg)
@@ -237,12 +237,12 @@ https://books.google.co.in/books?id=FkvCeLBgFA0C&printsec=frontcover&dq=arduino+
 
 
 ## JOURNAL: 
-ARDUINO USAGE GUIDE
+[9]ARDUINO USAGE GUIDE
 Leo Louis,WORKING PRINCIPLE OF ARDUINO AND USING ITAS A TOOL FOR STUDY AND RESEARCH,International Journal of Control, Automation, Communication and Systems (IJCACS), Vol.1, No.2, April 2016
 https://airccse.com/ijcacs/papers/1216ijcacs03.pdf
 
 ### Webpages:
-The Drawing Machine
+[10]The Drawing Machine
 https://create.arduino.cc/projecthub/kramick/the-drawing-machine-05f7df
 
 Youtube
