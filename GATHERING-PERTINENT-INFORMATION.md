@@ -122,6 +122,10 @@ for creating temporary prototypes and experimenting with circuit design.[a]
 
 * fig.bread board [i.9]
 * **Stepper motor driver**-A stepper motor drive is a circuit which is used to drive or run a stepper motor. It is often  called a stepper motor driver. A stepper motor drive usually consists of a controller, a driver and the connections to the motor.[a]
+
+![stepper  moter driver](https://images-na.ssl-images-amazon.com/images/I/51tl%2BYMAK2L._SX342_.jpg)
+
+* fig.steppermoter driver[i.13]
 * **Servo motor-** A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors.[c]
 * **Jumper wires**-A jump wire is an electrical wire, or group of them in a cable, with a connector or pin at each ends,which is normally used to interconnect the components of a breadboard or 
 other prototype or test circuit, internally or with other equipment or components, without soldering.[a]
@@ -235,6 +239,8 @@ Mini CNC Machine Arduino Based & Adafruit Driver Motor L293D V1 & 2*Mini Stepper
 [i.11] (https://www.exploringarduino.com/wp-content/uploads/2013/05/45040-dscn0624-400x300.jpg)
 
 [i.12] (https://cdn-shop.adafruit.com/413x309/324-03.jpg)
+
+[i.13] (https://images-na.ssl-images-amazon.com/images/I/51tl%2BYMAK2L._SX342_.jpg)
 
 ## BOOK:
  [a]Brock craft ,Arduino projects for dummies,John Wiley & sons,ltd. Choosing your Arduino or Arduino kit Working of breadboards
