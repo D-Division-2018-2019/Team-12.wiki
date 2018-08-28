@@ -142,10 +142,17 @@ stepper motors with your Arduino board, controlling the speed and direction of e
 ![stpm](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/520x330/604a3538c15e081937dbfbd20aa60aad/A/0/A000079_featured_2.jpg)
 
 ##  SOFTWARE USED : 
- 1. Arduino IDE
+1. Arduino IDE
 https://www.arduino.cc/en/Guide/Windows
- 1. Matlab(with arduino IO)
+
+2. Matlab(with arduino IO)
 http://playground.arduino.cc/Interfacing/Matlab
+
+ 3.Benbox
+https://forum.makeblock.com/t/laser-engraver-software-update-for-xy-plotter-v2-0-v2-02-benbox-2-12-45/869
+
+ 4.Mdraw
+https://makebot.in/apps/
 
 ## COST ESTIMATION:
 
