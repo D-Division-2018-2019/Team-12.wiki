@@ -127,6 +127,9 @@ for creating temporary prototypes and experimenting with circuit design.[a]
 
 * fig.steppermoter driver[i.13]
 * **Servo motor-** A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors.[c]
+
+![servo moter](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP8HJkfck-RHLgjPvbBsAdmdPLRKf16v0PjEHJWxt8LD2assH9)
+* fig.servo moter[i.14]
 * **Jumper wires**-A jump wire is an electrical wire, or group of them in a cable, with a connector or pin at each ends,which is normally used to interconnect the components of a breadboard or 
 other prototype or test circuit, internally or with other equipment or components, without soldering.[a]
 
@@ -242,6 +245,7 @@ Mini CNC Machine Arduino Based & Adafruit Driver Motor L293D V1 & 2*Mini Stepper
 
 [i.13] (https://images-na.ssl-images-amazon.com/images/I/51tl%2BYMAK2L._SX342_.jpg)
 
+[i.14](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP8HJkfck-RHLgjPvbBsAdmdPLRKf16v0PjEHJWxt8LD2assH9)
 ## BOOK:
  [a]Brock craft ,Arduino projects for dummies,John Wiley & sons,ltd. Choosing your Arduino or Arduino kit Working of breadboards
 link for the book refered
