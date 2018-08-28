@@ -1,14 +1,14 @@
 ## INTRODUCTION:
 
- Robotics is an exceptional engineering science that deals with the design,modelling,control and use of robots.Today robots helps people in many aspects in daily life and these are used in wide range that is from small toys to industrial robots. Robots are particularly programmed by computers that are capable of doing series of action automatically.[1.1]
+ Robotics is an exceptional engineering science that deals with the design,modelling,control and use of robots.Today robots helps people in many aspects in daily life and these are used in wide range that is from small toys to industrial robots. Robots are particularly programmed by computers that are capable of doing series of action automatically.[1]
 
-As the technology increases, robots not only become self-sufficient through autonomous behaviour but actually manipulate the world around them. Robots are capable of amazing feats of strength, speed, and seemingly intelligent decisions; however this last ability is entirely dependent upon the continuing development of machine intelligence and logical routines.[1.2]
+As the technology increases, robots not only become self-sufficient through autonomous behaviour but actually manipulate the world around them. Robots are capable of amazing feats of strength, speed, and seemingly intelligent decisions; however this last ability is entirely dependent upon the continuing development of machine intelligence and logical routines.[2]
 
 
-The robot is a  drawing machine that creates a text and images using pens, markers. The creators build it as a useful tool in industries as well as an easy and interchangeable way to decorate the vessels, glass, etc., The robot draws its image either from an app or from files that users upload themselves. And the machine should reach its goal within desired time.Basically our project, cylindrical drawing robot- Here the robot arm is used and the pen attached with it is used to  move across xy plane. The control system may be embedded within or users upload themselves.[1.3]
+The robot is a  drawing machine that creates a text and images using pens, markers. The creators build it as a useful tool in industries as well as an easy and interchangeable way to decorate the vessels, glass, etc., The robot draws its image either from an app or from files that users upload themselves. And the machine should reach its goal within desired time.Basically our project, cylindrical drawing robot- Here the robot arm is used and the pen attached with it is used to  move across xy plane. The control system may be embedded within or users upload themselves.[3]
 
 ![fig 0](https://i.ytimg.com/vi/gTH3VjvCfpA/maxresdefault.jpg)
-*   Figure 1: Drawing robot[i.1]
+*   Figure 1: Drawing robot[4]
 
 ##  EXISTING SOLUTIONS:
 
@@ -35,7 +35,7 @@ electronic data source such as an Additive Manufacturing File
 Link:https://en.wikipedia.org/wiki/3D_printing
 
 ![fig](https://assets.pcmag.com/media/images/464636-how-to-buy-a-3d-printer.jpg?thumb=y&width=810&height=456)
-*  Figure 7:3D printer [i.7]
+*  Figure 7:3D printer [5]
 
 
 Many more examples do exist from which we have a lot of things to learn such as the traditional lathe machine.It has
@@ -47,7 +47,7 @@ Cutting operations are performed with a cutting tool fed either parallel or at r
 Link:https://openoregon.pressbooks.pub/manufacturingprocesses45/chapter/chapter-unit-1-the-engine-lathe/
 
 ![fig](https://5.imimg.com/data5/IM/YS/MY-19735826/lathe-machines-500x500.jpg)
-* Fig 8. Lathe machine [i.8]
+* Fig 8. Lathe machine [6]
 ## DRAWBACKS OF EXISTING MODELS:
 * High budget.
 * Use of four stepper motor.
@@ -57,9 +57,9 @@ Link:https://openoregon.pressbooks.pub/manufacturingprocesses45/chapter/chapter-
    *  Low budget.
    *  Use of two stepper motor.
    *  Use of only one X-axis slide along with simultaneous rotation of cylinder.
-   *  Desired design can be drawn.[11]
+   *  Desired design can be drawn.[7]
 
-Example of our expected project [12]
+Example of our expected project [8]
 https://www.instructables.com/id/Mini-CNC-Plotter-Arduino-Based/
 
 ##  DIY PROJECTS ON CYLINDRICAL DRAWING ROBOT:
@@ -107,33 +107,33 @@ https://www.youtube.com/watch?v=xnZI0ovzb4c
 
 
 ## DETAILS OF COMPONENTS AND SUBCOMPONENTS:
-* **Arduino UNO** - Arduino is a micro-controller which is used to coordinate actuators using sensors and commands sent by the IDE. Arduino boards are able to read inputs.[b]
+* **Arduino UNO** - Arduino is a micro-controller which is used to coordinate actuators using sensors and commands sent by the IDE. Arduino boards are able to read inputs.[9]
 ![arduino](https://5.imimg.com/data5/MF/JK/GLADMIN-30209870/arduino-uno-r3-500x500.png)
 
-fig. arduino UNO [i.10]
-* **Stepper motor**-A stepper motor is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.[a]
+fig. arduino UNO [10]
+* **Stepper motor**-A stepper motor is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.[11]
 ![sm](https://cdn-shop.adafruit.com/413x309/324-03.jpg)
-* fig.stepper motor[i.12]
+* fig.stepper motor[12]
 * **Bread board**- It is a construction base for prototyping of electronics. This makes it easy to use 
-for creating temporary prototypes and experimenting with circuit design.[a]
+for creating temporary prototypes and experimenting with circuit design.[11]
 
 ![bread board](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYuB4iBc5g-Qh65P-60OXcYlsBzenxEMlOSdhPZappUlxBPNHAyg)
 
-* fig.bread board [i.9]
-* **Stepper motor driver**-A stepper motor drive is a circuit which is used to drive or run a stepper motor. It is often  called a stepper motor driver. A stepper motor drive usually consists of a controller, a driver and the connections to the motor.[a]
+* fig.bread board [13]
+* **Stepper motor driver**-A stepper motor drive is a circuit which is used to drive or run a stepper motor. It is often  called a stepper motor driver. A stepper motor drive usually consists of a controller, a driver and the connections to the motor.[11]
 
 ![stepper  moter driver](https://images-na.ssl-images-amazon.com/images/I/51tl%2BYMAK2L._SX342_.jpg)
 
-* fig.steppermoter driver[i.13]
-* **Servo motor-** A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors.[c]
+* fig.steppermoter driver[14]
+* **Servo motor-** A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors.[15]
 
 ![servo moter](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP8HJkfck-RHLgjPvbBsAdmdPLRKf16v0PjEHJWxt8LD2assH9)
-* fig.servo moter[i.14]
+* fig.servo moter[16]
 * **Jumper wires**-A jump wire is an electrical wire, or group of them in a cable, with a connector or pin at each ends,which is normally used to interconnect the components of a breadboard or 
-other prototype or test circuit, internally or with other equipment or components, without soldering.[a]
+other prototype or test circuit, internally or with other equipment or components, without soldering.[11]
 
 ![jumper wire](https://www.exploringarduino.com/wp-content/uploads/2013/05/45040-dscn0624-400x300.jpg)
-* fig.Jumper wire [i.11]
+* fig.Jumper wire [17]
 * **Stepper motor sheild**-
 The Motor Shield is a dual full-bridge driver
 designed to drive inductive loads such as relays, solenoids, DC and stepping motors. It lets you drive two
@@ -169,7 +169,7 @@ Following steps given in www.instructables.com under DIY arduino controlled bot.
 * Connections as required
 * Prepare frame for the machine
 * Connecting pen arm 
-* Code for arduino [10]
+* Code for arduino [18]
 
 **SOLUTION 2**
 CNC plotter using CD Driver -Arduino based taken from www.istructables.com as shown in fig 2.1
@@ -184,79 +184,79 @@ Parts list
 
 * Testing the components 
 
-* Uploading the CNC code [9]
+* Uploading the CNC code [19]
 
                                                           
 ![fig 2.1](https://cdn.instructables.com/F0P/ZJ2X/IDZSI2P0/F0PZJ2XIDZSI2P0.LARGE.jpg)
-* Fig 2. Drawing robot [i.2]
+* Fig 2. Drawing robot [20]
 
 
 ## RELATED IMAGES:
 
 ![Figure 1.cylindrical drawing robot](https://cdn.instructables.com/F8D/TRF0/I85QOYNN/F8DTRF0I85QOYNN.LARGE.jpg)
-* Fig 3.Cylindrical Drawing robot [i.3]
+* Fig 3.Cylindrical Drawing robot [21]
 
 
 Mini CNC Machine Arduino Based & Adafruit Driver Motor L293D V1 & 2*Mini Stepper CD/DVD Player
 
 ![Figure 2. Drawing robot](https://cdn.instructables.com/FIZ/EIWS/IN4TTEHR/FIZEIWSIN4TTEHR.LARGE.jpg?auto=webp&crop=3:2)
 
-* Fig 4.Drawing robot [i.4]
+* Fig 4.Drawing robot [22]
 
 
 
 ![Figure 3. Pattern designing on egg](https://i.ytimg.com/vi/0votjYVGK3o/hqdefault.jpg)
 
-* Fig 5.Example for Cylindrical drawing machine [i.5]
+* Fig 5.Example for Cylindrical drawing machine [23]
 
 
 
 ![fig 4](http://www.projehocam.com/wp-content/uploads/minicncdevre.jpg)
 
-* Fig 6.Basic diagram of connections [i.6]
+* Fig 6.Basic diagram of connections [24]
 
 
 ## REFERENCES:
 
-[1.1] Introduction https://www.sciencedirect.com/
+[1] Introduction https://www.sciencedirect.com/
 
-[1.2] Introduction https://www.sine.edu.com/
+[2] Introduction https://www.sine.edu.com/
 
-[1.3] Introduction https://en.wikipedia.org/wiki/Robot
+[3] Introduction https://en.wikipedia.org/wiki/Robot
 
-[i.1] (https://i.ytimg.com/vi/gTH3VjvCfpA/maxresdefault.jpg)
+[4] (https://i.ytimg.com/vi/gTH3VjvCfpA/maxresdefault.jpg)
 
-[i.2] (https://cdn.instructables.com/F0P/ZJ2X/IDZSI2P0/F0PZJ2XIDZSI2P0.LARGE.jpg)
+[20] (https://cdn.instructables.com/F0P/ZJ2X/IDZSI2P0/F0PZJ2XIDZSI2P0.LARGE.jpg)
 
-[i.3] (https://cdn.instructables.com/F8D/TRF0/I85QOYNN/F8DTRF0I85QOYNN.LARGE.jpg)
+[21] (https://cdn.instructables.com/F8D/TRF0/I85QOYNN/F8DTRF0I85QOYNN.LARGE.jpg)
 
-[i.4] (https://cdn.instructables.com/FIZ/EIWS/IN4TTEHR/FIZEIWSIN4TTEHR.LARGE.jpg?auto=webp&crop=3:2) 
+[22] (https://cdn.instructables.com/FIZ/EIWS/IN4TTEHR/FIZEIWSIN4TTEHR.LARGE.jpg?auto=webp&crop=3:2) 
 
-[i.5] (https://i.ytimg.com/vi/0votjYVGK3o/hqdefault.jpg)
+[23] (https://i.ytimg.com/vi/0votjYVGK3o/hqdefault.jpg)
 
-[i.6] (http://www.projehocam.com/wp-content/uploads/minicncdevre.jpg)
+[24] (http://www.projehocam.com/wp-content/uploads/minicncdevre.jpg)
 
-[i.7] (https://assets.pcmag.com/media/images/464636-how-to-buy-a-3d-printer.jpg?thumb=y&width=810&height=456)
+[5] (https://assets.pcmag.com/media/images/464636-how-to-buy-a-3d-printer.jpg?thumb=y&width=810&height=456)
 
-[i.8](https://5.imimg.com/data5/IM/YS/MY-19735826/lathe-machines-500x500.jpg)
+[6](https://5.imimg.com/data5/IM/YS/MY-19735826/lathe-machines-500x500.jpg)
 
-[i.9](http://img.dxcdn.com/productimages/sku_370842_1.jpg) 
+[13](http://img.dxcdn.com/productimages/sku_370842_1.jpg) 
 
-[i.10] (https://cdn-shop.adafruit.com/413x309/324-03.jpg)
+[10] (https://cdn-shop.adafruit.com/413x309/324-03.jpg)
 
-[i.11] (https://www.exploringarduino.com/wp-content/uploads/2013/05/45040-dscn0624-400x300.jpg)
+[17] (https://www.exploringarduino.com/wp-content/uploads/2013/05/45040-dscn0624-400x300.jpg)
 
-[i.12] (https://cdn-shop.adafruit.com/413x309/324-03.jpg)
+[12] (https://cdn-shop.adafruit.com/413x309/324-03.jpg)
 
-[i.13] (https://images-na.ssl-images-amazon.com/images/I/51tl%2BYMAK2L._SX342_.jpg)
+[14] (https://images-na.ssl-images-amazon.com/images/I/51tl%2BYMAK2L._SX342_.jpg)
 
-[i.14](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP8HJkfck-RHLgjPvbBsAdmdPLRKf16v0PjEHJWxt8LD2assH9)
+[16](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP8HJkfck-RHLgjPvbBsAdmdPLRKf16v0PjEHJWxt8LD2assH9)
 ## BOOK:
- [a]Brock craft ,Arduino projects for dummies,John Wiley & sons,ltd. Choosing your Arduino or Arduino kit Working of breadboards
+ [11]Brock craft ,Arduino projects for dummies,John Wiley & sons,ltd. Choosing your Arduino or Arduino kit Working of breadboards
 link for the book refered
  https://books.google.co.in/books?id=YM8AQKa9nHIC&printsec=frontcover&dq=arduino+projects&hl=en&sa=X&ved=0ahUKEwi3uqr0yo3dAhUDSY8KHeTcBlAQ6AEIKTAA#v=onepage&q=arduino%20projects&f=false
 
-[b]Enrique Ramos Melgar and Ciriaco Castro Diez,ARDUINO and KINECT PROJECTS.Kinect Driven Drawing Robot (chapter 8)
+[9]Enrique Ramos Melgar and Ciriaco Castro Diez,ARDUINO and KINECT PROJECTS.Kinect Driven Drawing Robot (chapter 8)
 
 
 
@@ -265,22 +265,22 @@ link for the book refered
 link of the book refered
 https://books.google.co.in/books?id=FkvCeLBgFA0C&printsec=frontcover&dq=arduino+drawing+robot&hl=en&sa=X&ved=0ahUKEwiD3pzIzo3dAhUiSo8KHdVtDgMQ6AEIKDAA#v=onepage&q=arduino%20drawing%20robot&f=false
 
-[c] Page no.176
+[15] Page no.176
 https://books.google.co.in/books?id=FkvCeLBgFA0C&printsec=frontcover&dq=arduino+drawing+robot&hl=en&sa=X&ved=0ahUKEwiD3pzIzo3dAhUiSo8KHdVtDgMQ6AEIKDAA#v=onepage&q=arduino%20drawing%20robot&f=false
 
 
 ## JOURNAL: 
-[9]ARDUINO USAGE GUIDE
+[19]ARDUINO USAGE GUIDE
 Leo Louis,WORKING PRINCIPLE OF ARDUINO AND USING ITAS A TOOL FOR STUDY AND RESEARCH,International Journal of Control, Automation, Communication and Systems (IJCACS), Vol.1, No.2, April 2016
 https://airccse.com/ijcacs/papers/1216ijcacs03.pdf
 
 ### Webpages:
-[10]The Drawing Machine
+[18]The Drawing Machine
 https://create.arduino.cc/projecthub/kramick/the-drawing-machine-05f7df
 
 Youtube
 
-[11]https://www.youtube.com/watch?v=2VFOU-WUQIY&t=67s
+[7]https://www.youtube.com/watch?v=2VFOU-WUQIY&t=67s
 
-[12]https://www.youtube.com/watch?v=E9p_zA0w-XM
+[8]https://www.youtube.com/watch?v=E9p_zA0w-XM
 
