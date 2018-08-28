@@ -117,7 +117,7 @@ for creating temporary prototypes and experimenting with circuit design.[a]
 * **Servo motor-** A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors.[c]
 * **Jumper wires**-A jump wire is an electrical wire, or group of them in a cable, with a connector or pin at each ends,which is normally used to interconnect the components of a breadboard or 
 other prototype or test circuit, internally or with other equipment or components, without soldering.[a]
-
+* **Stepper motor sheild**-
 
 ##  SOFTWARE USED : 
  1. Arduino IDE
