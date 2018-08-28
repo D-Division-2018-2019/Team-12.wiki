@@ -72,7 +72,7 @@ Prof.Raghu
   
 ### **VERSION 1.1 PROBLEM DEFINITION**(Based on objective)
 
-Style and patterns are to be created on cylindrical objects like flower vase,bottle,glass,etc.There is need for a machine which automates the pattern.It must draw desired pattern covering full extent of the cylinder using a pen and complete drawing within 20 mins.
+A automated drawing machine is to prepared to draw patterns and design on cylinder as aspired by the client.It must draw desired pattern covering full extent of the cylinder using a pen and complete drawing within 20 mins.
 
 
 ## CONSTRAINTS
@@ -88,7 +88,7 @@ Style and patterns are to be created on cylindrical objects like flower vase,bot
  
 ### **VERSION 1.2 PROBLEM DEFINITION**(Based on constraints)
 
-Style and patterns are to be created on cylindrical objects like flower vase,bottle,glass,etc.There is need for a machine which automates the pattern.It must draw desired pattern covering full extent of the cylinder using a pen and complete drawing within 20 mins.Design a machine whose dimensions should be 30 cms in length , 20cms in breadth and 30 cms in height. Cost of the machine should not exceed Rs.4000/-. Diameter of cylinder being 7cm and height 25cm. It should be able to write on paper surface.
+A automated drawing machine is to prepared to draw patterns and design on cylinder as aspired by the client.It must draw desired pattern covering full extent of the cylinder using a pen and complete drawing within 20 mins.Design a machine whose dimensions should be 30 cms in length , 20cms in breadth and 30 cms in height. Cost of the machine should not exceed Rs.4000/-. Diameter of cylinder being 7cm and height 25cm. It should be able to write on paper surface.
 
 ## FUNCTIONS
 
