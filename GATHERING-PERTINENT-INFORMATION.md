@@ -57,9 +57,9 @@ Link:https://openoregon.pressbooks.pub/manufacturingprocesses45/chapter/chapter-
    *  Low budget.
    *  Use of two stepper motor.
    *  Use of only one X-axis slide along with simultaneous rotation of cylinder.
-   *  Desired design can be drawn.
+   *  Desired design can be drawn.[11]
 
-Example of our expected project
+Example of our expected project [12]
 https://www.instructables.com/id/Mini-CNC-Plotter-Arduino-Based/
 
 ##  DIY PROJECTS ON CYLINDRICAL DRAWING ROBOT:
@@ -247,7 +247,7 @@ https://create.arduino.cc/projecthub/kramick/the-drawing-machine-05f7df
 
 Youtube
 
-https://www.youtube.com/watch?v=2VFOU-WUQIY&t=67s
+[11]https://www.youtube.com/watch?v=2VFOU-WUQIY&t=67s
 
-https://www.youtube.com/watch?v=E9p_zA0w-XM
+[12]https://www.youtube.com/watch?v=E9p_zA0w-XM
 
