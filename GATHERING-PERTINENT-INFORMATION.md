@@ -102,8 +102,9 @@ https://www.youtube.com/watch?v=xnZI0ovzb4c
 |   10   |     Soldering kit         |Heat is generated when current is passsed through high resistant|       |                                             
 |   11   |   2 Pcs Nema 17 Stepper motor |    Accurate positioning    |(https://reprap.org/wiki/NEMA_17_Stepper_motor)|
 |   12   |      Mechanics kit        |                                  |                                                
-|   13   |   Jumper wires            |     Conductivity                | (https://en.wikipedia.org/wiki/Jump_wire)  |                                 |   14   |  stepper motor shield        | Arduino board                |                                           |
-|   15   |  Cylinder holder    |     spring                 |                                         |
+|   13   |   Jumper wires            |     Conductivity                | (https://en.wikipedia.org/wiki/Jump_wire)  |                                 
+|   14   |  Cylinder holder       |     spring                 |                                         |
+|   15   | Stepper motor shield    |                                 |                                         |
 
 
 
