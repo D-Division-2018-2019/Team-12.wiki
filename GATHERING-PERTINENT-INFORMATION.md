@@ -20,6 +20,28 @@ The robot is a  drawing machine that creates a text and images using pens, marke
 Example 
 https://www.hackster.io/gatoninja236/cnc-part-picking-machine-744ea2
 
+3D printing is a classic example for drawing robot which is nowadays for projects and manufacturing.the robotic arm used in
+these printers are coded to perform certain functions. Hot melting plastic is used to build 3D structures as desired to build.
+It is one of the inventions that has changed the world and still yet to achieve many more in its field.The moving robotic arm 
+has embeded ideas in our mind to make a drawing machine with moving arm.The coordination of the arm with the computer and 
+its ability to perform the functions as required has always given us hope that such a project we aspire to do is truly 
+possible.3D printing or Additive Manufacturing has been used in manufacturing, medical, industry sectors 
+which facilitate 3D printing or Additive Manufacturing to become successful commercial technology
+3D printable models may be created with a computer-aided design package, via a 3D scanner, or by a plain digital 
+camera and photogrammetry software.
+Objects can be of almost any shape , geometry and typically are produced using digital model data from a 3D model or another 
+electronic data source such as an Additive Manufacturing File
+
+Link:https://en.wikipedia.org/wiki/3D_printing
+
+
+Many more examples do exist from which we have a lot of things to learn such as the traditional lathe machine.It has
+rotation of the work piece as one of its function on which we can do our desired work. It is extensively used in small 
+scale industries for preparing screw of given dimensions ,making a pattern for grip , slope cutting ,and many more .
+Lathes are used in woodturning, metalworking, metal spinning, thermal spraying, parts reclamation, and glass-working. Lathes can be used to shape pottery, the best-known design being the potter's wheel. Most suitably equipped 
+metalworking lathes can also be used to produce most solids of revolution, plane surfaces and screw threads or helices.
+add image
+
 ## DRAWBACKS OF EXISTING MODELS:
 * High budget.
 * Use of four stepper motor.
