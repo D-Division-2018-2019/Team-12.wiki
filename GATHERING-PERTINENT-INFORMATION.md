@@ -30,6 +30,9 @@ The robot is a  drawing machine that creates a text and images using pens, marke
    *  Use of only one X-axis slide along with simultaneous rotation of cylinder.
    *  Desired design can be drawn.
 
+Example of our expected project
+https://www.instructables.com/id/Mini-CNC-Plotter-Arduino-Based/
+
 ##  DIY PROJECTS ON CYLINDRICAL DRAWING ROBOT:
 
 Drawing robot from www.instructables.com
