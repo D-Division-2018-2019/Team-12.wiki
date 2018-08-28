@@ -113,6 +113,25 @@ Following steps given in www.instructables.com under DIY arduino controlled bot.
 * Connecting pen arm 
 * Code for arduino
 
+**SOLUTION 2**
+CNC plotter using CD Driver -Arduino based taken from www.istructables.com as shown in fig 2.1
+Parts list
+* Arduino uno,breadboard,2*L293d ICs Motor Driver,Mini servo Motor,2*DVD/CD Drives
+
+* First disassemble two dvd\cd drives and take off them the stepper motors
+
+* Attach the stepper rails and cylinder holder
+
+* Curcuit connections involving one microcontroller ,stepper driver,ICs,ets
+
+* Testing the components 
+
+* Uploading the CNC code
+
+                                                          FIG 2.1
+![fig 2.1](https://cdn.instructables.com/F0P/ZJ2X/IDZSI2P0/F0PZJ2XIDZSI2P0.LARGE.jpg)
+
+
 ## RELATED IMAGES:
 * Fig 1.Cylindrical Drawing robot from instructables.com
 ![Figure 1.cylindrical drawing robot](https://cdn.instructables.com/F8D/TRF0/I85QOYNN/F8DTRF0I85QOYNN.LARGE.jpg)
