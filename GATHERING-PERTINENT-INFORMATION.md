@@ -64,16 +64,16 @@ https://www.instructables.com/id/Mini-CNC-Plotter-Arduino-Based/
 
 ##  DIY PROJECTS ON CYLINDRICAL DRAWING ROBOT:
 
+DIY projects are basically some amazing projects where we convert unused old things to new and interesting one. These teaches us to reuse the things in better manner. The below given links are few of them where we use old CD drives for making of robots base and also  as the slider. The main components used in these projects are stepper motor, servo motor, Arduino, CD drives, etc. These projects give us basic ideas about how the components work and how the components can be further used in different fields.
+
 1.Drawing robot from www.instructables.com
 -https://youtu.be/4-5kw9dnq-o
 
- DIY Projects made using CD driver
- coupled with arduino microcontroller
+
 
 2.Drawing robot from creative buzz.org
 https://www.youtube.com/watch?v=atkGcfnsK3A
 
-Drawing machine with x y axis search
 
 3. DIY Arduino CNC machine4
 https://www.instructables.com/id/DIY-Arduino-Drawing-Machine/
