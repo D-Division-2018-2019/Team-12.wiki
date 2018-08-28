@@ -101,10 +101,9 @@ https://www.youtube.com/watch?v=xnZI0ovzb4c
 |   9    |     2M Belt set           |Power transmission element|                                                |
 |   10   |     Soldering kit         |Heat is generated when current is passsed through high resistant|       |                                             
 |   11   |   2 Pcs Nema 17 Stepper motor |    Accurate positioning    |(https://reprap.org/wiki/NEMA_17_Stepper_motor)|
-|   12   |      Mechanics kit        |                                  |                                            |    
-|   13   |   Jumper wires            |     Conductivity                | (https://en.wikipedia.org/wiki/Jump_wire)  |                                 
-|   14   | Stepper motor shield      |                         |                                            |
-|   15   |  Cylinder holder          |                         |                                             |
+|   12   |      Mechanics kit        |                                  |                                                
+|   13   |   Jumper wires            |     Conductivity                | (https://en.wikipedia.org/wiki/Jump_wire)  |                                 |   14   |   Cylinder holder         |    spring              |                                           |
+
 
 
 ## DETAILS OF COMPONENTS AND SUBCOMPONENTS:
@@ -240,12 +239,9 @@ Mini CNC Machine Arduino Based & Adafruit Driver Motor L293D V1 & 2*Mini Stepper
 
 [7]https://www.youtube.com/watch?v=2VFOU-WUQIY&t=67s
 
-[8]https://www.youtube.com/watch?v=E9p_zA0w-XM
-
-[9]Enrique Ramos Melgar and Ciriaco Castro Diez,ARDUINO and KINECT PROJECTS.Kinect Driven Drawing Robot (chapter 8)
+[8]https://www.youtube.com/watch?v=E9p_zA0w-XM[9]Enrique Ramos Melgar and Ciriaco Castro Diez,ARDUINO and KINECT PROJECTS.Kinect Driven Drawing Robot (chapter 8)
 link of the book refered
 https://books.google.co.in/books?id=FkvCeLBgFA0C&printsec=frontcover&dq=arduino+drawing+robot&hl=en&sa=X&ved=0ahUKEwiD3pzIzo3dAhUiSo8KHdVtDgMQ6AEIKDAA#v=onepage&q=arduino%20drawing%20robot&f=false
-
 
 [10] (https://cdn-shop.adafruit.com/413x309/324-03.jpg)
 
@@ -255,7 +251,7 @@ link for the book refered
 
 [12] (https://cdn-shop.adafruit.com/413x309/324-03.jpg)
 
-[13](http://img.dxcdn.com/productimages/sku_370842_1.jpg) 
+[13](http://img.dxcdn.com/productimages/sku_370842_1.jpg)
 
 [14] (https://images-na.ssl-images-amazon.com/images/I/51tl%2BYMAK2L._SX342_.jpg)
 
@@ -272,7 +268,6 @@ https://create.arduino.cc/projecthub/kramick/the-drawing-machine-05f7df
 [19]ARDUINO USAGE GUIDE
 Leo Louis,WORKING PRINCIPLE OF ARDUINO AND USING ITAS A TOOL FOR STUDY AND RESEARCH,International Journal of Control, Automation, Communication and Systems (IJCACS), Vol.1, No.2, April 2016
 https://airccse.com/ijcacs/papers/1216ijcacs03.pdf
-
 
 [20] (https://cdn.instructables.com/F0P/ZJ2X/IDZSI2P0/F0PZJ2XIDZSI2P0.LARGE.jpg)
 
