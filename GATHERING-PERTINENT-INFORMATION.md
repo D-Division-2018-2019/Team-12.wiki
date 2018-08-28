@@ -114,6 +114,7 @@ https://www.youtube.com/watch?v=xnZI0ovzb4c
 fig. arduino UNO [i.10]
 * **Stepper motor**-A stepper motor is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.[a]
 ![sm](https://cdn-shop.adafruit.com/413x309/324-03.jpg)
+* fig.stepper motor[i.12]
 * **Bread board**- It is a construction base for prototyping of electronics. This makes it easy to use 
 for creating temporary prototypes and experimenting with circuit design.[a]
 
@@ -232,6 +233,8 @@ Mini CNC Machine Arduino Based & Adafruit Driver Motor L293D V1 & 2*Mini Stepper
 [i.10] (https://cdn-shop.adafruit.com/413x309/324-03.jpg)
 
 [i.11] (https://www.exploringarduino.com/wp-content/uploads/2013/05/45040-dscn0624-400x300.jpg)
+
+[i.12] (https://cdn-shop.adafruit.com/413x309/324-03.jpg)
 
 ## BOOK:
  [a]Brock craft ,Arduino projects for dummies,John Wiley & sons,ltd. Choosing your Arduino or Arduino kit Working of breadboards
