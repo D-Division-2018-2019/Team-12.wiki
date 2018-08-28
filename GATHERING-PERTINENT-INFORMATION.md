@@ -112,7 +112,7 @@ https://www.youtube.com/watch?v=xnZI0ovzb4c
 * **Arduino UNO** - Arduino is a micro-controller which is used to coordinate actuators using sensors and commands sent by the IDE. Arduino boards are able to read inputs.[9]
 ![arduino](https://5.imimg.com/data5/MF/JK/GLADMIN-30209870/arduino-uno-r3-500x500.png)
 
-fig. arduino UNO [10]
+* fig. arduino UNO [10]
 * **Stepper motor**-A stepper motor is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.[11]
 ![sm](https://cdn-shop.adafruit.com/413x309/324-03.jpg)
 * fig.stepper motor[12]
@@ -151,10 +151,10 @@ https://www.arduino.cc/en/Guide/Windows
 2. Matlab(with arduino IO)
 http://playground.arduino.cc/Interfacing/Matlab
 
-3.Benbox
+3. Benbox
 https://forum.makeblock.com/t/laser-engraver-software-update-for-xy-plotter-v2-0-v2-02-benbox-2-12-45/869
 
-4.Mdraw
+4. Mdraw
 https://makebot.in/apps/
 
 ## COST ESTIMATION:
