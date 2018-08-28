@@ -104,7 +104,7 @@ https://www.youtube.com/watch?v=xnZI0ovzb4c
 |   12   |      Mechanics kit        |                                  |                                                
 |   13   |   Jumper wires            |     Conductivity                | (https://en.wikipedia.org/wiki/Jump_wire)  |                                 
 |   14   |  Cylinder holder       |     spring                 |                                         |
-|   15   | Stepper motor shield    |    Arduino borard                             |                                         |
+|   15   | Stepper motor shield    |    Arduino board                             |                                         |
 
 
 
