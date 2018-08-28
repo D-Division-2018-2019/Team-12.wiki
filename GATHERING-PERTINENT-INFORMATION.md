@@ -34,6 +34,9 @@ electronic data source such as an Additive Manufacturing File
 
 Link:https://en.wikipedia.org/wiki/3D_printing
 
+![fig](https://assets.pcmag.com/media/images/464636-how-to-buy-a-3d-printer.jpg?thumb=y&width=810&height=456)
+*  Figure 7:3D printer [i.7]
+
 
 Many more examples do exist from which we have a lot of things to learn such as the traditional lathe machine.It has
 rotation of the work piece as one of its function on which we can do our desired work. It is extensively used in small 
@@ -42,6 +45,8 @@ Lathes are used in woodturning, metalworking, metal spinning, thermal spraying, 
 metalworking lathes can also be used to produce most solids of revolution, plane surfaces and screw threads or helices.
 add image
 
+![fig](https://5.imimg.com/data5/IM/YS/MY-19735826/lathe-machines-500x500.jpg)
+* Fig 8. Lathe machine [i.8]
 ## DRAWBACKS OF EXISTING MODELS:
 * High budget.
 * Use of four stepper motor.
@@ -69,7 +74,7 @@ https://www.youtube.com/watch?v=atkGcfnsK3A
 
 Drawing machine with x y axis search
 
-3.DIY Arduino CNC machine4
+3. DIY Arduino CNC machine4
 https://www.instructables.com/id/DIY-Arduino-Drawing-Machine/
 
 4.Egg drawing robot (youtube)
@@ -205,6 +210,10 @@ Mini CNC Machine Arduino Based & Adafruit Driver Motor L293D V1 & 2*Mini Stepper
 [i.5] (https://i.ytimg.com/vi/0votjYVGK3o/hqdefault.jpg)
 
 [i.6] (http://www.projehocam.com/wp-content/uploads/minicncdevre.jpg)
+
+[i.7] (https://assets.pcmag.com/media/images/464636-how-to-buy-a-3d-printer.jpg?thumb=y&width=810&height=456)
+
+[i.8](https://5.imimg.com/data5/IM/YS/MY-19735826/lathe-machines-500x500.jpg)
 
 
 
