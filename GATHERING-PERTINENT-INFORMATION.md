@@ -109,7 +109,7 @@ https://www.youtube.com/watch?v=xnZI0ovzb4c
 
 ## DETAILS OF COMPONENTS AND SUBCOMPONENTS:
 * **Arduino UNO** - Arduino is a micro-controller which is used to coordinate actuators using sensors and commands sent by the IDE. Arduino boards are able to read inputs.[b]
-![aur](https://www.google.co.in/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjm76_5_I_dAhURR48KHa4vBT4QjRx6BAgBEAU&url=https%3A%2F%2Fstore.arduino.cc%2Fusa%2Farduino-uno-rev3&psig=AOvVaw1MRiiZx0WsHsD3zoEI2v2k&ust=1535552280179832)
+![arduino](http://img.dxcdn.com/productimages/sku_370842_1.jpg)
 * **Stepper motor**-A stepper motor is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.[a]
 ![sm](https://cdn-shop.adafruit.com/413x309/324-03.jpg)
 * **Bread board**- It is a construction base for prototyping of electronics. This makes it easy to use 
