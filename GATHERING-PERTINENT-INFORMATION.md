@@ -136,12 +136,13 @@ other prototype or test circuit, internally or with other equipment or component
 
 ![jumper wire](https://www.exploringarduino.com/wp-content/uploads/2013/05/45040-dscn0624-400x300.jpg)
 * fig.Jumper wire [17]
-* **Stepper motor sheild**-
+* **Stepper motor shield**-
 The Motor Shield is a dual full-bridge driver
 designed to drive inductive loads such as relays, solenoids, DC and stepping motors. It lets you drive two
 stepper motors with your Arduino board, controlling the speed and direction of each one independently.
 
 ![stpm](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/520x330/604a3538c15e081937dbfbd20aa60aad/A/0/A000079_featured_2.jpg)
+* fig.Stepper motor shield[18]
 
 ##  SOFTWARE USED : 
 1. Arduino IDE
@@ -178,7 +179,7 @@ Following steps given in www.instructables.com under DIY arduino controlled bot.
 * Connections as required
 * Prepare frame for the machine
 * Connecting pen arm 
-* Code for arduino [18]
+* Code for arduino [19]
 
 **SOLUTION 2**
 CNC plotter using CD Driver -Arduino based taken from www.istructables.com as shown in fig 2.1
@@ -193,36 +194,36 @@ Parts list
 
 * Testing the components 
 
-* Uploading the CNC code [19]
+* Uploading the CNC code [20]
 
                                                           
 ![fig 2.1](https://cdn.instructables.com/F0P/ZJ2X/IDZSI2P0/F0PZJ2XIDZSI2P0.LARGE.jpg)
-* Fig 2. Drawing robot [20]
+* Fig 2. Drawing robot [21]
 
 
 ## RELATED IMAGES:
 
 ![Figure 1.cylindrical drawing robot](https://cdn.instructables.com/F8D/TRF0/I85QOYNN/F8DTRF0I85QOYNN.LARGE.jpg)
-* Fig 3.Cylindrical Drawing robot [21]
+* Fig 3.Cylindrical Drawing robot [22]
 
 
 Mini CNC Machine Arduino Based & Adafruit Driver Motor L293D V1 & 2*Mini Stepper CD/DVD Player
 
 ![Figure 2. Drawing robot](https://cdn.instructables.com/FIZ/EIWS/IN4TTEHR/FIZEIWSIN4TTEHR.LARGE.jpg?auto=webp&crop=3:2)
 
-* Fig 4.Drawing robot [22]
+* Fig 4.Drawing robot [23]
 
 
 
 ![Figure 3. Pattern designing on egg](https://i.ytimg.com/vi/0votjYVGK3o/hqdefault.jpg)
 
-* Fig 5.Example for Cylindrical drawing machine [23]
+* Fig 5.Example for Cylindrical drawing machine [24]
 
 
 
 ![fig 4](http://www.projehocam.com/wp-content/uploads/minicncdevre.jpg)
 
-* Fig 6.Basic diagram of connections [24]
+* Fig 6.Basic diagram of connections [25]
 
 
 ## REFERENCES:
@@ -264,22 +265,24 @@ https://books.google.co.in/books?id=FkvCeLBgFA0C&printsec=frontcover&dq=arduino+
 
 [17] (https://www.exploringarduino.com/wp-content/uploads/2013/05/45040-dscn0624-400x300.jpg)
 
-[18]The Drawing Machine
+[18] (https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/520x330/604a3538c15e081937dbfbd20aa60aad/A/0/A000079_featured_2.jpg)
+
+[19]The Drawing Machine
 https://create.arduino.cc/projecthub/kramick/the-drawing-machine-05f7df
 
-[19]ARDUINO USAGE GUIDE
+[20]ARDUINO USAGE GUIDE
 Leo Louis,WORKING PRINCIPLE OF ARDUINO AND USING ITAS A TOOL FOR STUDY AND RESEARCH,International Journal of Control, Automation, Communication and Systems (IJCACS), Vol.1, No.2, April 2016
 https://airccse.com/ijcacs/papers/1216ijcacs03.pdf
 
-[20] (https://cdn.instructables.com/F0P/ZJ2X/IDZSI2P0/F0PZJ2XIDZSI2P0.LARGE.jpg)
+[21] (https://cdn.instructables.com/F0P/ZJ2X/IDZSI2P0/F0PZJ2XIDZSI2P0.LARGE.jpg)
 
-[21] (https://cdn.instructables.com/F8D/TRF0/I85QOYNN/F8DTRF0I85QOYNN.LARGE.jpg)
+[22] (https://cdn.instructables.com/F8D/TRF0/I85QOYNN/F8DTRF0I85QOYNN.LARGE.jpg)
 
-[22] (https://cdn.instructables.com/FIZ/EIWS/IN4TTEHR/FIZEIWSIN4TTEHR.LARGE.jpg?auto=webp&crop=3:2) 
+[23] (https://cdn.instructables.com/FIZ/EIWS/IN4TTEHR/FIZEIWSIN4TTEHR.LARGE.jpg?auto=webp&crop=3:2) 
 
-[23] (https://i.ytimg.com/vi/0votjYVGK3o/hqdefault.jpg)
+[24] (https://i.ytimg.com/vi/0votjYVGK3o/hqdefault.jpg)
 
-[24] (http://www.projehocam.com/wp-content/uploads/minicncdevre.jpg)
+[25] (http://www.projehocam.com/wp-content/uploads/minicncdevre.jpg)
 
 
 
