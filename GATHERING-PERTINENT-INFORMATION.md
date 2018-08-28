@@ -178,6 +178,7 @@ link for the book refered
 
 [i.1]https://i.ytimg.com/vi/gTH3VjvCfpA/maxresdefault.jpg
 
+[i.2]https://www.3ders.org/images2015/dobot-arduino-powered-open-source-robotic-arm.jpg
 
 link of the book refered
 https://books.google.co.in/books?id=FkvCeLBgFA0C&printsec=frontcover&dq=arduino+drawing+robot&hl=en&sa=X&ved=0ahUKEwiD3pzIzo3dAhUiSo8KHdVtDgMQ6AEIKDAA#v=onepage&q=arduino%20drawing%20robot&f=false
