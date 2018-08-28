@@ -7,7 +7,7 @@ The robot is a  drawing machine that creates a text and images using pens, marke
 
 ![fig 0](https://i.ytimg.com/vi/gTH3VjvCfpA/maxresdefault.jpg)
 
-                                                        Figure : Drawing robot
+                                                 Figure : Drawing robot
 
 ##  EXISTING SOLUTIONS:
 
