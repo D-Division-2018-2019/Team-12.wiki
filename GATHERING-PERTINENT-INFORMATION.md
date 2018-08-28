@@ -43,7 +43,8 @@ rotation of the work piece as one of its function on which we can do our desired
 scale industries for preparing screw of given dimensions ,making a pattern for grip , slope cutting ,and many more .
 Lathes are used in woodturning, metalworking, metal spinning, thermal spraying, parts reclamation, and glass-working. Lathes can be used to shape pottery, the best-known design being the potter's wheel. Most suitably equipped 
 metalworking lathes can also be used to produce most solids of revolution, plane surfaces and screw threads or helices.
-add image
+Cutting operations are performed with a cutting tool fed either parallel or at right angles to the axis of the work. The cutting tool may also be fed at an angle, relative to the axis of the work, for machining taper and angles.
+Link:https://openoregon.pressbooks.pub/manufacturingprocesses45/chapter/chapter-unit-1-the-engine-lathe/
 
 ![fig](https://5.imimg.com/data5/IM/YS/MY-19735826/lathe-machines-500x500.jpg)
 * Fig 8. Lathe machine [i.8]
