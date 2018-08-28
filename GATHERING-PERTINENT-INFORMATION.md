@@ -140,18 +140,18 @@ Parts list
 
 
 ## RELATED IMAGES:
-* Fig 1.Cylindrical Drawing robot from instructables.com
+* Fig 1.Cylindrical Drawing robot [i.3]
 ![Figure 1.cylindrical drawing robot](https://cdn.instructables.com/F8D/TRF0/I85QOYNN/F8DTRF0I85QOYNN.LARGE.jpg)
 
-* Fig 2.Drawing robot from CNC
+* Fig 2.Drawing robot [i.4]
 Mini CNC Machine Arduino Based & Adafruit Driver Motor L293D V1 & 2*Mini Stepper CD/DVD Player
 
 ![Figure 2. Drawing robot](https://cdn.instructables.com/FIZ/EIWS/IN4TTEHR/FIZEIWSIN4TTEHR.LARGE.jpg?auto=webp&crop=3:2)
 
-* Fig 3.Example for Cylindrical drawing machine 
+* Fig 3.Example for Cylindrical drawing machine [i.5]
 ![Figure 3. Pattern designing on egg](https://i.ytimg.com/vi/0votjYVGK3o/hqdefault.jpg)
 
-* Fig 4.Basic diagram of connections
+* Fig 4.Basic diagram of connections [i.6]
 ![fig 4](http://www.projehocam.com/wp-content/uploads/minicncdevre.jpg)
 
 ## REFERENCES:
@@ -168,13 +168,14 @@ link for the book refered
 
 [1.3] Introduction https://en.wikipedia.org/wiki/Robot
 
-[3]https://cdn.instructables.com/F8D/TRF0/I85QOYNN/F8DTRF0I85QOYNN.LARGE.jpg
+[i.3]https://cdn.instructables.com/F8D/TRF0/I85QOYNN/F8DTRF0I85QOYNN.LARGE.jpg
 
-[4]https://cdn.instructables.com/FIZ/EIWS/IN4TTEHR/FIZEIWSIN4TTEHR.LARGE.jpg?auto=webp&crop=3:2
+[i.4]https://cdn.instructables.com/FIZ/EIWS/IN4TTEHR/FIZEIWSIN4TTEHR.LARGE.jpg?auto=webp&crop=3:2
 
-[5]https://i.ytimg.com/vi/0votjYVGK3o/hqdefault.jpg
+[i.5]https://i.ytimg.com/vi/0votjYVGK3o/hqdefault.jpg
 
-[6]http://www.projehocam.com/wp-content/uploads/minicncdevre.jpg
+[i.6]http://www.projehocam.com/wp-content/uploads/minicncdevre.jpg
+
 [i.1]https://i.ytimg.com/vi/gTH3VjvCfpA/maxresdefault.jpg
 
 
