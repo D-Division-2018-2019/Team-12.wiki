@@ -227,55 +227,86 @@ Mini CNC Machine Arduino Based & Adafruit Driver Motor L293D V1 & 2*Mini Stepper
 
 [1] Introduction https://www.sciencedirect.com/
 
+
 [2] Introduction https://www.sine.edu.com/
+
 
 [3] Introduction https://en.wikipedia.org/wiki/Robot
 
+
 [4] (https://i.ytimg.com/vi/gTH3VjvCfpA/maxresdefault.jpg)
+
 
 [5] (https://assets.pcmag.com/media/images/464636-how-to-buy-a-3d-printer.jpg?thumb=y&width=810&height=456)
 
-[6](https://5.imimg.com/data5/IM/YS/MY-19735826/lathe-machines-500x500.jpg)
+
+[6] (https://5.imimg.com/data5/IM/YS/MY-19735826/lathe-machines-500x500.jpg)
+
 
 [7]https://www.youtube.com/watch?v=2VFOU-WUQIY&t=67s
+
 
 [8]https://www.youtube.com/watch?v=E9p_zA0w-XM[9]Enrique Ramos Melgar and Ciriaco Castro Diez,ARDUINO and KINECT PROJECTS.Kinect Driven Drawing Robot (chapter 8)
 link of the book refered
 https://books.google.co.in/books?id=FkvCeLBgFA0C&printsec=frontcover&dq=arduino+drawing+robot&hl=en&sa=X&ved=0ahUKEwiD3pzIzo3dAhUiSo8KHdVtDgMQ6AEIKDAA#v=onepage&q=arduino%20drawing%20robot&f=false
 
+
+
 [10] (https://cdn-shop.adafruit.com/413x309/324-03.jpg)
+
 
 [11]Brock craft ,Arduino projects for dummies,John Wiley & sons,ltd. Choosing your Arduino or Arduino kit Working of breadboards
 link for the book refered
  https://books.google.co.in/books?id=YM8AQKa9nHIC&printsec=frontcover&dq=arduino+projects&hl=en&sa=X&ved=0ahUKEwi3uqr0yo3dAhUDSY8KHeTcBlAQ6AEIKTAA#v=onepage&q=arduino%20projects&f=false
 
+
+
 [12] (https://cdn-shop.adafruit.com/413x309/324-03.jpg)
 
-[13](http://img.dxcdn.com/productimages/sku_370842_1.jpg)
+
+
+[13] (http://img.dxcdn.com/productimages/sku_370842_1.jpg)
+
 
 [14] (https://images-na.ssl-images-amazon.com/images/I/51tl%2BYMAK2L._SX342_.jpg)
 
-[15] Page no.176
+
+[15]* Book
+ Page no.176
 https://books.google.co.in/books?id=FkvCeLBgFA0C&printsec=frontcover&dq=arduino+drawing+robot&hl=en&sa=X&ved=0ahUKEwiD3pzIzo3dAhUiSo8KHdVtDgMQ6AEIKDAA#v=onepage&q=arduino%20drawing%20robot&f=false
 
-[16](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP8HJkfck-RHLgjPvbBsAdmdPLRKf16v0PjEHJWxt8LD2assH9)
+
+
+
+[16] (https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP8HJkfck-RHLgjPvbBsAdmdPLRKf16v0PjEHJWxt8LD2assH9)
+
 
 [17] (https://www.exploringarduino.com/wp-content/uploads/2013/05/45040-dscn0624-400x300.jpg)
+
 
 [18]The Drawing Machine
 https://create.arduino.cc/projecthub/kramick/the-drawing-machine-05f7df
 
-[19]ARDUINO USAGE GUIDE
+
+[19]* Journal
+
+ARDUINO USAGE GUIDE
 Leo Louis,WORKING PRINCIPLE OF ARDUINO AND USING ITAS A TOOL FOR STUDY AND RESEARCH,International Journal of Control, Automation, Communication and Systems (IJCACS), Vol.1, No.2, April 2016
 https://airccse.com/ijcacs/papers/1216ijcacs03.pdf
 
+
+
 [20] (https://cdn.instructables.com/F0P/ZJ2X/IDZSI2P0/F0PZJ2XIDZSI2P0.LARGE.jpg)
+
 
 [21] (https://cdn.instructables.com/F8D/TRF0/I85QOYNN/F8DTRF0I85QOYNN.LARGE.jpg)
 
+
 [22] (https://cdn.instructables.com/FIZ/EIWS/IN4TTEHR/FIZEIWSIN4TTEHR.LARGE.jpg?auto=webp&crop=3:2) 
 
+
 [23] (https://i.ytimg.com/vi/0votjYVGK3o/hqdefault.jpg)
+
 
 [24] (http://www.projehocam.com/wp-content/uploads/minicncdevre.jpg)
 
