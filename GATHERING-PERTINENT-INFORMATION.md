@@ -236,7 +236,7 @@ Mini CNC Machine Arduino Based & Adafruit Driver Motor L293D V1 & 2*Mini Stepper
 
 [5] (https://assets.pcmag.com/media/images/464636-how-to-buy-a-3d-printer.jpg?thumb=y&width=810&height=456)
 
-[6](https://5.imimg.com/data5/IM/YS/MY-19735826/lathe-machines-500x500.jpg)
+[6] (https://5.imimg.com/data5/IM/YS/MY-19735826/lathe-machines-500x500.jpg)
 
 [7]https://www.youtube.com/watch?v=2VFOU-WUQIY&t=67s
 
@@ -252,14 +252,14 @@ link for the book refered
 
 [12] (https://cdn-shop.adafruit.com/413x309/324-03.jpg)
 
-[13](http://img.dxcdn.com/productimages/sku_370842_1.jpg)
+[13] (http://img.dxcdn.com/productimages/sku_370842_1.jpg)
 
 [14] (https://images-na.ssl-images-amazon.com/images/I/51tl%2BYMAK2L._SX342_.jpg)
 
 [15] Page no.176
 https://books.google.co.in/books?id=FkvCeLBgFA0C&printsec=frontcover&dq=arduino+drawing+robot&hl=en&sa=X&ved=0ahUKEwiD3pzIzo3dAhUiSo8KHdVtDgMQ6AEIKDAA#v=onepage&q=arduino%20drawing%20robot&f=false
 
-[16](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP8HJkfck-RHLgjPvbBsAdmdPLRKf16v0PjEHJWxt8LD2assH9)
+[16] (https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP8HJkfck-RHLgjPvbBsAdmdPLRKf16v0PjEHJWxt8LD2assH9)
 
 [17] (https://www.exploringarduino.com/wp-content/uploads/2013/05/45040-dscn0624-400x300.jpg)
 
