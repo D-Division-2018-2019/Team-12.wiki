@@ -135,6 +135,11 @@ other prototype or test circuit, internally or with other equipment or component
 ![jumper wire](https://www.exploringarduino.com/wp-content/uploads/2013/05/45040-dscn0624-400x300.jpg)
 * fig.Jumper wire [i.11]
 * **Stepper motor sheild**-
+The Motor Shield is a dual full-bridge driver
+designed to drive inductive loads such as relays, solenoids, DC and stepping motors. It lets you drive two
+stepper motors with your Arduino board, controlling the speed and direction of each one independently.
+
+![stpm](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/520x330/604a3538c15e081937dbfbd20aa60aad/A/0/A000079_featured_2.jpg)
 
 ##  SOFTWARE USED : 
  1. Arduino IDE
