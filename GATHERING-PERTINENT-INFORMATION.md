@@ -5,6 +5,10 @@
 
 The robot is a  drawing machine that creates a text and images using pens, markers. The creators build it as a useful tool in industries as well as an easy and interchangeable way to decorate the vessels, glass, etc., The robot draws its image either from an app or from files that users upload themselves. And the machine should reach its goal within desired time.Basically our project, cylindrical drawing robot- Here the robot arm is used and the pen attached with it is used to  move across xy plane. The control system may be embedded within or users upload themselves. 
 
+![fig 0](https://i.ytimg.com/vi/gTH3VjvCfpA/maxresdefault.jpg)
+
+                                                        Figure : Drawing robot
+
 ##  EXISTING SOLUTIONS:
 
    An inkjet printer could be a great example for us to look into and there are many more other gadgets having same 
