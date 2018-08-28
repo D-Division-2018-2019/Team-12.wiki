@@ -98,14 +98,13 @@ Style and patterns are to be created on cylindrical objects like flower vase,bot
 
 2.Ability to do computerised design
 
-3.Robot should interact with the computer
+3.Coordinate both cylinder and pen holder
 
 4.Move the pen as required
 
 ### **VERSION 1.3 PROBLEM DEFINITION** (Based on all objectives, constraints and functions)
 
-
-Styles and patterns are to be created on cylindrical objects like flower vase , bottle,glass,etc.There is a need for machine which automates the pattern.It must draw desired pattern covering full extent of the cylinder using a pen.Complete drawing within 20 mins.
+A automated drawing machine is to prepared to draw patterns and design on cylinder as aspired by the client.It must draw desired pattern covering full extent of the cylinder using a pen.Complete drawing within 20 mins.
 
 The dimensions of the machine should be 30 cms in length , 20cms in breadth and 30 cms in height. Cost of the machine should not exceed Rs.4000/-. Diameter of cylinder being 7cm and height 25cm. It should be able to write on paper surface.
 
