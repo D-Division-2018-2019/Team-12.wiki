@@ -63,7 +63,7 @@ https://www.youtube.com/watch?v=xnZI0ovzb4c
 |   13   |   Jumper wires            |     Conductivity                |         https://en.wikipedia.org/wiki/Jump_wire                                   |
 
 ## DETAILS OF COMPONENTS AND SUBCOMPONENTS:
-* **Arduino UNO** - Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs.
+* **Arduino UNO** - Arduino is a micro-controller which is used to coordinate actuators using sensors and commands sent by the IDE. Arduino boards are able to read inputs.
 * **Stepper motor**-A stepper motor is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.
 * **Bread board**- It is a construction base for prototyping of electronics. This makes it easy to use 
 for creating temporary prototypes and experimenting with circuit design.
