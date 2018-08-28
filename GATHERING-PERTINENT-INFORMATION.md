@@ -74,8 +74,7 @@ DIY projects are basically some amazing projects where we convert unused old thi
 2.Drawing robot from creative buzz.org
 https://www.youtube.com/watch?v=atkGcfnsK3A
 
-
-3. DIY Arduino CNC machine4
+3.DIY Arduino CNC machine4
 https://www.instructables.com/id/DIY-Arduino-Drawing-Machine/
 
 4.Egg drawing robot (youtube)
