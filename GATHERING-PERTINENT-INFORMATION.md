@@ -1,6 +1,6 @@
 ## INTRODUCTION:
 
- Robotics is an exceptional engineering science that deals with the design,modelling,control and use of robots.Today robots helps people in many aspects in daily life and these are used in wide range that is from small toys to industrial robots. Robots are particularly programmed by computers that are capable of doing series of action automatically.
+ Robotics is an exceptional engineering science that deals with the design,modelling,control and use of robots.Today robots helps people in many aspects in daily life and these are used in wide range that is from small toys to industrial robots. Robots are particularly programmed by computers that are capable of doing series of action automatically.[3]
 
 As the technology increases, robots not only become self-sufficient through autonomous behaviour but actually manipulate the world around them. Robots are capable of amazing feats of strength, speed, and seemingly intelligent decisions; however this last ability is entirely dependent upon the continuing development of machine intelligence and logical routines .
 
@@ -161,6 +161,8 @@ link for the book refered
  https://books.google.co.in/books?id=YM8AQKa9nHIC&printsec=frontcover&dq=arduino+projects&hl=en&sa=X&ved=0ahUKEwi3uqr0yo3dAhUDSY8KHeTcBlAQ6AEIKTAA#v=onepage&q=arduino%20projects&f=false
 
 [2]Enrique Ramos Melgar and Ciriaco Castro Diez,ARDUINO and KINECT PROJECTS.Kinect Driven Drawing Robot (chapter 8)
+
+[3] Introduction https://www.sciencedirect.com/
 
 link of the book refered
 https://books.google.co.in/books?id=FkvCeLBgFA0C&printsec=frontcover&dq=arduino+drawing+robot&hl=en&sa=X&ved=0ahUKEwiD3pzIzo3dAhUiSo8KHdVtDgMQ6AEIKDAA#v=onepage&q=arduino%20drawing%20robot&f=false
