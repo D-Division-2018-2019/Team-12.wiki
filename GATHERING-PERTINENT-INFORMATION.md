@@ -18,6 +18,8 @@ The robot is a  drawing machine that creates a text and images using pens, marke
    get machines and robots drawing on plane surface .There are some models done by enthusiasts wherein computer operated 
    arduino microcontroller do desired design and pattern on plane surfaces .Studying these machines a robot can be made 
    with simultaneously moving pen and cylinder using a arduino microcontroller as per needed pattern.  
+Example 
+https://www.hackster.io/gatoninja236/cnc-part-picking-machine-744ea2
 
 ## DRAWBACKS OF EXISTING MODELS:
 * High budget.
@@ -84,8 +86,9 @@ other prototype or test circuit, internally or with other equipment or component
 
 ##  SOFTWARE USED : 
  1. Arduino IDE
+https://www.arduino.cc/en/Guide/Windows
  1. Matlab(with arduino IO)
-
+http://playground.arduino.cc/Interfacing/Matlab
 
 ## COST ESTIMATION:
 
