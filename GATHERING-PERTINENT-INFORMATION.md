@@ -71,7 +71,7 @@ https://www.youtube.com/watch?v=xnZI0ovzb4c
 |   10   |     Soldering kit         |Heat is generated when current is passsed through high resistant|       |                                             
 |   11   |   2 Pcs Nema 17 Stepper motor |    Accurate positioning    |(https://reprap.org/wiki/NEMA_17_Stepper_motor)|
 |   12   |      Mechanics kit        |                                  |                                                
-|   13   |   Jumper wires            |     Conductivity                |         https://en.wikipedia.org/wiki/Jump_wire                                   |
+|   13   |   Jumper wires            |     Conductivity                |         https://en.wikipedia.org/wiki/Jump_wire                                   |   14   |   Cylinder holder         |    spring                    |                                           |
 
 ## DETAILS OF COMPONENTS AND SUBCOMPONENTS:
 * **Arduino UNO** - Arduino is a micro-controller which is used to coordinate actuators using sensors and commands sent by the IDE. Arduino boards are able to read inputs.
