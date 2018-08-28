@@ -30,6 +30,8 @@ Prof.Raghu
 |1.Source of power supply| Ac source driven|
 |2.Type of object| Hard material|
 |3.Compatibility of cylinder used| Flexible holder|
+|4.Use of micro-controller|Arduino Uno|
+|5.Positioning of pen|Usage of stepper motor|
 
 ##  OBJECTIVES
 
