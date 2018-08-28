@@ -133,6 +133,11 @@ link for the book refered
 link of the book refered
 https://books.google.co.in/books?id=FkvCeLBgFA0C&printsec=frontcover&dq=arduino+drawing+robot&hl=en&sa=X&ved=0ahUKEwiD3pzIzo3dAhUiSo8KHdVtDgMQ6AEIKDAA#v=onepage&q=arduino%20drawing%20robot&f=false
 
+## JOURNAL: 
+ARDUINO USAGE GUIDE
+Leo Louis,WORKING PRINCIPLE OF ARDUINO AND USING ITAS A TOOL FOR STUDY AND RESEARCH,International Journal of Control, Automation, Communication and Systems (IJCACS), Vol.1, No.2, April 2016
+https://airccse.com/ijcacs/papers/1216ijcacs03.pdf
+
 ### Webpages:
 The Drawing Machine
 https://create.arduino.cc/projecthub/kramick/the-drawing-machine-05f7df
