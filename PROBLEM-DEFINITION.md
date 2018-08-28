@@ -98,17 +98,15 @@ A automated drawing machine is to prepared to draw patterns and design on cylind
 
 2.Ability to do computerised design
 
-3.Coordinate both cylinder and pen holder
+3.Synchronize cylinder and pen holder
 
 4.Move the pen as required
 
 ### **VERSION 1.3 PROBLEM DEFINITION** (Based on all objectives, constraints and functions)
 
 A automated drawing machine is to prepared to draw patterns and design on cylinder as aspired by the client.It must draw desired pattern covering full extent of the cylinder using a pen.Complete drawing within 20 mins.
-
 The dimensions of the machine should be 30 cms in length , 20cms in breadth and 30 cms in height. Cost of the machine should not exceed Rs.4000/-. Diameter of cylinder being 7cm and height 25cm. It should be able to write on paper surface.
-
-Machine must be able to draw computerised patterns, it must interact with the computer, it should hold and rotate the cylinder and move the pen as required.
+Machine must be able to draw computerised patterns,synchronize cylinder and pen holder, it should hold and rotate the cylinder and move the pen as required.
 
 
 
