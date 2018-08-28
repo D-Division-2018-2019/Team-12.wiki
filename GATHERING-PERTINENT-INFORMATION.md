@@ -8,8 +8,7 @@ As the technology increases, robots not only become self-sufficient through auto
 The robot is a  drawing machine that creates a text and images using pens, markers. The creators build it as a useful tool in industries as well as an easy and interchangeable way to decorate the vessels, glass, etc., The robot draws its image either from an app or from files that users upload themselves. And the machine should reach its goal within desired time.Basically our project, cylindrical drawing robot- Here the robot arm is used and the pen attached with it is used to  move across xy plane. The control system may be embedded within or users upload themselves.[1.3]
 
 ![fig 0](https://i.ytimg.com/vi/gTH3VjvCfpA/maxresdefault.jpg)
-
-                                                 Figure 1: Drawing robot[i.1]
+*   Figure 1: Drawing robot[i.1]
 
 ##  EXISTING SOLUTIONS:
 
@@ -135,24 +134,35 @@ Parts list
 
 * Uploading the CNC code
 
-                                                          FIG 2.1
+                                                          
 ![fig 2.1](https://cdn.instructables.com/F0P/ZJ2X/IDZSI2P0/F0PZJ2XIDZSI2P0.LARGE.jpg)
+* Fig 2. Drawing robot [i.2]
 
 
 ## RELATED IMAGES:
-* Fig 1.Cylindrical Drawing robot [i.3]
-![Figure 1.cylindrical drawing robot](https://cdn.instructables.com/F8D/TRF0/I85QOYNN/F8DTRF0I85QOYNN.LARGE.jpg)
 
-* Fig 2.Drawing robot [i.4]
+![Figure 1.cylindrical drawing robot](https://cdn.instructables.com/F8D/TRF0/I85QOYNN/F8DTRF0I85QOYNN.LARGE.jpg)
+* Fig 3.Cylindrical Drawing robot [i.3]
+
+
 Mini CNC Machine Arduino Based & Adafruit Driver Motor L293D V1 & 2*Mini Stepper CD/DVD Player
 
 ![Figure 2. Drawing robot](https://cdn.instructables.com/FIZ/EIWS/IN4TTEHR/FIZEIWSIN4TTEHR.LARGE.jpg?auto=webp&crop=3:2)
 
-* Fig 3.Example for Cylindrical drawing machine [i.5]
+* Fig 4.Drawing robot [i.4]
+
+
+
 ![Figure 3. Pattern designing on egg](https://i.ytimg.com/vi/0votjYVGK3o/hqdefault.jpg)
 
-* Fig 4.Basic diagram of connections [i.6]
+* Fig 5.Example for Cylindrical drawing machine [i.5]
+
+
+
 ![fig 4](http://www.projehocam.com/wp-content/uploads/minicncdevre.jpg)
+
+* Fig 6.Basic diagram of connections [i.6]
+
 
 ## REFERENCES:
 ### BOOK:
@@ -168,17 +178,20 @@ link for the book refered
 
 [1.3] Introduction https://en.wikipedia.org/wiki/Robot
 
-[i.3]https://cdn.instructables.com/F8D/TRF0/I85QOYNN/F8DTRF0I85QOYNN.LARGE.jpg
+[i.1] (https://i.ytimg.com/vi/gTH3VjvCfpA/maxresdefault.jpg)
 
-[i.4]https://cdn.instructables.com/FIZ/EIWS/IN4TTEHR/FIZEIWSIN4TTEHR.LARGE.jpg?auto=webp&crop=3:2
+[i.2] (https://cdn.instructables.com/F0P/ZJ2X/IDZSI2P0/F0PZJ2XIDZSI2P0.LARGE.jpg)
 
-[i.5]https://i.ytimg.com/vi/0votjYVGK3o/hqdefault.jpg
+[i.3] (https://cdn.instructables.com/F8D/TRF0/I85QOYNN/F8DTRF0I85QOYNN.LARGE.jpg)
 
-[i.6]http://www.projehocam.com/wp-content/uploads/minicncdevre.jpg
+[i.4] (https://cdn.instructables.com/FIZ/EIWS/IN4TTEHR/FIZEIWSIN4TTEHR.LARGE.jpg?auto=webp&crop=3:2) 
 
-[i.1]https://i.ytimg.com/vi/gTH3VjvCfpA/maxresdefault.jpg
+[i.5] (https://i.ytimg.com/vi/0votjYVGK3o/hqdefault.jpg)
 
-[i.2]https://www.3ders.org/images2015/dobot-arduino-powered-open-source-robotic-arm.jpg
+[i.6] (http://www.projehocam.com/wp-content/uploads/minicncdevre.jpg)
+
+
+
 
 link of the book refered
 https://books.google.co.in/books?id=FkvCeLBgFA0C&printsec=frontcover&dq=arduino+drawing+robot&hl=en&sa=X&ved=0ahUKEwiD3pzIzo3dAhUiSo8KHdVtDgMQ6AEIKDAA#v=onepage&q=arduino%20drawing%20robot&f=false
