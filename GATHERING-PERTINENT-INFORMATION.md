@@ -9,7 +9,7 @@ The robot is a  drawing machine that creates a text and images using pens, marke
 
 ![fig 0](https://i.ytimg.com/vi/gTH3VjvCfpA/maxresdefault.jpg)
 
-                                                 Figure : Drawing robot
+                                                 Figure 1: Drawing robot
 
 ##  EXISTING SOLUTIONS:
 
@@ -37,22 +37,27 @@ https://www.instructables.com/id/Mini-CNC-Plotter-Arduino-Based/
 
 ##  DIY PROJECTS ON CYLINDRICAL DRAWING ROBOT:
 
-Drawing robot from www.instructables.com
+1.Drawing robot from www.instructables.com
 -https://youtu.be/4-5kw9dnq-o
 
-Drawing robot from creative buzz.org
+ DIY Projects made using CD driver
+ coupled with arduino microcontroller
+
+2.Drawing robot from creative buzz.org
 https://www.youtube.com/watch?v=atkGcfnsK3A
 
-DIY Arduino CNC machine4
+Drawing machine with x y axis search
+
+3.DIY Arduino CNC machine4
 https://www.instructables.com/id/DIY-Arduino-Drawing-Machine/
 
-Egg drawing robot (youtube)
+4.Egg drawing robot (youtube)
 https://www.youtube.com/watch?v=0votjYVGK3o
 
-Polar drawing machine (engineersgarage.com)
+5.Polar drawing machine (engineersgarage.com)
 https://www.youtube.com/watch?v=u6XwKxZuxqk
 
-CNC drawing machine(forum.arduino.cc)
+6.CNC drawing machine(forum.arduino.cc)
 https://www.youtube.com/watch?v=xnZI0ovzb4c
 
 ##  COMPONENTS AND SUBCOMPONENTS USED:
