@@ -156,15 +156,23 @@ Mini CNC Machine Arduino Based & Adafruit Driver Motor L293D V1 & 2*Mini Stepper
 
 ## REFERENCES:
 ### BOOK:
- [1]Brock craft ,Arduino projects for dummies,John Wiley & sons,ltd. Choosing your Arduino or Arduino kit Working of breadboards
+ [a]Brock craft ,Arduino projects for dummies,John Wiley & sons,ltd. Choosing your Arduino or Arduino kit Working of breadboards
 link for the book refered
  https://books.google.co.in/books?id=YM8AQKa9nHIC&printsec=frontcover&dq=arduino+projects&hl=en&sa=X&ved=0ahUKEwi3uqr0yo3dAhUDSY8KHeTcBlAQ6AEIKTAA#v=onepage&q=arduino%20projects&f=false
 
-[2]Enrique Ramos Melgar and Ciriaco Castro Diez,ARDUINO and KINECT PROJECTS.Kinect Driven Drawing Robot (chapter 8)
+[b]Enrique Ramos Melgar and Ciriaco Castro Diez,ARDUINO and KINECT PROJECTS.Kinect Driven Drawing Robot (chapter 8)
 
 [1] Introduction https://www.sciencedirect.com/
 
 [2] Introduction https://www.sine.edu.com/
+
+[3]https://cdn.instructables.com/F8D/TRF0/I85QOYNN/F8DTRF0I85QOYNN.LARGE.jpg
+
+[4]https://cdn.instructables.com/FIZ/EIWS/IN4TTEHR/FIZEIWSIN4TTEHR.LARGE.jpg?auto=webp&crop=3:2
+
+[5]https://i.ytimg.com/vi/0votjYVGK3o/hqdefault.jpg
+
+[6]http://www.projehocam.com/wp-content/uploads/minicncdevre.jpg
 
 link of the book refered
 https://books.google.co.in/books?id=FkvCeLBgFA0C&printsec=frontcover&dq=arduino+drawing+robot&hl=en&sa=X&ved=0ahUKEwiD3pzIzo3dAhUiSo8KHdVtDgMQ6AEIKDAA#v=onepage&q=arduino%20drawing%20robot&f=false
