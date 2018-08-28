@@ -9,7 +9,7 @@ The robot is a  drawing machine that creates a text and images using pens, marke
 
 ![fig 0](https://i.ytimg.com/vi/gTH3VjvCfpA/maxresdefault.jpg)
 
-                                                 Figure 1: Drawing robot
+                                                 Figure 1: Drawing robot[i.1]
 
 ##  EXISTING SOLUTIONS:
 
@@ -175,6 +175,8 @@ link for the book refered
 [5]https://i.ytimg.com/vi/0votjYVGK3o/hqdefault.jpg
 
 [6]http://www.projehocam.com/wp-content/uploads/minicncdevre.jpg
+[i.1]https://i.ytimg.com/vi/gTH3VjvCfpA/maxresdefault.jpg
+
 
 link of the book refered
 https://books.google.co.in/books?id=FkvCeLBgFA0C&printsec=frontcover&dq=arduino+drawing+robot&hl=en&sa=X&ved=0ahUKEwiD3pzIzo3dAhUiSo8KHdVtDgMQ6AEIKDAA#v=onepage&q=arduino%20drawing%20robot&f=false
