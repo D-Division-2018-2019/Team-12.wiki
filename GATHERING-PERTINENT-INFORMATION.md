@@ -156,8 +156,9 @@ http://playground.arduino.cc/Interfacing/Matlab
 |   3    |      Stepper motor         |        1250                 |
 |   4    |(Mg 90s) Metal gear servo   |         370                 |                             
 |   5    |     2M belt set            |         325                 |                             
-|   6    |     X - Axis slidder       |         700                 |                             
-|   -    |         TOTAL              |        3744                 |
+|   6    |     X - Axis slidder       |         700                 | 
+|   7    |Stepper motor shield        |        240                  |                            
+|   -    |         TOTAL              |        3984                 |
 
 
 ## DIRECT SOLUTION  AVAILABLE:
