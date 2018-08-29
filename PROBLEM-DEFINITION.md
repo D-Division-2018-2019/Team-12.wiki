@@ -41,38 +41,36 @@ Mr.Raghu
 
 1.User friendly
 
-2.Indicate completion
+2.Computerised design
 
-3.Automatic drawing ability(skip coding)
+3.Finish within 20 minutes(min time)
 
-4.Finish within 20 minutes(min time)
-
-5.To cover full extent of the cylinder 
+4.To cover full extent of the cylinder 
 
 ###  PAIR WISE COMPARISON CHART(PCC)
 
-|Objectives|User friendly|Indicate completion |Automatic drawing|Speed(cyl/20 min)|Total|
+|Objectives|User friendly|Computerised Design|Speed(cyl/20)|Cover full extent|Total|
 |---------------------|---------------|---------------------|-----------------|------------|-----| 
-|User friendly   | ***           |       1             |       0        |     1      | 2   | 
-|Indicate completion  |      0        |           ***       |     0           |     0      | 0  |
-| Automate drawing  |   1            |        1           |   ***           |     1      | 3   |
-|Speed(cyl/20 min)       |    0        |      1            |     0           |  ***       | 1   |
+|User friendly   | ***           |       0           |       1      |     0     | 1  | 
+|Computerised design  |      1        |           ***       |     1        |     1     | 3 |
+| Speed (cyl/20) |   0            |        0           |   ***           |     0     | 0   |
+|Cover full extent     |    1        |      1            |     0           |  ***       | 2   |
   
 * Rank of objectives in decreasing order:-
 
-1.Automate Drawing
+1.Computerised Design
 
-2.User friendly
+2.Cover full extent
 
-3.Speed (cyl/20min)
+3.User friendly
 
-4.Indicate completion
+4.Speed (cyl/20)min
 
 
   
 ### **VERSION 1.1 PROBLEM DEFINITION**(Based on objective)
 
-A automated drawing machine is to prepared to draw patterns and design on cylinder as aspired by the client.It must be user friendly and complete drawing within 20 mins.(min time).It should indicate completion of the process.
+A computerised drawing machine is to be prepared to draw patterns and design on cylinder as aspired by the client.It must be user friendly and complete drawing within 20 mins.(min time).It should cover full extent of the cylinder.
 
 
 ## CONSTRAINTS
@@ -88,7 +86,7 @@ A automated drawing machine is to prepared to draw patterns and design on cylind
  
 ### **VERSION 1.2 PROBLEM DEFINITION**(Based on constraints)
 
-A automated drawing machine is to prepared to draw patterns and design on cylinder as aspired by the client.It must be user friendly and draw desired pattern covering full extent of the cylinder and complete drawing within 20 mins.Design a machine whose dimensions should be 30 cms in length , 20cms in breadth and 30 cms in height. Cost of the machine should not exceed Rs.4000/-. Diameter of cylinder being 7cm and height 25cm. It should be able to write on paper surface.
+A computerised drawing machine is to be prepared to draw patterns and design on cylinder as aspired by the client.It must be user friendly and draw desired pattern covering full extent of the cylinder and complete drawing within 20 mins(min).Design a machine whose dimensions should be 30 cms in length , 20cms in breadth and 30 cms in height. Cost of the machine should not exceed Rs.4000/-. Diameter of cylinder being 7cm and height 25cm. It should be able to write on paper surface.
 
 ## FUNCTIONS
 
@@ -96,17 +94,17 @@ A automated drawing machine is to prepared to draw patterns and design on cylind
 
 1.Hold and rotate the cylinder
 
-2.Ability to do computerised design
+2.Interaction of robot with computer
 
-3.Synchronize cylinder and pen holder
+3.Indicate process completion
 
 4.Move the pen as required
 
 ### **VERSION 1.3 PROBLEM DEFINITION** (Based on all objectives, constraints and functions)
 
-A automated drawing machine is to prepared to draw patterns and design on cylinder as aspired by the client.It must be user friendly and draw desired pattern covering full extent of the cylinder.Complete drawing within 20 mins.
+A computerised drawing machine is to prepared to draw patterns and design on cylinder as aspired by the client.It must be user friendly and draw desired pattern covering full extent of the cylinder.Complete drawing within 20 mins(min).
 The dimensions of the machine should be 30 cms in length , 20cms in breadth and 30 cms in height. Cost of the machine should not exceed Rs.4000/-. Diameter of cylinder being 7cm and height 25cm. It should be able to write on paper surface.
-Machine must be able to draw computerised patterns,synchronize cylinder and pen holder, it should hold and rotate the cylinder and move the pen as required.Atlast indicate on completion of the process.
+Machine must be able to draw computerised patterns interacting with the computer, it should hold and rotate the cylinder and move the pen as required.Atlast indicate on completion of the process.
 
 
 
