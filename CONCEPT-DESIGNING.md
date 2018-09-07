@@ -45,6 +45,8 @@ A computerised drawing machine is to prepared to draw patterns and design on cyl
 
 ## DESIGN IDEA 1
 
+
+![fig 0](https://user-images.githubusercontent.com/42583800/45237508-894fa100-b2fc-11e8-8443-1d1ac12d8fec.jpg)
 -Cylinder is loaded on the holder horizontally.
 
 -Penholder moving along x axis draws on the rotating cylinder.
