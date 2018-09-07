@@ -27,4 +27,4 @@
 ## GLASS BOX:
 
 
-![GLASS BOX](![image](https://user-images.githubusercontent.com/42580332/45227395-ff90db00-b2dd-11e8-9387-fed358861cd3.png))
+![GLASS BOX](https://user-images.githubusercontent.com/42580332/45226773-5ba72f80-b2dd-11e8-973b-60a149d0d771.png)
