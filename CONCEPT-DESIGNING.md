@@ -22,3 +22,9 @@
 
 
 ![fig 0](https://user-images.githubusercontent.com/42583800/45174015-61dad480-b227-11e8-9252-ca5fd9a60dc4.png)
+
+
+## GLASS BOX:
+
+
+![GLASS BOX](![image](https://user-images.githubusercontent.com/42580332/45227395-ff90db00-b2dd-11e8-9387-fed358861cd3.png))
