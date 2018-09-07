@@ -92,6 +92,18 @@ drawing on cylinder at a stretch.
 
 ## DESIGN IDEA 4
 
+![PHOTO](https://user-images.githubusercontent.com/42489709/45235667-4212e180-b2f7-11e8-9957-2fab6926b04f.png)
+
+
+
+
+
+
+
+
+
+
+
 
 -Cylinder loaded on stationary cylinder which does not rotate.
 
