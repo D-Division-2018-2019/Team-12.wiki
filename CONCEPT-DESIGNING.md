@@ -1,6 +1,6 @@
 ## USE CASE DIAGRAM:
 
-![USE CASE](https://user-images.githubusercontent.com/42489709/45231004-53082680-b2e8-11e8-8b4b-72e6e56584aa.png)
+![USE CASE](https://user-images.githubusercontent.com/42489709/45231605-23f2b480-b2ea-11e8-9a7b-e6118e953d27.png)
 
 
  ## USE CASE :LOADING
