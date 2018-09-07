@@ -32,7 +32,7 @@
 # GLASS BOX:
 
 
-![GLASS BOX](https://user-images.githubusercontent.com/42580332/45226773-5ba72f80-b2dd-11e8-973b-60a149d0d771.png)
+![GLASS BOX](https://user-images.githubusercontent.com/42580332/45232434-0115cf80-b2ed-11e8-8fb1-0ed06b325b56.png)
 
 
 
