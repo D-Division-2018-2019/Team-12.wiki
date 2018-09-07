@@ -122,7 +122,7 @@ with easy and speed.
 
 |    Function    |    Mean 1    |    Mean 2    |    Mean 3    |    Mean 4    |
 |----------------|--------------|--------------|--------------|--------------|
-|1.              |              |              |              |              | 
-|2.              |              |              |              |              |
-|3.              |              |              |              |              |
-|4.              |              |              |              |              |
+|1.Accepting the design  |though coding  |virtual drawing     |softwares              |              | 
+|2.Changing the pen  |manually   |automatically              |              |              |
+|3.Execution   |through codes given   | inbuilt data              |              |              |
+|4.Loading and unloading of pen  |manually     |automatically              |              |              |
