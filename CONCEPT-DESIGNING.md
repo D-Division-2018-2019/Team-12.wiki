@@ -1,3 +1,7 @@
+## PROBLEM DEFINITION (Based on all objectives, constraints and functions)
+
+A computerised drawing machine is to prepared to draw patterns and design on cylinder as aspired by the client.It must be user friendly and draw desired pattern covering full extent of the cylinder.Complete drawing within 20 mins(min). The dimensions of the machine should be 30 cms in length , 20cms in breadth and 30 cms in height. Cost of the machine should not exceed Rs.4000/-. Diameter of cylinder being 7cm and height 25cm. It should be able to write on paper surface. Machine must be able to draw computerised patterns interacting with the computer, it should hold and rotate the cylinder and move the pen as required.Atlast indicate on completion of the process.
+
 ## USE CASE DIAGRAM:
 
 ![USE CASE](https://user-images.githubusercontent.com/42489709/45231605-23f2b480-b2ea-11e8-9a7b-e6118e953d27.png)
