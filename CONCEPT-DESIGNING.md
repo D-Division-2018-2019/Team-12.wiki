@@ -1,3 +1,8 @@
+## USE CASE DIAGRAM:
+
+![USE CASE](https://user-images.githubusercontent.com/42489709/45231004-53082680-b2e8-11e8-8b4b-72e6e56584aa.png)
+
+
  ## USE CASE :LOADING
 |Steps|User Action      | Machine Action       |
 |-----|-----------------|----------------------|
