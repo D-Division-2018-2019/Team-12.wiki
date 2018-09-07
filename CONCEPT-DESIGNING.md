@@ -100,3 +100,13 @@ to draw.
 
 -The pen holder arm is capable of drawing at any point on the cylinder
 with easy and speed.
+
+
+## MORPHOLOGICAL CHART:
+
+|    Function    |    Mean 1    |    Mean 2    |    Mean 3    |    Mean 4    |
+|----------------|--------------|--------------|--------------|--------------|
+|1.              |              |              |              |              | 
+|2.              |              |              |              |              |
+|3.              |              |              |              |              |
+|4.              |              |              |              |              |
