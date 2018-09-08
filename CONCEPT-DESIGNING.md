@@ -123,3 +123,6 @@ with easy and speed.
 |2.Changing the pen  |Manually   |Automatically              |              |              |
 |3.Execution   |Through codes given   | Inbuilt data              |              |              |
 |4.Loading and unloading of pen  |Manually     |Automatically              |              |              |
+|5.Notification|LED lights|Buzzers|LCD display|        |
+|6.Switches|Digital |Analog |Bio metric sensor| Gesture sensor|    
+
