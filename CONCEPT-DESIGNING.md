@@ -37,6 +37,14 @@ A computerised drawing machine is to prepared to draw patterns and design on cyl
 |  5  |Unload the cylinder|                  |
 
 
+## List the tasks (action performed by the user)
+|Function 1|Function 2|Function 3|
+|----------|----------|----------|
+|Loading materials|Data input|Unloading materials|
+|Loding pen|Upload design pattern|Unloading pen|
+|loading cylinder|               |Unloading cylinder|
+
+
 # BLACK BOX
 
 
