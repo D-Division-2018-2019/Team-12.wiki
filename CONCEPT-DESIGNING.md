@@ -37,6 +37,17 @@ A computerised drawing machine is to prepared to draw patterns and design on cyl
 |  5  |Unload the cylinder|                  |
 
 
+
+## List the functions of the system 
+|Functions|
+|---------|
+|1.Code authentication|
+|2.Holding and rotating the cylinder|
+|3.Interaction of robot with computer|
+|4.Indication of process after completion|
+|5.Movement of the pen as required|
+
+
 ## List the tasks (action performed by the user)
 |Function 1|Function 2|Function 3|
 |----------|----------|----------|
