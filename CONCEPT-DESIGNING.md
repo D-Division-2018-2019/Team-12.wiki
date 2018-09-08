@@ -59,12 +59,8 @@ A computerised drawing machine is to prepared to draw patterns and design on cyl
 -Indicates the progress of the process.
 
 ## DESIGN IDEA 2
-
-
-
 ![fig 0](https://user-images.githubusercontent.com/42583800/45237623-d92e6800-b2fc-11e8-86f2-fb8266c8cd77.jpg)
 -Cylinder is loaded vertically.
-
 -Penholder moves along the curve of the cylinder.
 
 -Penholder moves along both y axis.
