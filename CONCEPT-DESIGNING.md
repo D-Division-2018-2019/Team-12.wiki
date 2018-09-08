@@ -46,8 +46,7 @@ A computerised drawing machine is to prepared to draw patterns and design on cyl
 # GLASS BOX:
 
 
-![GLASS BOX](https://user-images.githubusercontent.com/42580332/45232434-0115cf80-b2ed-11e8-8fb1-0ed06b325b56.png)
-
+![glass box](https://user-images.githubusercontent.com/42583800/45249753-511f8100-b343-11e8-9254-131cf7b81f7c.png)
 
 
 # CONCEPTUAL DESIGN
