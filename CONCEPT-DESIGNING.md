@@ -4,9 +4,7 @@ A computerised drawing machine is to prepared to draw patterns and design on cyl
 
 ## USE CASE DIAGRAM:
 
-![USE CASE](https://user-images.githubusercontent.com/42580332/45250065-5f709b80-b349-11e8-9df5-14f764f8659c.png)
-
-
+![USE CASE](https://user-images.githubusercontent.com/42580332/45250281-1c182c00-b34d-11e8-8250-2102d45dadf6.PNG)
 ## INPUTS AND OUTPUTS
 |INPUTS|OUTPUTS|
 |------|-------|
