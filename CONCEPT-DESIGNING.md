@@ -7,6 +7,16 @@ A computerised drawing machine is to prepared to draw patterns and design on cyl
 ![USE CASE](https://user-images.githubusercontent.com/42489709/45231605-23f2b480-b2ea-11e8-9a7b-e6118e953d27.png)
 
 
+## INPUTS AND OUTPUTS
+|INPUTS|OUTPUTS|
+|------|-------|
+|1.ELECTRICITY(ENERGY)|1.HEAT|
+|2.DATA|2.DATA|
+|3.LOADING PEN|3.PEN|
+|4.CYLINDER|4.DESIGNED CYLINDER|
+
+
+
  ## USE CASE :LOADING
 |Steps|User Action      | Machine Action       |
 |-----|-----------------|----------------------|
@@ -116,9 +126,13 @@ with easy and speed.
 |    Function    |    Mean 1    |    Mean 2    |    Mean 3    |    Mean 4    |
 |----------------|--------------|--------------|--------------|--------------|
 |1.Accepting the design  |Through coding  |Virtual drawing     |Upload image              |              | 
-|2.Changing the pen  |Manually   |Automatically              |              |              |
-|3.Execution   |Through codes given   | Inbuilt data              |              |              |
-|4.Loading and unloading of pen  |Manually     |Automatically              |              |              |
+|2.Switches|Digital |Analog |Bio metric sensor| Gesture sensor|    
+|3.Changing the pen  |Manually   |Automatically              |              |              |
+|4.Loading pen|Stepper motor|Gear motors| Directly|    | 
 |5.Notification|LED lights|Buzzers|LCD display|        |
-|6.Switches|Digital |Analog |Bio metric sensor| Gesture sensor|    
+|6.Execution   |Through codes given   | Inbuilt data              |              |              |
+|7.Loading and unloading of pen  |Manually     |Automatically              |              |              |
+
+
+
 
