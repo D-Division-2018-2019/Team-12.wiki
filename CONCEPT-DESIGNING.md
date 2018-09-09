@@ -62,7 +62,7 @@ A computerised drawing machine is to prepared to draw patterns and design on cyl
 
 # GLASS BOX:
 
-![glass box](![GLASS BOX](https://user-images.githubusercontent.com/42580332/45250288-32be8300-b34d-11e8-8d95-2b81681c984b.png))
+![glass box](https://user-images.githubusercontent.com/42583800/45262512-b5227200-b435-11e8-945e-2b84857228b2.png)
 
 
 ## MORPHOLOGICAL CHART:
