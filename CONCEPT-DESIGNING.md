@@ -57,12 +57,26 @@ A computerised drawing machine is to prepared to draw patterns and design on cyl
 # BLACK BOX
 
 
-![fig 0](https://user-images.githubusercontent.com/42583800/45174015-61dad480-b227-11e8-9252-ca5fd9a60dc4.png)
+![fig 0](https://user-images.githubusercontent.com/42583800/45261362-07579900-b41e-11e8-97f0-c9ea06bb70f8.PNG)
 
 
 # GLASS BOX:
 
 ![GLASS BOX](https://user-images.githubusercontent.com/42580332/45250288-32be8300-b34d-11e8-8d95-2b81681c984b.png)
+
+
+## MORPHOLOGICAL CHART:
+
+|    Function    |    Mean 1    |    Mean 2    |    Mean 3    |    Mean 4    |
+|----------------|--------------|--------------|--------------|--------------|
+|1.Accepting the design  |Through coding  |Virtual drawing     |Upload image              |              | 
+|2.Switches|Digital |Analog |Bio metric sensor| Gesture sensor|    
+|3.Changing the pen  |Manually   |Automatically              |              |              |
+|4.Loading pen|Stepper motor|Gear motors| Directly|    | 
+|5.Notification|LED lights|Buzzers|LCD display|        |
+|6.Execution   |Through codes given   | Inbuilt data              |              |              |
+|7.Loading and unloading of pen  |Manually     |Automatically              |              |              |
+
 
 
 # CONCEPTUAL DESIGN
@@ -136,17 +150,6 @@ to draw.
 with easy and speed.
 
 
-## MORPHOLOGICAL CHART:
-
-|    Function    |    Mean 1    |    Mean 2    |    Mean 3    |    Mean 4    |
-|----------------|--------------|--------------|--------------|--------------|
-|1.Accepting the design  |Through coding  |Virtual drawing     |Upload image              |              | 
-|2.Switches|Digital |Analog |Bio metric sensor| Gesture sensor|    
-|3.Changing the pen  |Manually   |Automatically              |              |              |
-|4.Loading pen|Stepper motor|Gear motors| Directly|    | 
-|5.Notification|LED lights|Buzzers|LCD display|        |
-|6.Execution   |Through codes given   | Inbuilt data              |              |              |
-|7.Loading and unloading of pen  |Manually     |Automatically              |              |              |
 
 
 
