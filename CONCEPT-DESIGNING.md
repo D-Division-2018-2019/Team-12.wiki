@@ -95,6 +95,7 @@ A computerised drawing machine is to prepared to draw patterns and design on cyl
 
 ![fig 0](https://user-images.githubusercontent.com/42583800/45239075-98851d80-b301-11e8-8168-5af61987228f.jpg)
 
+### FEATURES
 
 -Penholder moving along x axis draws on the rotating cylinder.
 
@@ -108,7 +109,10 @@ A computerised drawing machine is to prepared to draw patterns and design on cyl
 
 ## DESIGN IDEA 2
 ![fig 0](https://user-images.githubusercontent.com/42583800/45237623-d92e6800-b2fc-11e8-86f2-fb8266c8cd77.jpg)
+### FEATURES
+
 -Cylinder is loaded vertically.
+
 -Penholder moves along the curve of the cylinder.
 
 -Penholder moves along both y axis.
@@ -125,7 +129,7 @@ A computerised drawing machine is to prepared to draw patterns and design on cyl
 
 
 ![fig 0](https://user-images.githubusercontent.com/42583800/45237508-894fa100-b2fc-11e8-8443-1d1ac12d8fec.jpg)
--Cylinder is loaded on the holder horizontally.
+### FEATURES
 
 -Cylinder is loaded on the holder horizontally.
 
@@ -145,6 +149,7 @@ drawing on cylinder at a stretch.
 
 ![photo](https://user-images.githubusercontent.com/42489709/45298738-1413e400-b527-11e8-840c-d8cdf079ba1d.png)
 
+### FEATURES
 
 -Cylinder loaded on stationary cylinder which does not rotate.
 
