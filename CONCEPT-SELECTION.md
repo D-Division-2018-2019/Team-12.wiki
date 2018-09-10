@@ -26,12 +26,12 @@
 
 |      Objectives          |  Design idea 1  |  Design idea 2  |  Design idea 3  |  Design idea 4  | Design idea 5|
 |--------------------------|-----------------|-----------------|-----------------|-----------------|--------------|
-|   Speed                  |     +         |     +            |     +            |    Datum       |     +       |         
+|   Speed                  |     0         |     +            |     +            |    Datum       |     +       |         
 |   User friendly          |       ++         |      -           |     +            |     Datum            |    -       |
 |   Use of standard parts  |     ++            |     --            |      +           |    Datum             |  --       |
-|   Cost                   |      +           |     -            |      +          |    Datum             |     -      |
+|   Cost                   |      +           |     0            |      +          |    Datum             |     -      |
 |   Attractive             |    -             |    +             |     -            |    Datum             |   +        |
-|   Size                   |    +            |     +            |      +           |     Datum            |   +        |
+|   Size                   |    +            |     +            |      +           |     Datum            |   0        |
 |   + Score                |                 |                 |                 |     ***            |             |
 |   - Score                |                 |                 |                 |     ***            |             |
 |   Total                  |                |                 |                 |      0           |               |
