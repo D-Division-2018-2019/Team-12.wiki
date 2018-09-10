@@ -8,7 +8,7 @@ A computerised drawing machine is to prepared to draw patterns and design on cyl
 
 
 
- ## USE CASE :LOADING
+ ## USE CASE :LOADING THE CYLINDER:
 |Steps|User Action      | Machine Action       |
 |-----|-----------------|----------------------|
 |  1  |Switch on the Machine|     ***             |
@@ -16,10 +16,15 @@ A computerised drawing machine is to prepared to draw patterns and design on cyl
 |  3  | Load the cylinder|    ***                 |
 |  4  |  ***                |Accept the cylinder   |
 |  5  | ****                 |Hold the cylinder  |
-|   6   |   ***              |notification to load the pen|  
-|  7 | Load the pen    |           ***            |
-|  8  |  ***               | Accept the pen       |
-|   9  |   ***              | Hold the pen      |
+
+
+## USE CASE: LOADING THE PEN:
+|Steps|User Action      | Machine Action       |
+|-----|-----------------|----------------------|
+|   1   |   ***              |notification to load the pen|  
+|   2| Load the pen    |           ***            |
+|   3 |  ***               | Accept the pen       |
+|   4  |   ***              | Hold the pen      |
 
 
    ## USE CASE :INPUT DATA
