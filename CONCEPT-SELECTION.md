@@ -24,17 +24,17 @@
 
 ## PUGH Chart
 
-|      Objectives          |  Design idea 1  |  Design idea 2  |  Design idea 3  |  Design idea 4  |
-|--------------------------|-----------------|-----------------|-----------------|-----------------|
-|   Speed                  |    Datum           |                 |                 |                 |
-|   User friendly          |     Datum            |                 |                 |                 |
-|   Use of standard parts  |     Datum            |                 |                 |                 |
-|   Cost                   |      Datum           |                 |                 |                 |
-|   Attractive             |    Datum             |                 |                 |                 |
-|   Size                   |    Datum             |                 |                 |                 |
-|   + Score                |      ***           |                 |                 |                 |
-|   - Score                |      ***           |                 |                 |                 |
-|   Total                  |      0           |                 |                 |                 |
+|      Objectives          |  Design idea 1  |  Design idea 2  |  Design idea 3  |  Design idea 4  | Design idea 5|
+|--------------------------|-----------------|-----------------|-----------------|-----------------|--------------|
+|   Speed                  |    Datum           |                 |                 |                 |            |
+|   User friendly          |     Datum            |                 |                 |                 |           |
+|   Use of standard parts  |     Datum            |                 |                 |                 |           |
+|   Cost                   |      Datum           |                 |                 |                 |           |
+|   Attractive             |    Datum             |                 |                 |                 |           |
+|   Size                   |    Datum             |                 |                 |                 |           |
+|   + Score                |      ***           |                 |                 |                 |             |
+|   - Score                |      ***           |                 |                 |                 |             |
+|   Total                  |      0           |                 |                 |                 |               |
 
 
   ### The best concept selected is:
@@ -48,8 +48,7 @@
 |                 | use of standard parts |               |                                              |
 |                 | Cost                  |               |                                              |
 |                 | Attractive            |               |                                              |
-|                 | Size                  |               |                                              |
-|                 |                       |               |                                              |                                                                       
+|                 | Size                  |               |                                              |                                                                                                                                                                        
 | 2.              | Speed                 |               |                                              |
 |                 | User friendly         |               |                                              |
 |                 | use of standard parts |               |                                              |
@@ -70,3 +69,21 @@
 |                 | Cost                  |               |                                              |
 |                 | Attractive            |               |                                              |
 |                 | Size                  |               |                                              |
+|                 |                       |               |                                              |
+| 2.              | Speed                 |               |                                              |
+|                 | User friendly         |               |                                              |
+|                 | use of standard parts |               |                                              |
+|                 | Cost                  |               |                                              |
+|                 | Attractive            |               |                                              |
+|                 | Size                  |               |                                              |                              
+|                 |                       |               |                                              |             
+|  5.             | Speed                 |               |                                              |
+|                 | User friendly         |               |                                              |
+|                 | use of standard parts |               |                                              |
+|                 | Cost                  |               |                                              |
+|                 | Attractive            |               |                                              |
+|                 | Size                  |               |                                              |                              
+|                 |                       |               |                                              |
+
+
+
