@@ -43,30 +43,30 @@
 
 | Design idea no  |     Objectives        |  Score given  |             Justification                    |
 |-----------------|-----------------------|---------------|----------------------------------------------|
-|                 | Speed                 |               |                                              |
+| 1.              | Speed                 |               |                                              |
 |                 | User friendly         |               |                                              |
-|   1.            | use of standard parts |               |                                              |
+|                 | use of standard parts |               |                                              |
 |                 | Cost                  |               |                                              |
 |                 | Attractive            |               |                                              |
 |                 | Size                  |               |                                              |
 |                 |                       |               |                                              |                                                                       
-|                 | Speed                 |               |                                              |
+| 2.              | Speed                 |               |                                              |
 |                 | User friendly         |               |                                              |
-|   2.            | use of standard parts |               |                                              |
+|                 | use of standard parts |               |                                              |
 |                 | Cost                  |               |                                              |
 |                 | Attractive            |               |                                              |
 |                 | Size                  |               |                                              |                              
-|-----------------|-----------------------|---------------|----------------------------------------------|
-|                 | Speed                 |               |                                              |
+|                 |                       |               |                                              |
+| 3.              | Speed                 |               |                                              |
 |                 | User friendly         |               |                                              |
-|   3.            | use of standard parts |               |                                              |
+|                 | use of standard parts |               |                                              |
 |                 | Cost                  |               |                                              |
 |                 | Attractive            |               |                                              |
 |                 | Size                  |               |                                              |
-|-----------------|-----------------------|---------------|----------------------------------------------|
-|                 | Speed                 |               |                                              |
+|                 |                       |               |                                              |
+| 4.              | Speed                 |               |                                              |
 |                 | User friendly         |               |                                              |
-|   4.            | use of standard parts |               |                                              |
+|                 | use of standard parts |               |                                              |
 |                 | Cost                  |               |                                              |
 |                 | Attractive            |               |                                              |
 |                 | Size                  |               |                                              |
