@@ -78,13 +78,7 @@
 |                 | Attractive            |           5    |                                              |
 |                 | Size                  |            0   |                                              |                              
 |                 |                       |               |                                              |             
-|  5.             | Speed                 |               |                                              |
-|                 | User friendly         |               |                                              |
-|                 | use of standard parts |               |                                              |
-|                 | Cost                  |               |                                              |
-|                 | Attractive            |               |                                              |
-|                 | Size                  |               |                                              |                              
-|                 |                       |               |                                              |
+
 
 
 
