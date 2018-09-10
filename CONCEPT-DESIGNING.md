@@ -7,15 +7,6 @@ A computerised drawing machine is to prepared to draw patterns and design on cyl
 ![usecase](https://user-images.githubusercontent.com/42489709/45301182-0b72dc00-b52e-11e8-8413-e4c5373127b2.png)
 
 
-## INPUTS AND OUTPUTS
-|INPUTS|OUTPUTS|
-|------|-------|
-|1.ELECTRICITY(ENERGY)|1.HEAT|
-|2.DATA|2.DATA|
-|3.LOADING PEN|3.PEN|
-|4.CYLINDER|4.DESIGNED CYLINDER|
-
-
 
  ## USE CASE :LOADING
 |Steps|User Action      | Machine Action       |
@@ -60,6 +51,16 @@ A computerised drawing machine is to prepared to draw patterns and design on cyl
 
 
 ![fig 0](https://user-images.githubusercontent.com/42583800/45261362-07579900-b41e-11e8-97f0-c9ea06bb70f8.PNG)
+
+
+## INPUTS AND OUTPUTS
+|INPUTS|OUTPUTS|
+|------|-------|
+|1.ELECTRICITY(ENERGY)|1.HEAT|
+|2.DATA|2.DATA|
+|3.LOADING PEN|3.PEN|
+|4.CYLINDER|4.DESIGNED CYLINDER|
+
 
 
 # GLASS BOX:
