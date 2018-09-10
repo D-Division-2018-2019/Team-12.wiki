@@ -57,12 +57,12 @@
 |                 | Attractive            |     5          |  Process is inovative and new                                   |
 |                 | Size                  |      4         |                                              |                              
 |                 |                       |               |                                              |
-| 3.              | Speed                 |        8       |   FASTER PROCESS COMPARD TO DATUM |
-|                 | User friendly         |         9  |CAN BE EASILY CODED            |
-|                 | use of standard parts |          7     |       PARTS ARE EASILY AVAILABLE N COMMONLY USED          |
-|                 | Cost                  |           6    |     STANDARD PARTS USED ARE CHEAPER |
-|                 | Attractive            |            -5   |    MODEL IS COMPLEX IN APPEARENCE     |
-|                 | Size                  |              4 |    CONSUMES LESS SPACE  |
+| 3.              | Speed                 |        8       |   Faster process compared to Datum |
+|                 | User friendly         |         9  |Can be easily coded            |
+|                 | use of standard parts |          7     |       Parts are easily available and commonly used          |
+|                 | Cost                  |           6    |     Standard parts used are cheaper |
+|                 | Attractive            |            -5   |    Model is complex in appearence     |
+|                 | Size                  |              4 |    Consumes less space  |
 |                 |                       |               |       ***                   ***          |
 | 4.              | Speed                 |               |                                              |
 |                 | User friendly         |               |                                  *** |
