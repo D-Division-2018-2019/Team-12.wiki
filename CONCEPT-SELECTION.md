@@ -63,14 +63,14 @@
 |                 | Cost                  |           6    |     STANDARD PARTS USED ARE CHEAPER |
 |                 | Attractive            |            -5   |    MODEL IS COMPLEX IN APPEARENCE     |
 |                 | Size                  |              4 |    CONSUMES LESS SPACE  |
-|                 |                       |               |       ***                                       |
+|                 |                       |               |       ***                   ***          |
 | 4.              | Speed                 |               |                                              |
 |                 | User friendly         |               |                                  *** |
 |                 | use of standard parts |               |               ***         |
 |                 | Cost                  |               |         ***                            |
 |                 | Attractive            |               |           ***                  |
 |                 | Size                  |               |            ***                   |
-|                 |                       |               |    ***                               |
+|                 |                       |               |                                 |
 | 5.              | Speed                 |   8            |   |
 |                 | User friendly         |    -9           |                                              |
 |                 | use of standard parts |      -14         |                                              |
