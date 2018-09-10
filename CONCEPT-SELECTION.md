@@ -26,15 +26,15 @@
 
 |      Objectives          |  Design idea 1  |  Design idea 2  |  Design idea 3  |  Design idea 4  |
 |--------------------------|-----------------|-----------------|-----------------|-----------------|
-|   Speed                  |                 |                 |                 |                 |
-|   User friendly          |                 |                 |                 |                 |
-|   Use of standard parts  |                 |                 |                 |                 |
-|   Cost                   |                 |                 |                 |                 |
-|   Attractive             |                 |                 |                 |                 |
-|   Size                   |                 |                 |                 |                 |
-|   + Score                |                 |                 |                 |                 |
-|   - Score                |                 |                 |                 |                 |
-|   Total                  |                 |                 |                 |                 |
+|   Speed                  |    Datum           |                 |                 |                 |
+|   User friendly          |     Datum            |                 |                 |                 |
+|   Use of standard parts  |     Datum            |                 |                 |                 |
+|   Cost                   |      Datum           |                 |                 |                 |
+|   Attractive             |    Datum             |                 |                 |                 |
+|   Size                   |    Datum             |                 |                 |                 |
+|   + Score                |      ***           |                 |                 |                 |
+|   - Score                |      ***           |                 |                 |                 |
+|   Total                  |      0           |                 |                 |                 |
 
 
   ### The best concept selected is:
