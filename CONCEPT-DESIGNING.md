@@ -78,11 +78,11 @@ A computerised drawing machine is to prepared to draw patterns and design on cyl
 
 |    Function    |    Mean 1    |    Mean 2    |    Mean 3    |    Mean 4    |
 |----------------|--------------|--------------|--------------|--------------|
-|1.Accepting the design  |Through coding  |Virtual drawing     |Upload image              |              | 
+|1.Design input |Computer  |Virtual drawing     |Cell phone             |  Scan image            | 
 |2.Switches|Digital |Analog |Bio metric sensor| Gesture sensor|    
 |3.Changing the pen  |Manually   |Automatically              |              |              |
 |4.Loading pen|Stepper motor|Gear motors| Directly|    | 
-|5.Notification|LED lights|Buzzers|LCD display|        |
+|5.Notification|LED lights|Buzzers|LCD display| Audio message       |
 |6.Execution   |Through codes given   | Inbuilt data              |              |              |
 |7.Loading and unloading of pen  |Manually     |Automatically              |              |              |
 
