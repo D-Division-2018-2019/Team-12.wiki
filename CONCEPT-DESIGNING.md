@@ -11,25 +11,27 @@ A computerised drawing machine is to prepared to draw patterns and design on cyl
  ## USE CASE :LOADING
 |Steps|User Action      | Machine Action       |
 |-----|-----------------|----------------------|
-|  1  |Switch on the Machine|                  |
-|  1  |                 |Notification to load the cylinder|
-|  2  | Load the cylinder|                     |
-|  3  |                  |Accept the cylinder   |
-|     |                  |Hold the cylinder  |
-|      |                 |notification to load the pen|  
-|  4  | Load the pen    |                       |
-|  5  |                 | Accept the pen       |
-|     |                 | Hold the pen      |
+|  1  |Switch on the Machine|     ***             |
+|  2  |   ***              |Notification to load the cylinder|
+|  3  | Load the cylinder|    ***                 |
+|  4  |  ***                |Accept the cylinder   |
+|  5  | ****                 |Hold the cylinder  |
+|   6   |   ***              |notification to load the pen|  
+|  7 | Load the pen    |           ***            |
+|  8  |  ***               | Accept the pen       |
+|   9  |   ***              | Hold the pen      |
 
 
    ## USE CASE :INPUT DATA
 |Steps|User Action     | Machine Action |
 |-----|----------------|----------------|
-|  1  | Input the data |                 |
-|   2  |               | Accept the data  |
-|   3 |                | Draw the design  |
-|  4  |                |  Notification after completion|
-|  5  |Unload the cylinder|                  |
+|  1  | Input the data |     ***            |
+|   2  |   ***            | Accept the data  |
+|  3   |   ***             | Movement of pen |
+|   4  |   ***             | Movement of cylinder|
+|   5 |    ***            | Draw the design  |
+|  6 |     ***           |  Notification after completion|
+|  7  |Unload the cylinder|     ***             |
 
 
 
