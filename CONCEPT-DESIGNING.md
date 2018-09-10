@@ -61,7 +61,7 @@ A computerised drawing machine is to prepared to draw patterns and design on cyl
 # BLACK BOX:
 
 
-![fig 0](https://user-images.githubusercontent.com/42583800/45261362-07579900-b41e-11e8-97f0-c9ea06bb70f8.PNG)
+![BB](https://user-images.githubusercontent.com/42583800/45313711-3caed480-b54d-11e8-91a4-9eda06739a1f.png)
 
 
 ## INPUTS AND OUTPUTS:
