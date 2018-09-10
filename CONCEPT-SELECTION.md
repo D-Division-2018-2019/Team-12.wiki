@@ -32,3 +32,41 @@
 |   Cost                   |                 |                 |                 |                 |
 |   Attractive             |                 |                 |                 |                 |
 |   Size                   |                 |                 |                 |                 |
+|   + Score                |                 |                 |                 |                 |
+|   - Score                |                 |                 |                 |                 |
+|   Total                  |                 |                 |                 |                 |
+
+
+  The best concept selected is:
+
+## JUSTIFICATION:
+
+| Design idea no  |     Objectives        |  Score given  |             Justification                    |
+|-----------------|-----------------------|---------------|----------------------------------------------|
+|                 | Speed                 |               |                                              |
+|                 | User friendly         |               |                                              |
+|                 | use of standard parts |               |                                              |
+|                 | Cost                  |               |                                              |
+|                 | Attractive            |               |                                              |
+|                 | Size                  |               |                                              |
+|-----------------|-----------------------|---------------|----------------------------------------------|
+|                 | Speed                 |               |                                              |
+|                 | User friendly         |               |                                              |
+|                 | use of standard parts |               |                                              |
+|                 | Cost                  |               |                                              |
+|                 | Attractive            |               |                                              |
+|                 | Size                  |               |                                              |                              
+|-----------------|-----------------------|---------------|----------------------------------------------|
+|                 | Speed                 |               |                                              |
+|                 | User friendly         |               |                                              |
+|                 | use of standard parts |               |                                              |
+|                 | Cost                  |               |                                              |
+|                 | Attractive            |               |                                              |
+|                 | Size                  |               |                                              |
+|-----------------|-----------------------|---------------|----------------------------------------------|
+|                 | Speed                 |               |                                              |
+|                 | User friendly         |               |                                              |
+|                 | use of standard parts |               |                                              |
+|                 | Cost                  |               |                                              |
+|                 | Attractive            |               |                                              |
+|                 | Size                  |               |                                              |
