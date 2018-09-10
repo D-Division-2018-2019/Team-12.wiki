@@ -15,12 +15,12 @@
 
 |     Objectives          |      Weightage    |
 |-------------------------|-------------------|
-|   Speed                 |                   |
-|   User friendly         |                   |
-|   Use of standard parts |                   |
-|   Cost                  |                   |
-|   Attractive            |                   |
-|   Size                  |                   |
+|   Speed                 |         8          |
+|   User friendly         |         9          |
+|   Use of standard parts |         7          |
+|   Cost                  |         6          |
+|   Attractive            |         5          |
+|   Size                  |         4          |
 
 ## PUGH Chart
 
@@ -32,5 +32,3 @@
 |   Cost                   |                 |                 |                 |                 |
 |   Attractive             |                 |                 |                 |                 |
 |   Size                   |                 |                 |                 |                 |
-
-  The best concept selected is
