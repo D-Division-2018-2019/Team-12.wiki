@@ -26,18 +26,18 @@
 
 |      Objectives          |  Design idea 1  |  Design idea 2  |  Design idea 3  |  Design idea 4  | Design idea 5|
 |--------------------------|-----------------|-----------------|-----------------|-----------------|--------------|
-|   Speed                  |    Datum           |                 |                 |                 |            |
-|   User friendly          |     Datum            |                 |                 |                 |           |
-|   Use of standard parts  |     Datum            |                 |                 |                 |           |
-|   Cost                   |      Datum           |                 |                 |                 |           |
-|   Attractive             |    Datum             |                 |                 |                 |           |
-|   Size                   |    Datum             |                 |                 |                 |           |
-|   + Score                |      ***           |                 |                 |                 |             |
-|   - Score                |      ***           |                 |                 |                 |             |
-|   Total                  |      0           |                 |                 |                 |               |
+|   Speed                  |     +         |     +            |     +            |    Datum       |     +       |         
+|   User friendly          |       ++         |      -           |     +            |     Datum            |    -       |
+|   Use of standard parts  |     ++            |     --            |      +           |    Datum             |  --       |
+|   Cost                   |      +           |     -            |      +          |    Datum             |     -      |
+|   Attractive             |    -             |    +             |     -            |    Datum             |   +        |
+|   Size                   |    +            |     +            |      +           |     Datum            |   +        |
+|   + Score                |                 |                 |                 |     ***            |             |
+|   - Score                |                 |                 |                 |     ***            |             |
+|   Total                  |                |                 |                 |      0           |               |
 
 
-  ### The best concept selected is:
+  ### **The best concept selected is: Design idea 1**
 
 ## JUSTIFICATION:
 
