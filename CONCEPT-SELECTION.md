@@ -4,3 +4,9 @@
 2.Easy to use
 
 3.
+
+
+## WEIGHTAGE TABLE
+
+
+## PUGH Chart
