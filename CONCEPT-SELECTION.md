@@ -45,28 +45,28 @@
 |-----------------|-----------------------|---------------|----------------------------------------------|
 |                 | Speed                 |               |                                              |
 |                 | User friendly         |               |                                              |
-|                 | use of standard parts |               |                                              |
+|   1.            | use of standard parts |               |                                              |
 |                 | Cost                  |               |                                              |
 |                 | Attractive            |               |                                              |
 |                 | Size                  |               |                                              |
-|-----------------|-----------------------|---------------|----------------------------------------------|
+|                 |                       |               |                                              |                                                                       
 |                 | Speed                 |               |                                              |
 |                 | User friendly         |               |                                              |
-|                 | use of standard parts |               |                                              |
+|   2.            | use of standard parts |               |                                              |
 |                 | Cost                  |               |                                              |
 |                 | Attractive            |               |                                              |
 |                 | Size                  |               |                                              |                              
 |-----------------|-----------------------|---------------|----------------------------------------------|
 |                 | Speed                 |               |                                              |
 |                 | User friendly         |               |                                              |
-|                 | use of standard parts |               |                                              |
+|   3.            | use of standard parts |               |                                              |
 |                 | Cost                  |               |                                              |
 |                 | Attractive            |               |                                              |
 |                 | Size                  |               |                                              |
 |-----------------|-----------------------|---------------|----------------------------------------------|
 |                 | Speed                 |               |                                              |
 |                 | User friendly         |               |                                              |
-|                 | use of standard parts |               |                                              |
+|   4.            | use of standard parts |               |                                              |
 |                 | Cost                  |               |                                              |
 |                 | Attractive            |               |                                              |
 |                 | Size                  |               |                                              |
