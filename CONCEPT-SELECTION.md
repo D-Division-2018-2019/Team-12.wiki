@@ -32,9 +32,9 @@
 |   Cost                   |      +           |     0            |      +          |    Datum             |     -      |
 |   Attractive             |    -             |    +             |     -            |    Datum             |   +        |
 |   Size                   |    +            |     +            |      +           |     Datum            |   0        |
-|   + Score                |                 |                 |                 |     ***            |             |
-|   - Score                |                 |                 |                 |     ***            |             |
-|   Total                  |                |                 |                 |      0           |               |
+|   + Score                |    42             |     17            |      34          |     ***            |    13       |
+|   - Score                |     5            |      23           |      5           |     ***            |      29      |
+|   Total                  |     +37           |      -6           |      +29           |      0           |    -16         |
 
 
   ### **The best concept selected is: Design idea 1**
