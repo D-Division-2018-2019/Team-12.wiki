@@ -57,26 +57,26 @@
 |                 | Attractive            |     5          |  Process is inovative and new                                   |
 |                 | Size                  |      4         |                                              |                              
 |                 |                       |               |                                              |
-| 3.              | Speed                 |               |                                              |
-|                 | User friendly         |               |                                              |
-|                 | use of standard parts |               |                                              |
-|                 | Cost                  |               |                                              |
-|                 | Attractive            |               |                                              |
-|                 | Size                  |               |                                              |
-|                 |                       |               |                                              |
+| 3.              | Speed                 |        8       |   FASTER PROCESS COMPARD TO DATUM |
+|                 | User friendly         |         9  |CAN BE EASILY CODED            |
+|                 | use of standard parts |          7     |       PARTS ARE EASILY AVAILABLE N COMMONLY USED          |
+|                 | Cost                  |           6    |     STANDARD PARTS USED ARE CHEAPER |
+|                 | Attractive            |            -5   |    MODEL IS COMPLEX IN APPEARENCE     |
+|                 | Size                  |              4 |    CONSUMES LESS SPACE  |
+|                 |                       |               |       ***                                       |
 | 4.              | Speed                 |               |                                              |
-|                 | User friendly         |               |                                              |
-|                 | use of standard parts |               |                                              |
-|                 | Cost                  |               |                                              |
-|                 | Attractive            |               |                                              |
-|                 | Size                  |               |                                              |
-|                 |                       |               |                                              |
-| 2.              | Speed                 |               |                                              |
-|                 | User friendly         |               |                                              |
-|                 | use of standard parts |               |                                              |
-|                 | Cost                  |               |                                              |
-|                 | Attractive            |               |                                              |
-|                 | Size                  |               |                                              |                              
+|                 | User friendly         |               |                                  *** |
+|                 | use of standard parts |               |               ***         |
+|                 | Cost                  |               |         ***                            |
+|                 | Attractive            |               |           ***                  |
+|                 | Size                  |               |            ***                   |
+|                 |                       |               |    ***                               |
+| 5.              | Speed                 |   8            |   |
+|                 | User friendly         |    -9           |                                              |
+|                 | use of standard parts |      -14         |                                              |
+|                 | Cost                  |         -6      |                                              |
+|                 | Attractive            |           5    |                                              |
+|                 | Size                  |            0   |                                              |                              
 |                 |                       |               |                                              |             
 |  5.             | Speed                 |               |                                              |
 |                 | User friendly         |               |                                              |
