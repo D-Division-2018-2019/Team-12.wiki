@@ -48,7 +48,8 @@
 |                 | use of standard parts |               |                                              |
 |                 | Cost                  |               |                                              |
 |                 | Attractive            |               |                                              |
-|                 | Size                  |               |                                              |                                                                                                                                                                        
+|                 | Size                  |               |                                              |
+|                 |                       |               |                                              |                                                                   
 | 2.              | Speed                 |               |                                              |
 |                 | User friendly         |               |                                              |
 |                 | use of standard parts |               |                                              |
