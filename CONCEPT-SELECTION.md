@@ -32,3 +32,5 @@
 |   Cost                   |                 |                 |                 |                 |
 |   Attractive             |                 |                 |                 |                 |
 |   Size                   |                 |                 |                 |                 |
+
+  The best concept selected is
