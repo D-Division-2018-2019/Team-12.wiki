@@ -80,7 +80,7 @@ A computerised drawing machine is to prepared to draw patterns and design on cyl
 |1.Design input |Computer  |Virtual drawing     |Cell phone             |  Scan image            | 
 |2.Switches|Digital |Analog |Bio metric sensor| Gesture sensor|    
 |3.Hold the cylinder  |Screw holder  | Rubber bush            |  Pneumatic holder            | Tool holder             |
-|4.Processor|||  |    | 
+|4.Microcontroller|8051|AVR| ARM |PIC    | 
 |5.Notification|LED lights|Buzzers|LCD display| Audio message       |
 |6.  |  |               |              |              |
 |7.Rotating and movements | Stepper motor    | Servo motor       |   DC Motor        |              |
