@@ -96,8 +96,7 @@ A computerised drawing machine is to prepared to draw patterns and design on cyl
 
 ## DESIGN IDEA 1
 
-![fig 0](https://user-images.githubusercontent.com/42583800/45239075-98851d80-b301-11e8-8168-5af61987228f.jpg)
-
+![fig 0](https://user-images.githubusercontent.com/42583800/45356251-695ffc00-b5e0-11e8-9e42-77c7f6667f90.PNG)
 ### FEATURES
 
 -Penholder moving along x axis draws on the rotating cylinder.
