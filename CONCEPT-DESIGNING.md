@@ -112,6 +112,7 @@ A computerised drawing machine is to prepared to draw patterns and design on cyl
 
 ## DESIGN IDEA 2
 
+![fig](https://user-images.githubusercontent.com/42580332/45357353-9cf05580-b5e3-11e8-90db-6da348533fd4.jpg)
 ### FEATURES
 
 -Cylinder is loaded horizontally.
