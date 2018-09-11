@@ -24,17 +24,17 @@
 
 ## PUGH Chart
 
-|      Objectives          |  Design idea 1  |  Design idea 2  |  Design idea 3  |  Design idea 4  | Design idea 5|
-|--------------------------|-----------------|-----------------|-----------------|-----------------|--------------|
-|   Speed                  |     0         |     +            |     +            |    Datum       |     +       |         
-|   User friendly          |       ++         |      -           |     +            |     Datum            |    -       |
-|   Use of standard parts  |     ++            |     --            |      +           |    Datum             |  --       |
-|   Cost                   |      +           |     0            |      +          |    Datum             |     -      |
-|   Attractive             |    -             |    +             |     -            |    Datum             |   +        |
-|   Size                   |    +            |     +            |      +           |     Datum            |   0        |
-|   + Score                |    42             |     17            |      34          |     ***            |    13       |
-|   - Score                |     5            |      23           |      5           |     ***            |      29      |
-|   Total                  |     +37           |      -6           |      +29           |      0           |    -16         |
+|      Objectives          |  Design idea 1  |  Design idea 2  |  Design idea 3  |  Design idea 4  |
+|--------------------------|-----------------|-----------------|-----------------|-----------------|
+|   Speed                  |              |                 |               |           |          
+|   User friendly          |                |                 |                 |         |
+|   Use of standard parts  |                 |                |                 |                 |
+|   Cost                   |                 |                |                |                |    
+|   Attractive             |                |                 |                 |                |   
+|   Size                   |                |                 |                |              |   
+|   + Score                |                 |                 |              |                 |    
+|   - Score                |                 |                 |                 |                 |    
+|   Total                  |                |                 |                 |                 |         |
 
 
   ### **The best concept selected is: Design idea 1**
@@ -71,14 +71,6 @@
 |                 | Attractive            |               |           ***                  |
 |                 | Size                  |               |            ***                   |
 |                 |                       |               |                                 |
-| 5.              | Speed                 |   8            |   |
-|                 | User friendly         |    -9           |                                              |
-|                 | use of standard parts |      -14         |                                              |
-|                 | Cost                  |         -6      |                                              |
-|                 | Attractive            |           5    |                                              |
-|                 | Size                  |            0   |                                              |                              
-|                 |                       |               |                                              |             
-
 
 
 
