@@ -115,15 +115,13 @@ A computerised drawing machine is to prepared to draw patterns and design on cyl
 ![fig](https://user-images.githubusercontent.com/42580332/45357353-9cf05580-b5e3-11e8-90db-6da348533fd4.jpg)
 ### FEATURES
 
--Cylinder is loaded horizontally.
+-Cylinder is loaded vertically.
 
 -Penholder moves along the length of the cylinder.
 
--Pen is connected to electrode through wire.
+-Pen is connected to a y slider.
 
--The surface to be printed on the cylinder is given opoosite charge. 
-
--The same concept used in printers is applied.
+-The pen holder and slider holder revolves 360 degree. 
 
 -Indicates the completion of process only.
 
