@@ -43,8 +43,8 @@
 
 | Design idea no  |     Objectives        |  Score given  |             Justification                    |
 |-----------------|-----------------------|---------------|----------------------------------------------|
-| 1.              | Speed                 |     0          |             Equal to datum                   |
-|                 | User friendly         |      18         |                                              |
+| 1.              | Speed                 |     0          |             Equal to datum in speed                  |
+|                 | User friendly         |      18         |      Can be easily programmed, used wihtout any complications in the model                                        |
 |                 | Use of standard parts |      14         |         Parts used are easily available              |
 |                 | Cost                  |     6          |   Standard parts used are cheaper                          |
 |                 | Attractive            |     -5          |     Not so atrractive compared to datum                             |
