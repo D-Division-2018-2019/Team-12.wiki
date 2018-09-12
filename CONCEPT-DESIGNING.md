@@ -128,16 +128,16 @@ A computerised drawing machine is to prepared to draw patterns and design on cyl
 
 
 ## DESIGN IDEA 3
-
+![3](https://user-images.githubusercontent.com/42498831/45400103-57c23700-b668-11e8-86cb-13e8d9ccd30b.jpg)
 
 ### FEATURES
 
--Cylinder is loaded on the holder vertically.
+-Cylinder is loaded  and rotated on the holder vertically.
 
--Penholder moves 180 degree about the cylinder completing half 
-drawing on cylinder at a stretch.
+-Penholder moves on the rack and pinion mechanism with the help of motor 
+and the pen is moved horizintally with servo motor for adjusting.
 
--Cylinder rotates 180 degree only once during whole process.
+-Cylinder rotates 360 degree during the process.
 
 -Takes ready image as pattern to draw on cylinder.
 
