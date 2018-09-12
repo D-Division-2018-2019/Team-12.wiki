@@ -129,9 +129,10 @@ A computerised drawing machine is to prepared to draw patterns and design on cyl
 
 ## DESIGN IDEA 3
 
+
 ### FEATURES
 
--Cylinder is loaded on the holder horizontally.
+-Cylinder is loaded on the holder vertically.
 
 -Penholder moves 180 degree about the cylinder completing half 
 drawing on cylinder at a stretch.
