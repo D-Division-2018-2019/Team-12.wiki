@@ -26,15 +26,15 @@
 
 |      Objectives          |  Design idea 1  |  Design idea 2  |  Design idea 3  |  Design idea 4  |
 |--------------------------|-----------------|-----------------|-----------------|-----------------|
-|   Speed                  |              |                 |               |           |          
-|   User friendly          |                |                 |                 |         |
-|   Use of standard parts  |                 |                |                 |                 |
-|   Cost                   |                 |                |                |                |    
-|   Attractive             |                |                 |                 |                |   
-|   Size                   |                |                 |                |              |   
-|   + Score                |                 |                 |              |                 |    
-|   - Score                |                 |                 |                 |                 |    
-|   Total                  |                |                 |                 |                 |         |
+|   Speed                  |       0       | +              | +            | Datum          |          
+|   User friendly          | ++               |+             | +                |Datum         |
+|   Use of standard parts  |   ++              |--                |-                 |   Datum              |
+|   Cost                   |     +            |   0             |   +             |     Datum           |    
+|   Attractive             |      -          |  +               |    -             |         Datum       |   
+|   Size                   |       +         |   +              |     +           |        Datum      |   
+|   + Score                |        42         |        26         |  27            |         ***        |    
+|   - Score                |          -5       |      -14           |             -12    |         ***        |    
+|   Total                  |            37    |        12         |          15       |                *** |         
 
 
   ### **The best concept selected is: Design idea 1**
@@ -44,22 +44,22 @@
 | Design idea no  |     Objectives        |  Score given  |             Justification                    |
 |-----------------|-----------------------|---------------|----------------------------------------------|
 | 1.              | Speed                 |     0          |             Equal to datum in speed                  |
-|                 | User friendly         |      18         |      Can be easily programmed, used wihtout any complications in the model                                        |
+|                 | User friendly|  18   |      Can be easily programmed, used wihtout any complications in the model |
 |                 | Use of standard parts |      14         |         Parts used are easily available              |
 |                 | Cost                  |     6          |   Standard parts used are cheaper                          |
-|                 | Attractive            |     -5          |     Not so atrractive compared to datum                             |
-|                 | Size                  |      4         |    Cosumes less place                                        |
+|                 | Attractive            |     -5          |     Not so atrractive compared to datum           |
+|                 | Size                  |      4         |    Cosumes less place                                   |
 |                 |                       |               |                                              |                                                                   
-| 2.              | Speed                 |    8           | Due to attraction of opp charge ,drawing is faster                                  |
-|                 | User friendly         |       -9        | Due to complication in pen configuration                                       |
+| 2.              | Speed                 |    8           | Due to attraction of opp charge ,drawing is faster   |
+|                 | User friendly         |       9        | Due to complication in pen configuration   |
 |                 | Use of standard parts |      -14         |                                              |
 |                 | Cost                  |      0         |       Equal to datum                                       |
-|                 | Attractive            |     5          |  Process is inovative and new                                   |
+|                 | Attractive            |     5          |  Process is innovative and new   |
 |                 | Size                  |      4         |                                              |                              
 |                 |                       |               |                                              |
 | 3.              | Speed                 |        8       |   Faster process compared to Datum |
 |                 | User friendly         |         9  |Can be easily coded            |
-|                 | use of standard parts |          7     |       Parts are easily available and commonly used          |
+|                 | use of standard parts |         - 7     |       Parts are easily available and commonly used   |
 |                 | Cost                  |           6    |     Standard parts used are cheaper |
 |                 | Attractive            |            -5   |    Model is complex in appearence     |
 |                 | Size                  |              4 |    Consumes less space  |
