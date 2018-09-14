@@ -57,12 +57,12 @@
 |                 | Attractive            |     5          |  Process is innovative and new   |
 |                 | Size                  |      4         |  Confined to the given constraint.    |                             
 |                 |                       |               |                                              |
-| 3.              | Speed                 |        0       |   Equal to Datum |
-|                 | User friendly         |         9  |Can be easily programmed      |
+| 3.              | Speed                 |        0       |   Takes more time in the pen movement hence almost equivalent to the robotic arm |
+|                 | User friendly         |         9  |Can be easily programmed and designed      |
 |                 | use of standard parts |          7     |       Parts are easily available and commonly used   |
 |                 | Cost                  |           6    |     Standard parts used are cheaper |
-|                 | Attractive            |            0  |    Comparable to datum   |
-|                 | Size                  |              4 |    Consumes less space  |
+|                 | Attractive            |            0  | Machine cannot be covered because it would interfere in the process   |
+|                 | Size                  |              4 |  Can be constructed in less space as per the constraint  |
 |                 |                       |               |             |
 | 4.              | Speed                 |               |       ***                                       |
 |                 | User friendly         |               |                                  *** |
