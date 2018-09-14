@@ -26,15 +26,15 @@
 
 |      Objectives          |  Design idea 1  |  Design idea 2  |  Design idea 3  |  Design idea 4  |
 |--------------------------|-----------------|-----------------|-----------------|-----------------|
-|   Speed                  |       0       | +              | +            | Datum          |          
+|   Speed                  |       0       | +              | 0        | Datum          |          
 |   User friendly          | ++               |+             | +                |Datum         |
-|   Use of standard parts  |   ++              |--                |-                 |   Datum              |
+|   Use of standard parts  |   ++              |+              |+                 |   Datum              |
 |   Cost                   |     +            |   0             |   +             |     Datum           |    
-|   Attractive             |      -          |  +               |    -             |         Datum       |   
+|   Attractive             |      -          |  +               |    0             |         Datum       |   
 |   Size                   |       +         |   +              |     +           |        Datum      |   
-|   + Score                |        42         |        26         |  27            |         ***        |    
-|   - Score                |          -5       |      -14           |             -12    |         ***        |    
-|   Total                  |            37    |        12         |          15       |                *** |         
+|   + Score                |        42         |        33      |  28            |         ***        |    
+|   - Score                |          -5       |      0          |             0   |         ***        |    
+|   Total                  |            37    |        33         |          28      |                *** |         
 
 
   ### **The best concept selected is: Design idea 1**
@@ -50,18 +50,18 @@
 |                 | Attractive            |     -5          |     Not so atrractive compared to datum           |
 |                 | Size                  |      4         |    Cosumes less place                                   |
 |                 |                       |               |                                              |                                                                   
-| 2.              | Speed                 |    8           | Due to attraction of opp charge ,drawing is faster   |
-|                 | User friendly         |       9        | Due to complication in pen configuration   |
-|                 | Use of standard parts |      -14         |                                              |
-|                 | Cost                  |      0         |       Equal to datum                                       |
+| 2.              | Speed                 |    8   | Due to 360 degree movement of machine which enhances the speed   |
+|                 | User friendly         |       9        | pen is easily accessible to the cylinder   |
+|                 | Use of standard parts |      7        |Parts are easily available|                
+|                 | Cost                  |      0         |       Equal to datum          |
 |                 | Attractive            |     5          |  Process is innovative and new   |
-|                 | Size                  |      4         |                                              |                              
+|                 | Size                  |      4         |  Confined to the given constraint.    |                             
 |                 |                       |               |                                              |
-| 3.              | Speed                 |        8       |   Faster process compared to Datum |
-|                 | User friendly         |         9  |Can be easily coded            |
-|                 | use of standard parts |         - 7     |       Parts are easily available and commonly used   |
+| 3.              | Speed                 |        0       |   Equal to Datum |
+|                 | User friendly         |         9  |Can be easily programmed      |
+|                 | use of standard parts |          7     |       Parts are easily available and commonly used   |
 |                 | Cost                  |           6    |     Standard parts used are cheaper |
-|                 | Attractive            |            -5   |    Model is complex in appearence     |
+|                 | Attractive            |            0  |    Comparable to datum   |
 |                 | Size                  |              4 |    Consumes less space  |
 |                 |                       |               |             |
 | 4.              | Speed                 |               |       ***                                       |
