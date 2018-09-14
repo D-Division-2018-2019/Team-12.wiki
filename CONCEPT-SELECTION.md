@@ -71,6 +71,13 @@
 |                 | Attractive            |               |           ***                  |
 |                 | Size                  |               |            ***                   |
 |                 |                       |               |                                 |
+
+
+
+
+## COMPONENT HIERARCHY
+
+![CH](https://user-images.githubusercontent.com/42583800/45570842-cfb77980-b881-11e8-98c3-2065c9ebbb11.png)
 ## GEOMETRIC LAYOUT
 
 
