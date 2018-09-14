@@ -43,12 +43,12 @@
 
 | Design idea no  |     Objectives        |  Score given  |             Justification                    |
 |-----------------|-----------------------|---------------|----------------------------------------------|
-| 1.              | Speed                 |     0          |             Equal to datum in speed                  |
+| 1.              | Speed                 |     0          |      Can draw in quite good speed but not as much as the robotic arm                  |
 |                 | User friendly|  18   |      Can be easily programmed, used wihtout any complications in the model |
-|                 | Use of standard parts |      14         |         Parts used are easily available              |
-|                 | Cost                  |     6          |   Standard parts used are cheaper                          |
+|                 | Use of standard parts |      14         |         Parts used are easily available in the nearby market             |
+|                 | Cost                  |     6          |   Standard parts used are cheaper                         |
 |                 | Attractive            |     -5          |     Not so atrractive compared to datum           |
-|                 | Size                  |      4         |    Cosumes less place                                   |
+|                 | Size                  |      4         |    Consumes less place and can be constructed in the given dimension                               |
 |                 |                       |               |                                              |                                                                   
 | 2.              | Speed                 |    8   | Due to 360 degree movement of machine which enhances the speed   |
 |                 | User friendly         |       9        | pen is easily accessible to the cylinder   |
