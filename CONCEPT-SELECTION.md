@@ -71,6 +71,8 @@
 |                 | Attractive            |               |           ***                  |
 |                 | Size                  |               |            ***                   |
 |                 |                       |               |                                 |
+## GEOMETRIC LAYOUT
+
 
 
 
