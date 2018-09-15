@@ -88,5 +88,15 @@
 
 ![gll](https://user-images.githubusercontent.com/42498831/45581636-7837fe80-b8bf-11e8-9c34-5b3e259002b3.png)
 
+## INDENTIFIED INTERACTIONS BETWEEN SUB-SYSTEMS
+
+### 1.Materials Interactions - Cylinder and pen interact for drawing.
+
+### 2.Energy Interactions - Electricity supply from source and  its transmission to actuators.
+
+### 3.Data Interactions
+
+
+
 
 
