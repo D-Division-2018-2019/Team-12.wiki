@@ -29,7 +29,7 @@
 |   Speed                  |       0       | +              | 0        | Datum          |          
 |   User friendly          | ++               |+             | +                |Datum         |
 |   Use of standard parts  |   ++              |+              |+                 |   Datum              |
-|   Cost                   |     +            |   0             |   +             |     Datum           |    
+|   Cost                   |     +            |   +             |   +             |     Datum           |    
 |   Attractive             |      -          |  +               |    0             |         Datum       |   
 |   Size                   |       +         |   +              |     +           |        Datum      |   
 |   + Score                |        42         |        33      |  28            |         ***        |    
