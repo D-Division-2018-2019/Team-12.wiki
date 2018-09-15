@@ -162,6 +162,79 @@ to draw.
 -The pen holder arm is capable of drawing at any point on the cylinder
 with easy and speed.
 
+## IDENTIFIED AND PRIORITIZED OBJECTIVES
+1.Speed
+
+2.User friendly
+
+3.Use of standard parts
+
+4.Cost 
+
+5.Attractive
+
+6.Size
+
+## WEIGHTAGE TABLE
+
+|     Objectives          |      Weightage    |
+|-------------------------|-------------------|
+|   Speed                 |         8          |
+|   User friendly         |         9          |
+|   Use of standard parts |         7          |
+|   Cost                  |         6          |
+|   Attractive            |         5          |
+|   Size                  |         4          |
+
+## PUGH Chart
+
+|      Objectives          |  Design idea 1  |  Design idea 2  |  Design idea 3  |  Design idea 4  |
+|--------------------------|-----------------|-----------------|-----------------|-----------------|
+|   Speed                  |       0       | +              | 0        | Datum          |          
+|   User friendly          | ++               |+             | +                |Datum         |
+|   Use of standard parts  |   ++              |-              |+                 |   Datum              |
+|   Cost                   |     +            |   +             |   +             |     Datum           |    
+|   Attractive             |      -          |  +               |    0             |         Datum       |   
+|   Size                   |       +         |   +              |     +           |        Datum      |   
+|   + Score                |        42         |        32      |  28            |         ***        |    
+|   - Score                |          -5       |      -7          |             0   |         ***        |    
+|   Total                  |            37    |        25         |          28      |                *** |         
+
+
+  ### **The best concept selected is: Design idea 1**
+
+## JUSTIFICATION:
+
+| Design idea no  |     Objectives        |  Score given  |             Justification                    |
+|-----------------|-----------------------|---------------|----------------------------------------------|
+| 1.              | Speed                 |     0          |      Can draw in quite good speed but not as much as the robotic arm                  |
+|                 | User friendly|  18   |      Can be easily programmed, used wihtout any complications in the model |
+|                 | Use of standard parts |      14         |         Parts used are easily available in the nearby market             |
+|                 | Cost                  |     6          |   Standard parts used are cheaper                         |
+|                 | Attractive            |     -5          |     Not so atrractive compared to datum           |
+|                 | Size                  |      4         |    Consumes less place and can be constructed in the given dimension                               |
+|                 |                       |               |                                              |                                                                   
+| 2.              | Speed                 |    8   | Due to 360 degree movement of machine which enhances the speed   |
+|                 | User friendly         |       9        | pen is easily accessible to the cylinder   |
+|                 | Use of standard parts |      -7        |Parts are unique and not commonly used,hence difficult to get|                
+|                 | Cost                  |      0         | Can be made within the budget         |
+|                 | Attractive            |     5          |  Process is innovative and new   |
+|                 | Size                  |      4         |  Confined to the given constraint.    |                             
+|                 |                       |               |                                              |
+| 3.              | Speed                 |        0       |   Takes more time in the pen movement hence almost equivalent to the robotic arm |
+|                 | User friendly         |         9  |Can be easily programmed and designed      |
+|                 | use of standard parts |          7     |       Parts are easily available and commonly used   |
+|                 | Cost                  |           6    |     Standard parts used are cheaper |
+|                 | Attractive            |            0  | Machine cannot be covered because it would interfere in the process   |
+|                 | Size                  |              4 |  Can be constructed in less space as per the constraint  |
+|                 |                       |               |             |
+| 4.              | Speed                 |               |       ***                                       |
+|                 | User friendly         |               |                                  *** |
+|                 | use of standard parts |               |               ***         |
+|                 | Cost                  |               |         ***                            |
+|                 | Attractive            |               |           ***                  |
+|                 | Size                  |               |            ***                   |
+|                 |                       |               |                                 |
 
 
 
