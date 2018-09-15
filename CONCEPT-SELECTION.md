@@ -84,6 +84,7 @@
 ![](https://user-images.githubusercontent.com/42583800/45581520-2c845580-b8bd-11e8-9e23-b5b4f14880ca.png)
 ## GEOMETRIC LAYOUT
 
+![gll](https://user-images.githubusercontent.com/42498831/45581636-7837fe80-b8bf-11e8-9c34-5b3e259002b3.png)
 
 
 
