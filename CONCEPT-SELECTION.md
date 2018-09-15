@@ -28,13 +28,13 @@
 |--------------------------|-----------------|-----------------|-----------------|-----------------|
 |   Speed                  |       0       | +              | 0        | Datum          |          
 |   User friendly          | ++               |+             | +                |Datum         |
-|   Use of standard parts  |   ++              |+              |+                 |   Datum              |
+|   Use of standard parts  |   ++              |-              |+                 |   Datum              |
 |   Cost                   |     +            |   +             |   +             |     Datum           |    
 |   Attractive             |      -          |  +               |    0             |         Datum       |   
 |   Size                   |       +         |   +              |     +           |        Datum      |   
-|   + Score                |        42         |        33      |  28            |         ***        |    
-|   - Score                |          -5       |      0          |             0   |         ***        |    
-|   Total                  |            37    |        33         |          28      |                *** |         
+|   + Score                |        42         |        32      |  28            |         ***        |    
+|   - Score                |          -5       |      -7          |             0   |         ***        |    
+|   Total                  |            37    |        25         |          28      |                *** |         
 
 
   ### **The best concept selected is: Design idea 1**
@@ -52,7 +52,7 @@
 |                 |                       |               |                                              |                                                                   
 | 2.              | Speed                 |    8   | Due to 360 degree movement of machine which enhances the speed   |
 |                 | User friendly         |       9        | pen is easily accessible to the cylinder   |
-|                 | Use of standard parts |      7        |Parts are easily available|                
+|                 | Use of standard parts |      -7        |Parts are unique and not commonly used,hence difficult to get|                
 |                 | Cost                  |      0         | Can be made within the budget         |
 |                 | Attractive            |     5          |  Process is innovative and new   |
 |                 | Size                  |      4         |  Confined to the given constraint.    |                             
