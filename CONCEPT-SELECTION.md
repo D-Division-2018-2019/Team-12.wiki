@@ -94,11 +94,9 @@
 
 ### 2.Energy Interactions - Electricity supply from source and  its transmission to actuators.
 
-### 3.Data Interactions - Processing of the pattern input.Signals from computer to processing unit.Signals from 
-                         processing unit to actuators.
+### 3.Data Interactions - Processing of the pattern input.Signals from computer to processing unit.Signals from  processing unit to actuators.
 
-### 4.Spatial Interactions - Geometrical dimensions,degrees of freedom,tolerances and constraints that must be 
-                           maintained between the sub-systems.
+### 4.Spatial Interactions - Geometrical dimensions,degrees of freedom,tolerances and constraints that must be maintained between the sub-systems.
 
 
 
