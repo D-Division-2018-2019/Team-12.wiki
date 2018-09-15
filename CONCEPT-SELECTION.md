@@ -77,7 +77,7 @@
 
 ## COMPONENT HIERARCHY
 
-![CH](https://user-images.githubusercontent.com/42583800/45570842-cfb77980-b881-11e8-98c3-2065c9ebbb11.png)
+![](https://user-images.githubusercontent.com/42583800/45581520-2c845580-b8bd-11e8-9e23-b5b4f14880ca.png)
 ## GEOMETRIC LAYOUT
 
 
