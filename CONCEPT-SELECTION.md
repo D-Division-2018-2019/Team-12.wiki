@@ -72,7 +72,7 @@
 |                 | Size                  |               |            ***                   |
 |                 |                       |               |                                 |
 
-## FUNCTIONAL STRUCTURE
+## SUB-SYSTEM LIST
 ![UKH](https://user-images.githubusercontent.com/42580332/45581655-d95fd200-b8bf-11e8-9045-1ce90a5334a7.png)
 
 ## FUNCIONAL STRUCTURE WITH CLUSTRING
