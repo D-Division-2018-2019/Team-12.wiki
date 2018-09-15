@@ -75,6 +75,10 @@
 
 
 
+
+## CLUSTERING
+![CLUSTER](https://user-images.githubusercontent.com/42489709/45581627-3e66f800-b8bf-11e8-8848-85b72a3e968d.PNG)
+
 ## COMPONENT HIERARCHY
 
 ![](https://user-images.githubusercontent.com/42583800/45581520-2c845580-b8bd-11e8-9e23-b5b4f14880ca.png)
