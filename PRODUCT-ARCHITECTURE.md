@@ -21,30 +21,30 @@
 
 | INPUTS       | CYLINDER HOLDING UNIT| DRAWING UNIT|
 |--------------|----------------------|-------------|
-|1.MATERIALS   |                      |             |
-|2.ENERGY      |                      |             |
-|3.DATA        |                      |             |
-|4.SPATIAL     |                      |             |
+|1.MATERIALS   |                   1  |        0    |
+|2.ENERGY      |                   0  |        0    |
+|3.DATA        |                   1  |        0    |
+|4.SPATIAL     |                   1  |        0    |
 
 
 * CYLINDER UNIT 
 
 | INPUTS       | WRITING UNIT         | DRAWING UNIT|
 |--------------|----------------------|-------------|
-|1.MATERIALS   |                      |             |
-|2.ENERGY      |                      |             |
-|3.DATA        |                      |             |
-|4.SPATIAL     |                      |             |
+|1.MATERIALS   |                    0 |          0  |
+|2.ENERGY      |                    0 |          0  |
+|3.DATA        |                    0 |          1  |
+|4.SPATIAL     |                   0  |       0     |
 
 
 * DRAWING UNIT
 
 | INPUTS       | CYLINDER HOLDING UNIT| WRITING UNIT|
 |--------------|----------------------|-------------|
-|1.MATERIALS   |                      |             |
-|2.ENERGY      |                      |             |
-|3.DATA        |                      |             |
-|4.SPATIAL     |                      |             |
+|1.MATERIALS   |                    0 | 0           |
+|2.ENERGY      |                    1 | 1           |
+|3.DATA        |                    1 | 1           |
+|4.SPATIAL     |                    1 | 1           |
 
 
 
