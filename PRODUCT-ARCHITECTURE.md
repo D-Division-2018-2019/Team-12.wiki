@@ -15,17 +15,36 @@
 
 ![gll](https://user-images.githubusercontent.com/42498831/45581636-7837fe80-b8bf-11e8-9c34-5b3e259002b3.png)
 
-## INDENTIFIED INTERACTIONS BETWEEN SUB-SYSTEMS
+## INTERACTIONS BETWEEN SUBSYSTEMS
 
-### 1.Materials Interactions - Cylinder and pen interact for drawing.
+* WRITING UNIT
 
-### 2.Energy Interactions - Electricity supply from source and  its transmission to actuators.
+| INPUTS       | CYLINDER HOLDING UNIT| DRAWING UNIT|
+|--------------|----------------------|-------------|
+|1.MATERIALS   |                      |             |
+|2.ENERGY      |                      |             |
+|3.DATA        |                      |             |
+|4.SPATIAL     |                      |             |
 
-### 3.Data Interactions - Processing of the pattern input.Signals from computer to processing unit.Signals from  processing unit to actuators.
 
-### 4.Spatial Interactions - Geometrical dimensions,degrees of freedom,tolerances and constraints that must be maintained between the sub-systems.
+* CYLINDER UNIT 
+
+| INPUTS       | WRITING UNIT         | DRAWING UNIT|
+|--------------|----------------------|-------------|
+|1.MATERIALS   |                      |             |
+|2.ENERGY      |                      |             |
+|3.DATA        |                      |             |
+|4.SPATIAL     |                      |             |
 
 
+* DRAWING UNIT
+
+| INPUTS       | CYLINDER HOLDING UNIT| WRITING UNIT|
+|--------------|----------------------|-------------|
+|1.MATERIALS   |                      |             |
+|2.ENERGY      |                      |             |
+|3.DATA        |                      |             |
+|4.SPATIAL     |                      |             |
 
 
 
