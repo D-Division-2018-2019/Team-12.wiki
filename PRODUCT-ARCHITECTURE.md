@@ -6,7 +6,7 @@
 ![FF](https://user-images.githubusercontent.com/42580332/45581696-8a666c80-b8c0-11e8-810f-336d744195a1.png)
 
 ## CLUSTERING
-![fig 0](https://user-images.githubusercontent.com/42583800/45581974-7709d000-b8c5-11e8-8a0b-e8784d8cabdd.PNG)
+![fig 0](https://user-images.githubusercontent.com/42583800/46028532-79aec580-c10e-11e8-8f3b-d52d8e65b7b2.PNG)
 
 ## COMPONENT HIERARCHY
 
