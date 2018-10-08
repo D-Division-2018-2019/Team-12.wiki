@@ -17,6 +17,7 @@
 |7.|Breadboard|-|Half size| 1 |-|
 |8.|Jumper wires pack|-|M/M AND M/F| 20 |-|
 |9.|Sliding rod|metal|l-30cm,d-4mm| 2 |-|
-|10.|pen holding unit|arcylic sheet|-| 1 |laser cutting|
-|11.|sliding unit|Tough,high strength(40x60x4)mm| 1 |-|laser cutting
+|10.|Pen holding unit|arcylic sheet|-| 1 |laser cutting|
+|11.|Sliding unit|Tough,high strength(40x60x4)mm| 1 |-|laser cutting|
+|12.|Supporting stands|Tough,high strength(120x75x4)mm| 1 |-|laser cutting and bending|
  
