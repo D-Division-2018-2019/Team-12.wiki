@@ -8,7 +8,7 @@
 
 
 ## FLOW CHART
-![flow chart](https://user-images.githubusercontent.com/42580332/46597275-186af700-cafd-11e8-8ea4-5e7b6d713464.PNG)
+![FLOWCHART](https://user-images.githubusercontent.com/42583800/46886082-6d996680-ce77-11e8-88f4-16bcd54a442b.PNG)
 
 ## BILL OF MATERIALS
 |Sl.no|Part Name|Material with which the part is made|Description about part|Quantity required|Fabrication Process|
