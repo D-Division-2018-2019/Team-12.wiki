@@ -8,7 +8,7 @@
 ## BILL OF MATERIALS
 |Sl.no|Part Name|Material with which the part is made|Description about part|Quantity required|Fabrication Process|
 |-----|---------|------------------------------------|----------------------|-----------------|-------------------|
-|1.|Micro controller|Arduino Mega|2560 R3| 1 |-|
+|1.|Micro controller|Arduino Uno|2560 R3| 1 |-|
 |2.|USB cable|-|A to B| 1 |-|
 |3.|Wall adapter power supply|-|12v| 1 |-|
 |4.|Continuous rotation micro servo|-| FS90R| 1 |-|
