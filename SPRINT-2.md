@@ -1,2 +1,14 @@
 ## CIRCUIT DAIGRAM
 ![sm](https://user-images.githubusercontent.com/42489709/48770344-fb246d80-ece3-11e8-9c0e-3816dd4757d8.PNG)
+
+
+## BILL OF MATERIALS
+|Sl.no|Part Name|Specification|Quantity|Fabrication process|
+|-----|---------|-------------|--------|-------------------|
+|1.|Stepper motor| |1| |
+|2.|aluminium c-clamp|1"x 12cm|6|cutting and drilling|
+|3.|ball bearing| |1| |
+|4.|gears|d-6cm|2| |
+|5.|Aluminium rod|d-10mm,l-12cm|1|cutting and drilling|
+|6.|spring|4cm|1| |
+|7.|jumper wires|M/M and M/F| 30| |
