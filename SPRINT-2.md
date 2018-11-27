@@ -1,6 +1,8 @@
 ## CIRCUIT DAIGRAM
 ![sm](https://user-images.githubusercontent.com/42489709/48770344-fb246d80-ece3-11e8-9c0e-3816dd4757d8.PNG)
 
+## FLOW CHART
+![fig 0](https://user-images.githubusercontent.com/42498831/49062793-54882180-f23b-11e8-99bd-f285b19736d4.PNG)
 
 ## BILL OF MATERIALS
 |Sl.no|Part Name|Specification|Quantity|Fabrication process|
