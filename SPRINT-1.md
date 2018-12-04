@@ -21,3 +21,6 @@
 |11.|Sliding unit|Tough,high strength(40x60x4)mm| 1 |-|laser cutting|
 |12.|Supporting stands|Tough,high strength(120x75x4)mm| 1 |-|laser cutting and bending|
  
+
+## PLANNING OF SPRINT
+![fig 0](https://user-images.githubusercontent.com/42583800/49429241-0c827500-f7ce-11e8-9ccd-3b50f36ead15.PNG)
