@@ -14,3 +14,7 @@
 |5.|Aluminium rod|d-10mm,l-12cm|1|cutting and drilling|
 |6.|spring|4cm|1| |
 |7.|jumper wires|M/M and M/F| 30| |
+
+
+## PLANNING OF SPRINT
+![fig 0](https://user-images.githubusercontent.com/42583800/49429438-77cc4700-f7ce-11e8-84e9-b160840b2080.PNG)
